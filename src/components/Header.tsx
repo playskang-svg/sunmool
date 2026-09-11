@@ -113,14 +113,14 @@ export const Header: React.FC<HeaderProps> = ({
           </button>
           
           {/* 여행선물 바로가기 버튼 */}
-          <button
-            onClick={onOpenTravelGifts}
+          <a
+            href="https://travelpromotion.tipspedia.kr/"
             className="flex-1 md:flex-initial inline-flex items-center justify-center gap-1.5 sm:gap-2 rounded-lg bg-amber-100 hover:bg-amber-200 border border-amber-300/90 px-3 sm:px-4 py-2 sm:py-2.5 text-xs md:text-sm font-bold text-amber-950 transition-all shadow-xs active:scale-95 cursor-pointer whitespace-nowrap"
-            title="센스 있는 국내·해외 여행선물 & 면세점 큐레이션 바로가기"
+            title="여행 프로모션 사이트 바로가기"
           >
             <Plane className="h-3.5 w-3.5 sm:h-4 sm:w-4 text-amber-800 shrink-0" />
             <span>여행선물 바로가기</span>
-          </button>
+          </a>
         </div>
       </div>
 

@@ -7,7 +7,7 @@ const ARTICLE_DRAFTS: Article[] = [
     slug: '30s-boyfriend-birthday-gift-50k',
     title: '30대 남자 애인 생일선물 10만원 이하 호불호 없는 실속템 고르는 법',
     subtitle: '과하지 않으면서 센스 넘치는 브랜드 아이템과 구매 가이드',
-    excerpt: '30대 남성에게 10만원 이하 예산으로 선물할 때 가장 중요한 것은 "내 돈 주고 사긴 애매하지만 남이 사주면 매일 쓰는 프리미엄 일상템"입니다. 실제 남성 만족도 98%를 기록한 엄선작을 소개합니다.',
+    excerpt: '30대 남성에게 10만원 이하 예산으로 선물할 때 가장 중요한 것은 "내 돈 주고 사긴 애매하지만 남이 사주면 매일 쓰는 프리미엄 일상템"입니다. 향과 사용 습관을 고려해 고를 수 있는 상품을 소개합니다.',
     coverImage: 'https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=1200&q=80',
     publishedAt: '2026-03-08',
     readTimeMinutes: 5,
@@ -29,7 +29,7 @@ const ARTICLE_DRAFTS: Article[] = [
     tags: ['30대남자선물', '남친생일선물', '10만원 이하선물', '직장인남성', '스몰럭셔리'],
     seo: {
       metaTitle: '[2026 최신] 30대 남자 애인 생일선물 10만원 이하 실속 추천 고르는 법 | 선물저널',
-      metaDescription: '30대 남자친구 생일선물 10만원 이하 고민 종결! 록시땅 쉐이빙 밤, 이솝 룸스프레이 등 실용성과 브랜드 가치를 모두 갖춘 인기 큐레이션.',
+      metaDescription: '30대 남자친구 생일선물 10만원 이하 고민 종결! 록시땅 쎄드라 샤워 젤, 이솝 룸스프레이 등 실용성과 브랜드 가치를 모두 갖춘 인기 큐레이션.',
       targetKeywords: ['30대 남자 애인 생일선물 10만원 이하', '남친 생일선물 5만원', '30대 남자친구 선물'],
       canonicalUrl: 'https://present.tipspedia.kr/article/30s-boyfriend-birthday-gift-50k',
     },
@@ -53,16 +53,16 @@ const ARTICLE_DRAFTS: Article[] = [
     products: [
       {
         id: 'prod-001',
-        name: '록시땅 꺄데(Cade) 남성 쉐이빙 & 애프터쉐이브 밤 세트',
-        brand: 'L\'OCCITANE (록시땅)',
-        price: 54000,
-        originalPrice: 62000,
-        rating: 4.9,
-        reviewCount: 2310,
-        imageUrl: 'https://images.unsplash.com/photo-1608248597359-00539328a6f7?auto=format&fit=crop&w=600&q=80',
-        summary: '면도 후 자극받은 피부를 진정시키는 우디한 향의 프리미엄 애프터쉐이브.',
-        highlightTag: '만족도 1위',
-        features: ['유기농 꺄데 우드 오일 함유', '끈적임 없는 빠른 흡수', '고급스러운 선물용 틴케이스 패키지'],
+        name: "록시땅 쎄드라 샤워 젤",
+        brand: "록시땅",
+        price: 33000,
+        originalPrice: 0,
+        rating: 0,
+        reviewCount: 0,
+        imageUrl: "https://ads-partners.coupang.com/image1/SL8Tnm0fHjDdunP3SKFQNYMq42CMt8-z8lpZzGB_pcB6H1MqjFDMUfrEIuoZj3wJwxTMx5Ub0ByElF8HmZAjTo9GA4oHS0D2i44w3P4j5p17JSIi51_ULe0BDZwhMBJjZnqR6_t5e1adIO87z3HZ5UctTdPOi40GtATbtGUxoKjjUcrx8Z4gL93yFYDwZv10s1J6OrlPeUlm6aroS8cvMR1h1Ko8Epp02CPVBgb05mnxbW2YMUfIfsH01qS8N8WLc8x4k48i_OINOfmBPoajuOgnUpm5QeR-T592egROr6c-zwF6HLRnq6zTBvdPqrI5cseCMrYSk6g6YdtA4UepelxB24CV58DYLTn8jAfYzC0IXgFzTSI9KqyPWjURvxo5tn3EVfMmEg0N2R1A5ieP7ZHIKwSRmIWci9Hy41IKMJad-8860za7c8zCGCEa4w3V57pkZA1tEmLOkm9eFqmxKAzd6QIx4dTbD9-0NdLVIdc1z4ierBrP_uDKSLIpwwm9UmdBQd7p74qSkDbkKZ_wFwoot1G5b1z2h4SzBTwQ650nuFFgSg-MivpPrHekMhAGfkYrK8jGydGjhLXQxSpgKfszrrSUzwJVGiGNAeD1shfZG5M=",
+        summary: "판매처의 옵션과 구성, 선물포장 포함 여부를 확인하세요.",
+        highlightTag: "판매처 연결",
+        features: ['용량·색상·수량은 판매처 옵션 확인', '선물포장·쇼핑백 포함 여부 확인'],
         affiliateLinks: []
       },
       {
@@ -192,7 +192,7 @@ const ARTICLE_DRAFTS: Article[] = [
     tags: ['직장동료선물', '이직선물', '입사축하', '3만원이하', '데스크테리어', '오피스'],
     seo: {
       metaTitle: '[2026 최신] 20대 직장동료 이직/입사 축하선물 3만원 이하 BEST | 선물저널',
-      metaDescription: '20대 동료, 입사 동기를 위한 3만원 이하 부담 없는 축하 선물 추천. 논픽션 핸드워시, 킨토 보온 텀블러 등 실용적인 오피스 아이템.',
+      metaDescription: '20대 동료, 입사 동기를 위한 3만원 이하 부담 없는 축하 선물 추천. 논픽션 핸드크림, 킨토 투고보틀 등 실용적인 오피스 아이템.',
       targetKeywords: ['20대 직장동료 입사선물 3만원 이하', '이직 축하선물', '직장동료 선물 추천'],
       canonicalUrl: 'https://present.tipspedia.kr/article/20s-colleague-career-gift-under-30k',
     },
@@ -200,7 +200,7 @@ const ARTICLE_DRAFTS: Article[] = [
       {
         id: 'sec-1',
         title: '동료 선물은 "오피스 데일리 퀄리티"를 높여주는 것이 핵심',
-        content: '하루 8시간 이상 머무는 사무실 자리에서 매일 손이 가는 핸드크림이나 보온 머그는 마주칠 때마다 고마운 마음을 되새기게 해줍니다.',
+        content: '하루 8시간 이상 머무는 사무실 자리에서 매일 손이 가는 핸드크림이나 물병은 마주칠 때마다 고마운 마음을 되새기게 해줍니다.',
       }
     ],
     products: [
@@ -220,16 +220,16 @@ const ARTICLE_DRAFTS: Article[] = [
       },
       {
         id: 'prod-007',
-        name: '킨토(KINTO) 투고 텀블러 360ml (화이트/카키)',
-        brand: 'KINTO (킨토)',
-        price: 29800,
-        originalPrice: 34000,
-        rating: 4.9,
-        reviewCount: 4210,
-        imageUrl: 'https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=600&q=80',
-        summary: '사무실 커피 머신 높이에 딱 맞는 감성 미니멀 텀블러. 뚜껑 세척이 가장 편리한 디자인.',
-        highlightTag: '직장인 애정템',
-        features: ['이중 진공 단열 보온/보냉 6시간', '부드러운 텍스처 파우더 코팅', '입술에 닿는 감촉이 뛰어난 마개'],
+        name: "킨토 투고보틀 360ml",
+        brand: "KINTO (킨토)",
+        price: 23900,
+        originalPrice: 0,
+        rating: 0,
+        reviewCount: 0,
+        imageUrl: "https://ads-partners.coupang.com/image1/pDrtTB5O4nqDNgTVpEkhj6by3KgqWneBqCAk_k3q_itqHwRzy-ubtRiZWTkZpMO29gxmd59BCrCB9EJ82ty6G8l1O8PG-Rb7ynsJhHlxzH2qIK-n_6h5iFTTjliK7-6n4N0Xr_-wWZ36llmL3aJ5nlApS6Rj4gMtX5Ho5AZgx4_hR0eScXtYEycIqmXOkeMY8IrcO7qbfXtiOJV_0PGHik6O7Wn-GYdq0aYz1pjliN0yLdfhxgyj_SL5EjLXqpGvT0T59WGyu8lfBEh0avAQh7Di4P3mt89-okbTWtpUobenK2zamnpXAxnyVHfPY5wr8xSR63Okl-rzBKtHuP9xqGFZFvoaiPji63w1tJCPVoZ1Jqu9jij6zD3hRTNnCpFoGA7Oc0XvjZhBqQaVqU7GepWu6dUsT0yqDNqatHOtpooP7HNHKfuocl2x16DUTewRbubfGFIS4ntxElDhQzVfH3LqA6aZlu53yxUBbKitNNnTho7alV_DjWf886Ii0FVz6zMK1CZ-YctKUJE9eiiqGY9c0uNy6dFZ04Dt40CDbd7j13iEST_d_4I=",
+        summary: "판매처의 옵션과 구성, 선물포장 포함 여부를 확인하세요.",
+        highlightTag: "판매처 연결",
+        features: ['용량·색상·수량은 판매처 옵션 확인', '선물포장·쇼핑백 포함 여부 확인'],
         affiliateLinks: []
       }
     ]
@@ -530,7 +530,7 @@ const ARTICLE_DRAFTS: Article[] = [
       {
         id: 'sec-2',
         title: '선물저널 선정 여행선물 베스트 셀렉션',
-        content: '실제 여행자와 선물 수령자 만족도 조사에서 상위를 차지한 검증된 여행 추천 아이템입니다.',
+        content: '여행 중 사용할 세면용품과 출발 전 짐 정리에 쓸 압축 파우치를 골랐습니다. 구매 전 용량과 구성을 확인하세요.',
       }
     ],
     products: [
@@ -550,16 +550,16 @@ const ARTICLE_DRAFTS: Article[] = [
       },
       {
         id: 'prod-012',
-        name: '트래블러스 초이스 프리미엄 모듈형 압축 여행 파우치 6종 세트',
-        brand: 'Traveler\'s Choice',
-        price: 38000,
-        originalPrice: 48000,
-        rating: 4.8,
-        reviewCount: 4320,
-        imageUrl: 'https://images.unsplash.com/photo-1565026057447-bc90a3dceb87?auto=format&fit=crop&w=600&q=80',
-        summary: '캐리어 내부를 2배 넓게 정리해주는 방수 립스탑 초경량 여행 필수 오거나이저.',
-        highlightTag: '여행자 필수템',
-        features: ['최대 60% 볼륨 압축 지퍼', '생활 방수 및 통기성 메쉬창', '용도별 6가지 사이즈 구성'],
+        name: "아크디 여행용 압축파우치 7종 세트",
+        brand: "아크디",
+        price: 23600,
+        originalPrice: 0,
+        rating: 0,
+        reviewCount: 0,
+        imageUrl: "https://ads-partners.coupang.com/image1/eS6kawTNSosomts6eXZmh9-ux7f-xZA8a3pWJpkHmcqajwNbcZjLegj6Gmzh2z8-fyI-2wdurSViBa3RCvYOBd2WUZhyBOzFAILZYTqFQrVhglW5tr0bsjEuS0CkFpAlBzpOJWhc6iefFVCFM03dOi_1eGzrZEvA1r8N1d9DncrMzgT4RmIj44JeeW0uFjbdLKPJuFmOFDrlx2UN3_8u6wn4V5LW7fUCpOA_vFL_nMutl0SVeVdzh8NaQzn2_txi8ZeLy5z6Yy5ppiEQ44hS8JlIhQqMGwkIHFQaVFm7_LWqv8KY5ZS0dcbSyB0qiefhIiCt7lILY-fbHV01uFKfFW1yxZz23NHDHMmW4kOOrQ5tPbmimM992PMAioI7hzf9uXXc8Wdv9jbHG5Mr7pqDN9uCwp9gq01wlXX0gufM8ueOg01FqnhtIousUj6T-21eS3lSkS5Sh1I11F2EtUPcGL-mz2PXa-p1XwKMUpZ2pV0yKJnuH7SjzNELMqFZKa2Zf66SNfktZf-IigEHSjxkFLzfSESqwRQC",
+        summary: "판매처의 옵션과 구성, 선물포장 포함 여부를 확인하세요.",
+        highlightTag: "판매처 연결",
+        features: ['용량·색상·수량은 판매처 옵션 확인', '선물포장·쇼핑백 포함 여부 확인'],
         affiliateLinks: []
       }
     ]

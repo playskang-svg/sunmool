@@ -45,19 +45,49 @@
     ],
     "deal-009": [
       "sunmool-coupang-nonfiction-duo"
+    ],
+    "prod-001": [
+      "sunmool-coupang-loccitane-shower"
+    ],
+    "prod-007": [
+      "sunmool-coupang-kinto-bottle"
+    ],
+    "prod-012": [
+      "sunmool-coupang-arkdi-packing"
+    ],
+    "deal-001": [
+      "sunmool-coupang-arkdi-packing"
     ]
   },
   "pending": {
-    "prod-001": "정확한 록시땅 꺄데 쉐이빙 세트 미확인",
     "prod-003": "정확한 오비키 레더 키 오거나이저 미확인",
-    "prod-007": "일치 모델 조회가격 49460원으로 기사 예산 3만원 초과",
-    "prod-009": "원본 구성·가격 불일치 및 선생님 선물 법적 조건 검토 필요",
-    "prod-012": "트래블러스 초이스 파우치 6종 미확인",
-    "deal-001": "트래블러스 초이스 파우치 6종 미확인"
+    "prod-009": "원본 구성·가격 불일치 및 선생님 선물 법적 조건 검토 필요"
   },
   "providers": {
     "coupang": "API 수집 및 검토 완료",
-    "brandconnect": "Chrome 확장 연결 대기; 계정 내 캠페인 미조회",
-    "linkprice": "Chrome 확장 연결 대기; 기존 원본의 20개 링크는 수리 서비스로 선물 포스팅에 부적합"
+    "brandconnect": "2026-09-11 재확인: ChatGPT Chrome 확장 미설치, 연결 가능한 브라우저 0개. 계정 내 승인 캠페인·매체·상품 링크 미조회.",
+    "linkprice": "2026-09-11 재확인: 계정 브라우저 미연결. 중앙 원본의 20개 링크는 수리·이사 서비스이며 선물용 쇼핑 링크 없음."
+  },
+  "reviewedReplacements": {
+    "prod-001": {
+      "key": "sunmool-coupang-loccitane-shower",
+      "reason": "미확인 꺄데 쉐이빙 세트 대신 API에서 확인된 쎄드라 샤워 젤로 상품과 설명을 교체",
+      "checkedAt": "2026-09-11T05:50:20.992Z"
+    },
+    "prod-007": {
+      "key": "sunmool-coupang-kinto-bottle",
+      "reason": "3만원을 넘는 보온 텀블러 대신 23900원 투고보틀로 교체; 보온 성능을 약속하지 않음",
+      "checkedAt": "2026-09-11T05:50:20.992Z"
+    },
+    "prod-012": {
+      "key": "sunmool-coupang-arkdi-packing",
+      "reason": "미확인 트래블러스 초이스 6종 대신 API에서 확인된 아크디 7종으로 브랜드와 구성을 교체",
+      "checkedAt": "2026-09-11T06:11:59.819Z"
+    },
+    "deal-001": {
+      "key": "sunmool-coupang-arkdi-packing",
+      "reason": "미확인 트래블러스 초이스 6종 대신 API에서 확인된 아크디 7종으로 브랜드와 구성을 교체",
+      "checkedAt": "2026-09-11T06:11:59.819Z"
+    }
   }
 }

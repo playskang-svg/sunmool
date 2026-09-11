@@ -1,0 +1,267 @@
+{
+  "collectedAt": "2026-09-11T06:11:59.819Z",
+  "source": "Coupang Partners API via linkmgr",
+  "subId": "sunmool",
+  "queries": {
+    "cade-followup": {
+      "query": "록시땅 꺄드 쉐이빙",
+      "products": [
+        {
+          "id": "6825809759",
+          "name": "바버501 쉐이빙부스터 스무디 시카, 1개, 300ml",
+          "price": 27770,
+          "priceFormatted": "27,770원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/Rl7AcNPqzfmi0R3JRnhTpb2Zh0f_PUDi0_WL6klEb9I6X9-4NmGzeZeJOZnf4GnSl5Q6t5J-HV1oou87rXB8xw0y1H7g5PLyiYVGEyjCNkCZWlQywtPsLAp8AQk7LVZgjkC664VHKggRUG1UH2Ma7qo2HT9TSYvm3V-J8Ceg_JmFaD8KiG6Wc6FSdpMxAbYDL1WUvbp9sG2b509OpmZmiLeJPFrKjQqqVk_eo-n4XjwB7fPPtpCAgIsOjHn81aqqbCMVSpkylDLTvIGtEEClpgXEGraKgSKGLMRvUiUlKxKecbuxIfafZsMNQTtF2WyxBJ20Ps4bGN0SqUpfzvDrBoLdTk_7qSMX2HPyR64DxJ8K5GzwP_DcIZJkY5vtAmy5tjA8hib9KV2-4yfOIKVx2S9QfwOdT3PN2dHcPWILWvG7i79pewwlAelcQIxmMqbw3Ci0vgkdGISp8QFBLRivHiXBfyICkT542AGn9bYH3Mu30-SGMhb_EHrVTKBxfs6fEooo3NCr2D06DA==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=6825809759&itemId=7680009095&vendorItemId=91104363872&traceid=V0-153-24ee0e3f1e04a468&clickBeacon=b57a7080-ada7-11f1-8d46-6192a971bcca%7E3&requestid=20260911151204028275391604&token=31850C%7CMIXED&pt=1&slot=1",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "7313554009",
+          "name": "바버501 쉐이빙부스터 스무디 비타, 1개, 300ml",
+          "price": 27900,
+          "priceFormatted": "27,900원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/uduxDTxIPBf1taLUuQEWSDt1XV2DmXdFhtyCGOQY81doW1API7k40XBgFl783hIZqzUd8JdpOAYiCg-ImTqIbW_QQMhQ29GnKZ5jlKuzhuiW1ow2ILDjDL5ZcWjuGDylW-FIxyp6rnRWLLlr1fOxzZ4VNTQl8Y7aKveqaue0iDddu5oytnPtb4qEYpY8lvUnhWY24gtSYZxeHOKnOHEoXTDtrFCU7KFvTZbT9Ey48mbWpuWmkZS7_cvHGVKki2sXzeYEpwVrsaIhuS0Yh653QelWyMtBiPRoqiQrmJg2J1y1TDVH8rFaA4QUIaUrAmOoCSQ93YHzyd28hVHMP0yequd0Eg2Uhfek31QYOi_-DessEW-rjjxCwpmDa0h-UoNu4cEPJfGu9mDMaAQAt6cUPNwmczMq9xXtUOYLdh6ZZs7P5W6oBOfo_j8si5VKxn17wlatoNSN1fS8BFw0AsH4_D8YXl2Xu8iQCTCdNVxwjh3v4-71Bc6AO61w0NObSwrbWTWQbYzYj9xukVcgWw45wLcUFJ9SNcv-",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=7313554009&itemId=18741415760&vendorItemId=91104341893&traceid=V0-153-cf0b231270e40f6e&clickBeacon=b57a7080-ada7-11f1-a16b-234e767050e2%7E3&requestid=20260911151204028275391604&token=31850C%7CMIXED&pt=1&slot=2",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "324540553",
+          "name": "바버501 쉐이빙 부스터 면도 크림 그린, 66ml, 1개",
+          "price": 11390,
+          "priceFormatted": "11,390원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/awRdGzmJQsRsH6GRa5iOj-Aws9vTrUmQQEirHlTytcMxcjbtcvA85u0JoDwMagBQLJc-0JT3NVYhOGFQjvUJREF-uAzbGrbSYng2aRA9hWUYj-O532z7g-aX-WCSLCA_c4h-ECfMaNxCLzOyXLbybpLuK7HuTf2H_j_XPFLTUpRaBGARC_jJTLdsmNjq0_SvK1rTE5W6XXEotIRfncip5KV_3k48YH1tVEwRPCjime0rJog6r1gWVoFA86PDiJLgnmFpui0oEyO4RzubMivE6iJZyyfKgk5re6Mj-6_VrHQZQTOOHJPhx1-448U_CRJROSY8T8iUuuEcGFeKupGQBNTdxbmAiCSyw5yiEqsbuKj_-C7DIvlTcAkHVjOiC70jbiPVGl0h9v-mkj6mnMdTA1WpuYB8xPJq3JZ6CQeSL_zIGPDpEDfDxr4DpV4F35Dcr7vPqfPnkTrt_HpOoTwb3H_vjFmXLicCsyGUDPmbiDMMUC5VC0SVdySVC1UHE7QuHnEG",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=324540553&itemId=1038945438&vendorItemId=91052223675&traceid=V0-153-4b0d2a3ccc877480&clickBeacon=b57a7080-ada7-11f1-8793-c0a6f9bbdd3b%7E3&requestid=20260911151204028275391604&token=31850C%7CMIXED&pt=1&slot=3",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "5307842167",
+          "name": "바버501 쉐이빙부스터 스무디 차콜, 300ml, 1개",
+          "price": 27900,
+          "priceFormatted": "27,900원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/Jeo0eKO7UiU04TrwJevMIOgvDsdRrZVl_k6zJSQwsNFaviDCdomCeIAGaQSX0ZkNIHvdeC3g7BDfwxF-3aN4y1tr3tPpeAd6tHCeFGTxKyFayo4AFUkP1EkWOisJoTrSGdvQYvKZKSNYpoqNZ2km5gRywo0_bzdsqshKz2opkDVem_hCJ3HBe7i7L8cQejdLgeIye8jSoqJMzlWfVGw-yUZHhoVktPhIj_hKM9d75d4e2LaUiLc7xV436LGcs-qGCXGAnc5WqtOZi59aPhaY2YNFIwCmu95FarE76RDzAfN6LkY0HmDY5VMlRByD3QeWVLPMSAHaQBClnlZUJCNVOI33GyDLdMffUDqziAxnnNt6mBQsbyznGEqa73RWaSdKrc8mzI9mFjASv1EjJvkuXUyXV-N4SMLQe60b102pZUWd00qYa4j_BabxfGW-cAf90a_h0c3jvSN0OWgfpOUOlXPIMQiqKB9cJd46wSata27P4Pt0zMVV4X1uW0FXpUQ4o36-_E38DDKiiw==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=5307842167&itemId=7680009094&vendorItemId=91104514407&traceid=V0-153-d7b6e2c5be663720&clickBeacon=b57a9790-ada7-11f1-8af1-79a419303d40%7E3&requestid=20260911151204028275391604&token=31850C%7CMIXED&pt=1&slot=4",
+          "isRocket": true,
+          "isFreeShipping": false
+        }
+      ]
+    },
+    "orbitkey-followup": {
+      "query": "오빗키 레더 키 오거나이저",
+      "products": [
+        {
+          "id": "9232616555",
+          "name": "위즈쇼퍼 모던 래더 사각 트레이 현관 차키 악세사리 소품 정리함, WS그레이",
+          "price": 15000,
+          "priceFormatted": "15,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/RJh5i9-ZxFdKER4_RAL7sq3h8d0abKIkoapkBva9HqYyDByMdAqtVO2qVaJC4Bqk9BGppjPZ736LLaolrVyH8ESht-YjUf5WdNoeSKqpDGYfWCR-lqFV44PvX69yaErBdNxNcvPeoEP3a9UwhDj1Oxa_QPG4l-SSIWHQcprfGOAEv4qEHM3YWH3CC6Tzds0012hGLWoA73bwAOS3jeT7MVSL1ZA05x2p1xHz3cFckRUmrFtzqf6rR8oLXyleCcV307vOUd-bzgVgT4X9TsaLzMvPNlIzjEcJbLHLDqk3Vq_AfAmGDeumEiShGJ3JVGl5mZ5LRGJO3Ehfz1AtV_MazvgQhL7T9e9wmxryEmK74VNYbLAiGP3zgSCci6OT8if7oxh8wB0AZLADcaPNApreBUxUh36QmKievuGNd8UO6mvVf-P13idi4ir73y7UGlao5j87YV35ZAW1A4KG2Hg3z_YMiNod_ZsTIiQaoYtHyEeCSC8-Lcl73CnIlI6uEV5iFlj2IufCKf-EqC5CjssVaHfYxJSwQ2BftIGylgHmJ8I=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9232616555&itemId=27293036029&vendorItemId=94259785206&traceid=V0-153-a4979f2d9f3fd3d7&clickBeacon=b9765640-ada7-11f1-b1c7-4fdcaf4242e5%7E3&requestid=20260911151210728170362366&token=31850C%7CMIXED&pt=1&slot=1",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "9232616555",
+          "name": "위즈쇼퍼 모던 래더 사각 트레이 현관 차키 악세사리 소품 정리함, WS블랙",
+          "price": 15000,
+          "priceFormatted": "15,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/d1JaLYvfkYMmUMHRd7BZLpXKlkdxrXlgpLSzlITPgyxa8FFBjW4uFU0yjLcddOdkE2IJADbWTjX7l6jvOxM_ZxZFh-2az0FWp2LwZP0LrpMJ-HP-mp7lFBFdZYUQLH2fAHS6eY3LpXCnP5UdjSmy-rr_nWsxlTXVK5yx-M5ADz4gJueZMBlyCkrNPXqVHo2PTnYHtjyguvAIV_GG-eGsDZKSG-oRF-ByAnQ0p0gcUFeHD0zQvjujoJPbT1Gpn3FcRcWJxA6FMGjZih7aSMa3unO4hnpgU8Tb-MLKJGOsI0kwIAQh1w4noeFNF2Zez21ZIxQPmF04kkChgETvLJxPHx_JXrr2oGWNzsWRtLl4FwuOiJ-TNvhJBTLA77QsJGNbXHihw_sTiECfJgSF7VkQpJXoDFqpub2XIDIi2VXSDoVeagQfiCp-WAK-eC8Hlzg9vbs62ktL7jzKHyQs2qFOk_HAYXFO-whZ1GhW8sapxZv4DrbqQS7WvXmvF_zPnznpUad2XhjBNk1ukWGzwwdIUng6xgCG8IbXQr-utDy9ZA==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9232616555&itemId=27293036033&vendorItemId=94259785205&traceid=V0-153-a4979f2d9f3fd3d7&clickBeacon=b9765640-ada7-11f1-b650-37c4e1784183%7E3&requestid=20260911151210728170362366&token=31850C%7CMIXED&pt=1&slot=2",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "9122162875",
+          "name": "그리트 데스크 다용도 서랍 오거나이저, 화이트, 1개",
+          "price": 10170,
+          "priceFormatted": "10,170원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/1JETFe5s6WeIfpKE1L7Y44-rx1aeUlHmb7o8mif3ClCnWpCE5PrsTry-SWrqqdURLk_RzuGIaFKut758E76pdELcqqhruwzIbm5wPK_HSrwHauAV2tUfPFch_2fzPbZNbUUc1itdYE8_Kq8yb5tChrPma2dE099X3DAqSd8BudcaESyKPzwTMzNVAE2UBPYap0W5vWQUn7oEb5MvSPFUPrQckzJE27U6bJvZQyR-RH3VLf5N2DfBfjc6BB8Svw8L7i0pCuM2vJTe2aYfXMUF5FaD0jRpAhGnTpWqAwzUy_0bQcH49HS6dBsRL3JlmRqOxeMuCksXJoFppXp85sfOCM5HmXO6vayvw-ipM17k_Hi2QIPntHxuZ3Ju24fOmaPyQNgTtVkPoDGTUYH8oJd2ihxwOmSvv5s4Z7zSzFTncpQaqdhCzGTpjf5EmG7K6suA1GHqd7fMD3ci1FiQwHlZ23dTz7c6krxAODSWjFzFXh8od5p4hq9F-3o-8ARwm6M69zQLSiI2BywSaKeqC4ptVw==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9122162875&itemId=26833399166&vendorItemId=92515327388&traceid=V0-153-1de79c4025d4258d&clickBeacon=b9765640-ada7-11f1-8086-09b027debc9d%7E3&requestid=20260911151210728170362366&token=31850C%7CMIXED&pt=1&slot=3",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "7730238865",
+          "name": "픽커스 가죽 다용도 오거나이저 정리함, 1개, 블랙",
+          "price": 12800,
+          "priceFormatted": "12,800원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/3e0wy-rTumRYNlHl3eQb4bqSLg97Sqc6-6xk9cSlIRq029fbaVgdT96YXNrVVjyPBVBeYI4HledRJXi_UN4-v5Fbop29O1v7zGzCd9w14skPa_F5NqlvsP7tV7YkBxBevm8HUIXm0AlMOV9L9LgNZTQwPvhP-ZW9eZsOUD1nyXHCvh1K_sOOiRGvqiiayvVHe2PAD3XUjgKMOCU0jTZ0G7KY8n0-AMS0RDlpvMZW-qE2-mc29GtFTeN4bO98nUABeveVzz9tPmbYa9WAubXZIORrE_WfvoMT02FyinchW1oBLuvd3jIcI4WFy-Eu3mQCD9K6XRnc32evTk4X8qSdNLbzUItdA76ErhFd0XXV-aAlLmQYbvfefbvaYLh3wQsguHBL0e6d24OF8diJrpGTBmMO9N1fiZLm8wMOellXKzk2CX5Wm7_evKcaI2jEkwvU8-3OjXUe2WvYdLFclb9I1qjeDpKEiF62zYBWkluVL8Q1p6pm9czrZNt5XdIJk9o3nZduzb1_mFSvPGX-I-54oc6c4a57TREFWATOaTgY",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=7730238865&itemId=20770428278&vendorItemId=87969023751&traceid=V0-153-2ae078a8ae597d70&clickBeacon=b9765640-ada7-11f1-9cdd-c1449a7e193c%7E3&requestid=20260911151210728170362366&token=31850C%7CMIXED&pt=1&slot=4",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "9494416606",
+          "name": "라이크스 데스크 오거나이저, 화이트, 1개",
+          "price": 5300,
+          "priceFormatted": "5,300원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/yf_L6SX19OXUVBrAyUW6dOq6MVfaF1cmW75kHJ2a-zM7jkscIsVaHnco0MSZjf2FFJnpyMceZJhDh_z-Mg57nuSgbc4ZVWjkrNvKuVv6ZKS96sCapAzXBEwfNZ8QNjQ3EDU0RopdYUdKKN1J1OI9DQuGHToI85aTcJGmLgyjap5eyziYra9EOg0UfSCqdykMGDTTrCzWGFMY0uBX5jdkF2UdNHZoqJc8JaX30Px_HWiuzPjGDsBo-rBC2DZqsxQKw0JUpzD1q2MRgdHio0R9TBlnhY4baJKvC3Rhp7lNHAZdqOua0v2q-MHfZTDHUgoQilK7i74TsVUP-xfzzh5UqekUDKiy9m3_etNXiXN5A7rs2mbsLbHjT4EL4mW413yrQk7pjY6BwkCmjklqJpceAcgDjD-eL1WpMoAgzMywwDdJtnqQh87AZbrjEikFTMIkf42BZvpiF1S_rwUZW90Lh-Jn4OjnA_4DgEvNflm2qVjhRJLdKvllmPjaFqIG1uZVeuVC3hXEMdVDj6iM_cIq",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9494416606&itemId=28280010520&vendorItemId=95233029585&traceid=V0-153-d68e93eece3b859c&clickBeacon=b9767d50-ada7-11f1-8541-5b85501f3ab1%7E3&requestid=20260911151210728170362366&token=31850C%7CMIXED&pt=1&slot=5",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "9723253571",
+          "name": "오빗키 Orbitkey Cable Organiser Pouch 키오거나이저 열쇠고리 키홀더 EDC 가죽소품 해외직구 정품",
+          "price": 137800,
+          "priceFormatted": "137,800원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/Uo-9JPiVeaLk-p15Ul-RPdfT5EinXsG_9Bw-XCopytzKk_qzqRD_3GjcfwFp8TNuk7bV8Irvw5UAEhMcR7COyzQ3L0D6wYnyHVZuhC66W0r2SJYKtzxsW3TQJ8d0jfqQBZAk_HZKUgnArjtYpWGq8bCdVY-UAioah_KgmOEvVPAn0rMfM62zyE5VF5klbeS7JbK9q0gjqx2e7Esbim3aPWXco-0ukB71k4j8_ij22-r50BGcTUvg4oie3OCg9JWjb6y_pJOfJZxPxo1JYS3GfvR4eoZGZIaGtg5mew0NT4KpqNlOtduiHr7n1sZQnxuCJdjgKcDzARGCu2wbQAQaE88_CVFMH99TTeGnhPyqH1WvI3bk7dwKbu8YnjrCE2o5k9gBn6_8q7RHh68ozcVAkiT1PJTHfVtWkVEIl1kEvxxGAap0_Aew11Htz6PTxn6MWJP5eaERYcY_cHeMlneTfpXZEvs7ax6B_39wd0VNmfWkRCxGd-H9bnhWos7TR5CVXh79UBBXNEpmItZCtBeobmpXh6JwHqixbWB6rDeEaWZb3fFte1M0vx-cUw==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9723253571&itemId=29097570720&vendorItemId=96023018946&traceid=V0-153-c025ae9c14e28eaf&requestid=20260911151210728170362366&token=31850C%7CMIXED&pt=0&slot=6",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "9723254027",
+          "name": "오빗키 Orbitkey 2-in-1 Toiletry Pouch 키오거나이저 열쇠고리 키홀더 EDC 가죽소품 해외직구 정품",
+          "price": 171600,
+          "priceFormatted": "171,600원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/5vm3u1t7RYoRA9lO5t3HLSPPMz_7YIrpNB9juwfT6wz0dmojqs_P61MXdZgYdV0vrmDxkb6zx6aE-pOD3cwP77ezfmdx8z3n5lFQRfjh4X2XgYGqcdzcXI8JuJL__tI7yNMbLVkRuUCAa7PiVAop8CY_nM7JyI3oHjKe0fKN57prqk4XcRg-YFfDNm2ayH46JsmpzJQjqqq-_2lPsZD50iNQUbFI4Sm9b6cB00gu2Hdl-eihTTDWuXdqINQJK9Gtu5tI1txDjdaUSBVdUlHloM3tdnwBzEB8x2yE-GzLQ1fh0seANXVIRvuLF23wTgoMNFhKHAear-b2QmI9UCodqUMP9HHFQ3WFeFB0PSFRU9bT23CwPqacFvNR4kinZv29SNszbcA43b6lVSwFkLUuMTTFcVbm2OZWEU-Sc3o4w6jnPoR7HGzQnkDpydBk2HOeUspyAzqzEPj515Tq79_ssWPLImEHZ4rWj3-qKArxW4vJHGJdfGPq9ytHtVvO7K1GOqXqxSUS8JvR_LFm3ph3l-BHJX-xkkgOFd6fgIZakAINHfCLR8gthqXhOQ==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9723254027&itemId=29097571849&vendorItemId=96023018081&traceid=V0-153-fed5801bbe44192e&requestid=20260911151210728170362366&token=31850C%7CMIXED&pt=0&slot=7",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "9723254692",
+          "name": "오빗키 Orbitkey KonMari | Orbitkey 2-in-1 Tech Accessory Pouch 키오거나이저 열쇠고리 키홀더 EDC 가죽소품 해외직구 정품",
+          "price": 155500,
+          "priceFormatted": "155,500원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/MX3PPH4PiOwIILvGMaBic7u4LD1SnY9Vu_gTGvTsPCiHHj7s6hyTjEVszVigatN_Tgw8WaVbR328FL_dj_-BEkyvGNk-vEqa7KhUdf6S_wqfeWZICW6kFGNnSabYTIvFO4CSXAOcDxIiKUWqG7vgptHKkh2f0YTW7UqjgIsDXPhkPjOLT2h3E7866Rwarw30NoPpWHBQyujHc93UMOGknvqE67n4jCSSIi2mpC_fZkv-PTawg__yghqsoG6RiHgA52HLpdIZXSDbZUX8f9dYgHH8S8IHCGNGDCiT_iMIoG7B8hptuSigqybOTDo7h7AmiPjT4eOWaaf5kTWmeITcuOtDfbOOxO-DOaayNGZDsQuVZgZ3fvBTJU3OpeaHeBEFPJh9zPRZCU22XsDAR68LHs4LN_vaK6QbxwP329cPkBVT8RM74JFR7xCLR7HSQPDpficNH8As8IgGVzW9t44GJFCBuGFW6SjcWCqTEzQQGkYSEJUHKY-B1aJoXX7X1Ed9d0ghmSQfWPE66ueUB1jAa3oS3vqr-276SdxiyjhrqewF697LwCaZA_2n",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9723254692&itemId=29097573580&vendorItemId=96023016762&traceid=V0-153-46ce8b95b6210195&requestid=20260911151210728170362366&token=31850C%7CMIXED&pt=0&slot=8",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "9723254837",
+          "name": "오빗키 Orbitkey ID Card Holder 키오거나이저 열쇠고리 키홀더 EDC 가죽소품 해외직구 정품",
+          "price": 128900,
+          "priceFormatted": "128,900원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/iB1XM2YSqpKQ_qRyiJyL0YuxmOJ8ReuwO9DTCN3Lbycx8l1nHOW6lNeGjdh4PrY9JyzvZmijSkwd9KeGepHXHteAU7k09K3VjAOw9kSqWb-AZws5kHrle-53VAAXnzt7Zwt6UhlvhTG_w7eTt6qxTkT5jke4DSbvW7ciwj5HcRV7d0zdBESF2PzT0aMiocvhkDofDA86L_6JXLdrQRyyitnq_YelmZ59-zOYWde3_BNY2w8jMUqL4FMrJ5X6sgIwzdTMR_xJW--tag4FkTBOpj-NiL6TyV-Vxat4Nimmfg42FDcc6T96bDxU40-v2UtQSprUgBFsD-QMmBaTDZYBVg4z2Eimx5GeungxUP7LA9JXNQcWVP8z25C8M7QgpltCQgJqZgtIEW2yqFY73LG49yznSrm32z30DCzVl24Qh1EUMer8I4T92CNMTeFHDnVv4i9r8gcZ655I7rc4JOA2XsOcbyhLRtvOagsU0suejZIzoEoO9oYFJq1h6pj5qk4B2v9sfPhWplpcEspBCWWkyZ94efYIAi98H_ozPrzwHWYqD53cd2Wi7wI=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9723254837&itemId=29097574004&vendorItemId=96023016470&traceid=V0-153-d8e3d25cc8476573&requestid=20260911151210728170362366&token=31850C%7CMIXED&pt=0&slot=9",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "9723254631",
+          "name": "오빗키 Orbitkey 2-in-1 Tech Accessory Pouch 키오거나이저 열쇠고리 키홀더 EDC 가죽소품 해외직구 정품",
+          "price": 155500,
+          "priceFormatted": "155,500원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/erUGw4W7dDW0QJpuei2p23oRV3xFPNH8fOHM6iuj5F-OOLtlUVUOBDcDRIp2QbQqFcTUYHfGGwyvRXCUstt_42DzOIJIjTs3ML9AJQGS94li_5FQHYN9TbOD_wt3-RE0grzAK7oyUqMmIxcPNiNDTN4AfLcGTDCWhpHoKSa38-BKNkgYFp5rrTzVMJQmsOILl0JX-Vtbj2hv6xRZn-TRD5PGstXiv_LovEq2j9RgZwEBqPuUUzzZNR5bycwnReEWYSY1UV3YO8N5aUQmpXCAqWFPBLL4txfLlmPJqsTp_doSJi32rOLxfHVWVaFmetZyfU8oWOnUniCZj_UcRQif7pZQ97EmocFpKg6vSwAyv0OUygCbgyNgicpb_37Qqzh4Jlb-HxLLoed8AvfnY4gyBhm84s4CllwYB0YZ7agXLGmuQhSifI28KiKeb8hDoEcGXCuwl1CCzfxDyKJTypidu9O9pnG1yMg__G6kbUTM2YYJQ6Pb_cxEVbAX9u_7ASKUGMzehiG1UDFwZ3ogT_KkIV6sIHh7BIqb1n2qyVM70nsHL-MTm5n7zCJosw==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9723254631&itemId=29097573438&vendorItemId=96023017023&traceid=V0-153-ffbad94f3290a4da&requestid=20260911151210728170362366&token=31850C%7CMIXED&pt=0&slot=10",
+          "isRocket": false,
+          "isFreeShipping": true
+        }
+      ]
+    },
+    "kinto-bottle": {
+      "query": "킨토 투고보틀 360ml",
+      "products": [
+        {
+          "id": "9567324317",
+          "name": "[킨토] 엑티브 보틀 950ml (스모크), 스모크, 950ml",
+          "price": 38000,
+          "priceFormatted": "38,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/t-KkqD6Pu8oqnsdXt_y9BuJx4iHjxe9Fgi0UyFaH058EgK0CX9hUktaij_zDdt06uOYEuV70eyQzstjJE_WvFo0_OxU4vlJ5DMmWtfpoRI7-dfKDC9ox4JMpPwbQ2R4iz4FEfj_-gNKRC3Ho6ZqLAiZtnQGpSXSOBmunI8QTr6HQGRhSBOWMqQVfp0gg2mTSV-Rw9qifKxDw93BMHRp-oFfzqP3weubP-dXEhe-bWZWD4C0uNdJTQwAzpEKVLouDHJeFaWHPeVDLa76M2Mwz6H3HWk_PeOHYcu6BjUYAzIcjAcqlNN5wpZelHNPK9kyouU0pdnVGYqJRepnmQDPM38isirlWhxLZmmjVzlahhzPrg7MAJ3xk2W3KSSvXbpeye7dHDl-Afg3WZ2Umr1RGynrtsf96FATEwUhoU0aovrfKqczlS4fkwJoqBIfgkDExh9MVistyIzqPCKuFbdTLNtxOi_E9uTtTczrmaqdcupK0TNisRjbsU1DfVifqKLE-1PjU76oXwZqipKV1K_BI8kMwspnzOwM=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9567324317&itemId=28553864209&vendorItemId=91678714666&traceid=V0-153-c3ae68c3dce38aea&clickBeacon=bd7cea60-ada7-11f1-8f50-c0047ff8c886%7E3&requestid=20260911151217442096114953&token=31850C%7CMIXED&pt=1&slot=1",
+          "isRocket": false,
+          "isFreeShipping": false
+        },
+        {
+          "id": "7654339503",
+          "name": "MOZ 스웨덴 나혼자산다 보온병 포스코 316 스텐 대용량 원터치 손잡이 보온보냉병 보온텀블러, 오트밀베이지, 1300ml, 1개",
+          "price": 34900,
+          "priceFormatted": "34,900원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/e4sXNZqYD-r5jBR8e4p4nrqIuHX42zg60xLBXToEJ80Cd-BoCEU-URmsYZO8ClYkyf1pDqZV_9oWqIYDNmetC2KXvZ-nkPqX_TnVk9rciSNLBPYhUTeYX5K3140iNR7iHV8YNOcGmmYk0naGgA_mM8B0ZwqhaKqWl6qcRmKFFKW03yQNjTzEqG_06zzDPgbqKiPYFEHQtJKkRpk4a5DUjjycAb2JqiwTie16vHl6buqB4h-kkTc6EaC1RtBeY6cBZA3zE1RKFpX0omGrzGqS847VZ_YE2i7nQNLNbljc7MFJxWKkhzwJdoqKxPZK7VIR9ES7RYLOltZt5sPTiDDBeImdTehWzd9qoaNZ2eW5tJYdK6yZ97qvrNuvJCsrjBbnctelHWwLdoLgBHLOg3oXE6YJil0VMSdJlZeY91RnGCvJrN4Ox1jB4AOkGmP5SxgsDAWaILuVpbNR9dqJJmbkwpZo3xuFEi9yMThFXI9ZijXiEKLmiszqzHp7d2hgtFxQdTQ4bgpXYQiU-vcQYD1cZFxnp1SAzawp",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=7654339503&itemId=23815100034&vendorItemId=90838869383&traceid=V0-153-f0f413d48c88e29f&clickBeacon=bd7d1170-ada7-11f1-8bd8-1aab02502eb2%7E3&requestid=20260911151217442096114953&token=31850C%7CMIXED&pt=1&slot=2",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "7654339503",
+          "name": "MOZ 스웨덴 나혼자산다 보온병 포스코 316 스텐 대용량 원터치 손잡이 보온보냉병 보온텀블러, 포레스트그린, 1700ml, 1개",
+          "price": 38900,
+          "priceFormatted": "38,900원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/dNEzslsJNJ42z9gXdErwNR6IgwvQnS6vn7FI3CTWj8kMvmp0QJHxkKQ7efNxEW0FsJ71m9wjlg97O8gRm-d780iKnHNS9dufQ-YT2g8R9EpgaSSdcaPRBEvO9HF72Ke7vrVr0UsbJ_SNNwakMDMbf169jvUjbOswpM3UbYGAqR3YPY8nt9OOvFxWFQgjztk5bAvelIyv5IB9HeJEQI7U-n8xzVH1qAdtQ8uW-x7prowU0DxLIko5Yq7FHvYFDEfF3Wsl8ah70LnSdQITkWcI7YrRmEcJwhIw4PNlUVvcXETIRqIdC-webbrpx7mEPp-Mgulu1axCAl46phHtEV_r2f0Gx0nFozLmd4cB5MSmzCAniG12mvO9huoMaDEgy7reFBQEScMPuroF9co7X6of-kEJyENIL8yBFj7Xda4h34xhTS_863561ijMczPoA7EdPi1Nh8mPu1qa2O5qAN75Tu08nQijQg-8Udv410_UJfFFkkaJ97wH50D3R_hYK0rx-s05bfVq5b6WC_vTLvtmoPEToxzP_HE=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=7654339503&itemId=20375155738&vendorItemId=86580370804&traceid=V0-153-f0f413d48c88e29f&clickBeacon=bd7d1170-ada7-11f1-9f9f-c5a5864101fb%7E3&requestid=20260911151217442096114953&token=31850C%7CMIXED&pt=1&slot=3",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "9278370824",
+          "name": "캐리보틀 이지보틀 보온보냉 텀블러, 로지라벤더 회전목마, 1개, 350ml",
+          "price": 19800,
+          "priceFormatted": "19,800원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/W_GQWYUBFjzpaFv9W8FbLzULGcTdQytHY4vIXeBnfupRtwhXYucPnLBPZcljz6IqSn7mWzV-Dp9VsEML92wwoozEIEzch_5DlYo0i2L6gYtMBJmvsW4NriA9gQgX1QFQ3cZEFhYepOEHEuNwfHvgNUcoNf6_uVD_cjTXLpTtU0nk_JZh2mcAhYZJiVvaVTT8SupXkV-Cb4yJ5sfnGHTJmf1VYTK_Y4Ea0CCZjvOEufdY2UAxymMLEMrDyYH4bSO70A2UFLuCGrhKbl3o3x2qk-X8EZVJGfX3sOrO8cdGb4i64zzDcR-ZXBjbm1gz8OegU1qLq8wZ3MULneFWCvGRBX7dRjxzVPQXOZ4ZzCC_5VhjgoBnXG8puYo2ciNO3g-wmIideQyGYy71ihJkOf7uEmfvEXrHKbawoz2Xa6qvIgVuBJs9crdM_5XW_7RQdKVf-sUbbAgmUYF1E7iwd9eH4JFPgv0d7bF228l0hhIdjUTZoo5GeNkqTwLa_ApJ34kGptaYEhUzVi0=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9278370824&itemId=27467882733&vendorItemId=94433109759&traceid=V0-153-4c969bad59b9bfc8&clickBeacon=bd7d1170-ada7-11f1-9b0b-456f7adf7144%7E3&requestid=20260911151217442096114953&token=31850C%7CMIXED&pt=1&slot=4",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "8510625281",
+          "name": "클리나 뉴 원더 텀블러, 크림, 900ml, 1개",
+          "price": 19900,
+          "priceFormatted": "19,900원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/juKjZ7AY9cwsD9XPjnBMQOhIQwIyPPy0zSYJCKvE3sy0Zc2IVEq5AIYCK_yPqTrwRMlQFy2Hq5N_heqBEDoHYCbB9EtUb3-K0SRNHgu5XkpiR0l74RU6Biomw2NeBlitLIF_PsHdTAMjHnDFkJ22l7_gMrrH3odecRFsAQGxAxIp5pGtlbYjFNj54qNvNZZJZ7a4Xnpz3IVUbHeUjuNoOdaz6msPkAA2altVOOf7HH-9XFhUAVSJxrAidHqaQo2UHk0e0oNSZEhulADM-eAheAN-CW1GoSHwJvaFBeD_JnwW96ips5eot2sCYOL02g_mDi5mqr1hpHz4F_ebdv0uZCwxb6uI1nnUvKs2FLyvHzu2hjfn6N6Uc1PRV3w3ODeOe3pFjmsHIR5HGBmBMvAkspizExFBk868A1OF2NV4v55n78Ko1URODkDEFGOs9sInmF6xqjOnjQ1LyJZ2WbWvV-cv1TdZtPv7Tvs7znaVor6qmMGvQmY5Mk7VHr9mXp_txlhoelGYilc=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=8510625281&itemId=24718930721&vendorItemId=91728204657&traceid=V0-153-e9d49de087a2372d&clickBeacon=bd7d1170-ada7-11f1-bc24-928d6fede28d%7E3&requestid=20260911151217442096114953&token=31850C%7CMIXED&pt=1&slot=5",
+          "isRocket": true,
+          "isFreeShipping": false
+        }
+      ]
+    },
+    "packing-arkdi": {
+      "query": "아크디 여행용 압축파우치 7종 세트",
+      "products": [
+        {
+          "id": "9485452567",
+          "name": "아크디 여행용 압축파우치 7종 세트",
+          "price": 23600,
+          "priceFormatted": "23,600원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/eS6kawTNSosomts6eXZmh9-ux7f-xZA8a3pWJpkHmcqajwNbcZjLegj6Gmzh2z8-fyI-2wdurSViBa3RCvYOBd2WUZhyBOzFAILZYTqFQrVhglW5tr0bsjEuS0CkFpAlBzpOJWhc6iefFVCFM03dOi_1eGzrZEvA1r8N1d9DncrMzgT4RmIj44JeeW0uFjbdLKPJuFmOFDrlx2UN3_8u6wn4V5LW7fUCpOA_vFL_nMutl0SVeVdzh8NaQzn2_txi8ZeLy5z6Yy5ppiEQ44hS8JlIhQqMGwkIHFQaVFm7_LWqv8KY5ZS0dcbSyB0qiefhIiCt7lILY-fbHV01uFKfFW1yxZz23NHDHMmW4kOOrQ5tPbmimM992PMAioI7hzf9uXXc8Wdv9jbHG5Mr7pqDN9uCwp9gq01wlXX0gufM8ueOg01FqnhtIousUj6T-21eS3lSkS5Sh1I11F2EtUPcGL-mz2PXa-p1XwKMUpZ2pV0yKJnuH7SjzNELMqFZKa2Zf66SNfktZf-IigEHSjxkFLzfSESqwRQC",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9485452567&itemId=28245857426&vendorItemId=95199330549&traceid=V0-153-6ade8edc0261130f&clickBeacon=c1c31f90-ada7-11f1-92ed-4c51d7385802%7E3&requestid=20260911151224584127397417&token=31850C%7CMIXED&pt=1&slot=1",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "9485452567",
+          "name": "아크디 여행용 압축파우치 7종 세트",
+          "price": 23600,
+          "priceFormatted": "23,600원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/2BVSVn18izL_-uWC2D7TH5VWR5AIAMglubh3_VtILZhlzECnfHMI91i7lLUWak2uerIXO-K1fYTrcwIsPxAydr7b8h_pKSngmHgoiLpl_kraKn9d5bfiwFpYBD53i_F4luMUC8Ck_xHjmLzkGw_2O0hraGPTKjqS4o8hPLMMYfUHMgfmsfaLxS2Ktz7gTyxJqs6rVs1cPCpH3f_oJi7p_EbqrbVr_Qd45XYJQ6q0Bw2hpRD_SX8mkxODjQmNqJKd9tcQt-H6GiiEw0--5gKyuAbp0i5ZPLoQHOQYa_HITRBVwjEvj2F51Khm_XY54E09OAWldBgfP3apj_UWFhizLycyE2bI-_luIuVIVHx6GqR6yxBtRAWS8pBGLT2hD3KpWCdFZMZSOFafHPnMCynBgxVGo7bk9SDOAptGaUd_yMp52lo-lO9cEPnQCf5sXPNej39e86SgrJh0tyJlFighTQuIeOAeObplVMvNa57SlrNFfCcXM6kLR3tx--r63dqtmWRQ_g3pRpFZYdbijTRIsovhtfKOYXU=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9485452567&itemId=28245857427&vendorItemId=95199330547&traceid=V0-153-6ade8edc0261130f&clickBeacon=c1c31f90-ada7-11f1-9215-8bf37afd34aa%7E3&requestid=20260911151224584127397417&token=31850C%7CMIXED&pt=1&slot=2",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "9574261135",
+          "name": "코어에이 부피순삭 지퍼압축 파우치 6종세트 여행용 캐리어 옷 정리 가방",
+          "price": 38500,
+          "priceFormatted": "38,500원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/8OBHoVmJ7GE_9oQl8CG7BVzJBskRc-_fCtKUi78me_W8_SaBSdL_AhistQRIYr-8iDs6lur8OACjvfOfJ328ijBVEUU5604HdxVE3XohX-GbVbN8tB59IzgvfvgmqHYgG5mCvKbDLdx6B91H4yjcC2tEP4972EU312VktOccA1edUOqEy5i_C1TM-2QxbOKajoUNPBzLKa_duWgGXoHHadwg2IeI_tz0rtL0lehlkSYQsSImJOzPE38UYiSvgvmOTrQu4Rukak_a9Tc_wpp1_NNZF3M92jm4aKgPy98smkaNfZYuYhQ3cKuakb_TeCCvfMt-HG0zmMiPT9IeH8j9D-PWGapFe_6JSKUSsNXHGqA0InFLanThFPAcf1cXYyhBk91ujJWixCPXc2MemK6RYKltvQ4ABv6vZwDb6gHFkXeVFreSvI0rWFvTJ25x8zpb3QKIqXHfZ_j79NGrBbH3_iSV90WR-VS-D9Gc6iNkjpHkbQaSoaHpoNCr1VyLF6668i9Z8YTKvfXfljfeMIfPb5X1tpqoXC6_gvuzmpsgmbi3Gy5E0M7oeR3TS1LK1sLdNifuIxrJJIyH",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9574261135&itemId=28578024413&vendorItemId=95523103492&traceid=V0-153-86b12c7f2c545de8&clickBeacon=c1c31f90-ada7-11f1-9671-afd4cbdac18e%7E3&requestid=20260911151224584127397417&token=31850C%7CMIXED&pt=1&slot=3",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "9533525474",
+          "name": "여행용 압축 파우치 4종 세트 부피순삭 캐리어 정리 트래블 파우치",
+          "price": 14900,
+          "priceFormatted": "14,900원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/Foi5aJYGw5bLXlfeFqZliMDzWAa4aihdjjhvOpVspZWfGk7peFyON4k4_xPqG021dRalpsC5OzQjByyjXSHrqP0X3w2H-ySjoV-QfGG86jLDCZPt8FtIjEifmyVck7aIEYItS5Yfs4eYOEjEsHkn-9dp5bL2oby7kaqxCkVBQ6__cXdKjURi_ZByY5mdotWEwYEpqLCb2e1qtM0H9Lsv7N-9LMXT0ZuLwE5yTudQTYkDmIXCiEIL5iagbcCnIkXG2hMH6zqon-0mhdRqk6qVMii8ZyUPiemwRJJ7bb0SUvd60Ky7kKFVBhHrIuyCul2LgQhXRll85VVUHqwbYC2icHP4GRQ7fBphn8l_D1DsSuJWBRS1wl3k-2a7NVt7W0VspAjdED_7ST5XT7MsbCuB5nBF3gcXRYHR2_9cn_Jq5eV7j3p0xJsmz5iPMfNbh9sVtZJJmJgL7Z0oAPiRwRPoPjb8KGc0y8CKbU0_owaTuXFghcFBAguxbVNvGKPQceLiRaC6E45IFGE9ML0w30Ddyq1GBaCy3jE=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9533525474&itemId=28432680937&vendorItemId=95383543390&traceid=V0-153-226d84e21e5b9c2c&clickBeacon=c1c31f90-ada7-11f1-a054-16a93fca4527%7E3&requestid=20260911151224584127397417&token=31850C%7CMIXED&pt=1&slot=4",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "9533525474",
+          "name": "여행용 압축 파우치 4종 세트 부피순삭 캐리어 정리 트래블 파우치",
+          "price": 14900,
+          "priceFormatted": "14,900원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/Zr4H7WdTGA5El3bkZozK47Kf2MqVlKnC1AuyRNNxH5PYsVL5XnLXamljTm_Ooar0sfmXCmKh7YTe7c7MvN-ocXd9VJZxnkdsqMtkLri0r5EgaZzLgjp3W357ySPabINql19GtwFxLbMCoPHo-UQZm7xjnzYiUheeUWVwiqVj2EuIKrjpprfD836tPxx53nQ0Prx1oRmeCd48neZECTotW-bdeYWNy_Hzy90K_FTk3yIURVZIlQpShgdDfBycxhXCOAba_pp25jagOnjsFXZwowENtvaswNBwFlh5dEqfATMNNsGuyuG70GYUkKWdqxHoP8d2Xsy7yTi-2PCcSR7OCM_QoX38WdsENS3J03DoPb_xXa9PUStaQGtqVsSv4JdoZIBa5koNr6rh7GVhNVL3sofCQL_LyNGu2o9U8Cfvsmgu5clpQPOPyqDh0VlIVextK4PVUPIlL674xjtJFiqWqvCBG78YZJE-5RarZeewHm08wT6M20QDo0yk8O4CoAYexkKVE2XTEk0_nu3gamgDN43pFEZgy4s8FlCTyCwHJ_FCwRHPZRDPqX6fXys4x12mhW_wBCXIhHrviw==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9533525474&itemId=28432680933&vendorItemId=95383543388&traceid=V0-153-226d84e21e5b9c2c&clickBeacon=c1c31f90-ada7-11f1-909e-c82faf8f75d9%7E3&requestid=20260911151224584127397417&token=31850C%7CMIXED&pt=1&slot=5",
+          "isRocket": false,
+          "isFreeShipping": true
+        }
+      ]
+    }
+  }
+}

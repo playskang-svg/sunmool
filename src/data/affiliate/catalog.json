@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-09-11T05:53:49.332Z",
+  "generatedAt": "2026-09-11T06:13:03.102Z",
   "placements": {
     "prod-002": [
       "sunmool-coupang-aesop-room"
@@ -45,6 +45,18 @@
     ],
     "deal-009": [
       "sunmool-coupang-nonfiction-duo"
+    ],
+    "prod-001": [
+      "sunmool-coupang-loccitane-shower"
+    ],
+    "prod-007": [
+      "sunmool-coupang-kinto-bottle"
+    ],
+    "prod-012": [
+      "sunmool-coupang-arkdi-packing"
+    ],
+    "deal-001": [
+      "sunmool-coupang-arkdi-packing"
     ]
   },
   "entries": {
@@ -252,6 +264,54 @@
         "brand": "NONFICTION (논픽션)",
         "price": 41000,
         "imageUrl": "https://ads-partners.coupang.com/image1/-ThXZaUOgG5ytPgf-Ue4eLqMP_2ADvOFnFnHcT3ONPWAVSynwgTI0aZSoUJFRaBngwg6mUscd_5Yln1iO5JtjrD4yb5IIHfr4D3JDBEsgdPJ_JS0GpgPxAcFcWGzBMT30ADm2LB7FYLcZ5-zFdkJmyATYKZXQQ65JwoXyvCa-UQKg8SryT7pz9s6U87Suc9i3xJmxMpDCZOb-CftDKn58yK8dpr0idz5IiA5Lxxgk3mqbdXT4BoQE-dbZ6ElwGSDczEpYHlWZTdmTnf8WuqZ9CYnSgcgrPukLwyGg0qJkZKAKXJPy8f-FFR2iCszIhGioVIFHjsEGAqav43ybG2dl0K0_T7v1TMlOSerrZqCfnI-LiYPNvzIC7hWu43szhAlU0VkLQDq0qfJ7NHZiuB5o-jrmvDhI62-ivtB7vAjMImNc1Cl_4slUEx3WJOtv2aNyU8cl-hn2pAp3E4ZJhPznIYHWTqV9uBixJLg6mS0Dn1aTTdIBwVR0CCteUykvdsTMqDn1O8NO9U-NP1WUEbj1nVWd-jY3thY7i0=",
+        "isRocket": true,
+        "isFreeShipping": false
+      }
+    },
+    "sunmool-coupang-loccitane-shower": {
+      "key": "sunmool-coupang-loccitane-shower",
+      "network": "coupang",
+      "label": "록시땅 쎄드라 샤워 젤",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9710490114&itemId=6031464694&vendorItemId=92775254013&traceid=V0-153-cda0e3a137a943ab&requestid=20260911145025176096117642&token=31850C%7CMIXED&pt=0&slot=2",
+      "checkedAt": "2026-09-11T05:50:20.992Z",
+      "product": {
+        "id": "9710490114",
+        "name": "록시땅 쎄드라 샤워 젤",
+        "brand": "록시땅",
+        "price": 33000,
+        "imageUrl": "https://ads-partners.coupang.com/image1/SL8Tnm0fHjDdunP3SKFQNYMq42CMt8-z8lpZzGB_pcB6H1MqjFDMUfrEIuoZj3wJwxTMx5Ub0ByElF8HmZAjTo9GA4oHS0D2i44w3P4j5p17JSIi51_ULe0BDZwhMBJjZnqR6_t5e1adIO87z3HZ5UctTdPOi40GtATbtGUxoKjjUcrx8Z4gL93yFYDwZv10s1J6OrlPeUlm6aroS8cvMR1h1Ko8Epp02CPVBgb05mnxbW2YMUfIfsH01qS8N8WLc8x4k48i_OINOfmBPoajuOgnUpm5QeR-T592egROr6c-zwF6HLRnq6zTBvdPqrI5cseCMrYSk6g6YdtA4UepelxB24CV58DYLTn8jAfYzC0IXgFzTSI9KqyPWjURvxo5tn3EVfMmEg0N2R1A5ieP7ZHIKwSRmIWci9Hy41IKMJad-8860za7c8zCGCEa4w3V57pkZA1tEmLOkm9eFqmxKAzd6QIx4dTbD9-0NdLVIdc1z4ierBrP_uDKSLIpwwm9UmdBQd7p74qSkDbkKZ_wFwoot1G5b1z2h4SzBTwQ650nuFFgSg-MivpPrHekMhAGfkYrK8jGydGjhLXQxSpgKfszrrSUzwJVGiGNAeD1shfZG5M=",
+        "isRocket": false,
+        "isFreeShipping": false
+      }
+    },
+    "sunmool-coupang-kinto-bottle": {
+      "key": "sunmool-coupang-kinto-bottle",
+      "network": "coupang",
+      "label": "킨토 투고보틀 360ml",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=6188307023&itemId=7991154063&vendorItemId=94676811315&traceid=V0-153-9cff1cef73edba4f&requestid=20260911145105838153054017&token=31850C%7CMIXED&pt=0&slot=6",
+      "checkedAt": "2026-09-11T05:50:20.992Z",
+      "product": {
+        "id": "6188307023",
+        "name": "킨토 투고보틀 360ml",
+        "brand": "KINTO (킨토)",
+        "price": 23900,
+        "imageUrl": "https://ads-partners.coupang.com/image1/pDrtTB5O4nqDNgTVpEkhj6by3KgqWneBqCAk_k3q_itqHwRzy-ubtRiZWTkZpMO29gxmd59BCrCB9EJ82ty6G8l1O8PG-Rb7ynsJhHlxzH2qIK-n_6h5iFTTjliK7-6n4N0Xr_-wWZ36llmL3aJ5nlApS6Rj4gMtX5Ho5AZgx4_hR0eScXtYEycIqmXOkeMY8IrcO7qbfXtiOJV_0PGHik6O7Wn-GYdq0aYz1pjliN0yLdfhxgyj_SL5EjLXqpGvT0T59WGyu8lfBEh0avAQh7Di4P3mt89-okbTWtpUobenK2zamnpXAxnyVHfPY5wr8xSR63Okl-rzBKtHuP9xqGFZFvoaiPji63w1tJCPVoZ1Jqu9jij6zD3hRTNnCpFoGA7Oc0XvjZhBqQaVqU7GepWu6dUsT0yqDNqatHOtpooP7HNHKfuocl2x16DUTewRbubfGFIS4ntxElDhQzVfH3LqA6aZlu53yxUBbKitNNnTho7alV_DjWf886Ii0FVz6zMK1CZ-YctKUJE9eiiqGY9c0uNy6dFZ04Dt40CDbd7j13iEST_d_4I=",
+        "isRocket": false,
+        "isFreeShipping": false
+      }
+    },
+    "sunmool-coupang-arkdi-packing": {
+      "key": "sunmool-coupang-arkdi-packing",
+      "network": "coupang",
+      "label": "아크디 여행용 압축파우치 7종 세트",
+      "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9485452567&itemId=28245857426&vendorItemId=95199330549&traceid=V0-153-6ade8edc0261130f&clickBeacon=c1c31f90-ada7-11f1-92ed-4c51d7385802%7E3&requestid=20260911151224584127397417&token=31850C%7CMIXED&pt=1&slot=1",
+      "checkedAt": "2026-09-11T06:11:59.819Z",
+      "product": {
+        "id": "9485452567",
+        "name": "아크디 여행용 압축파우치 7종 세트",
+        "brand": "아크디",
+        "price": 23600,
+        "imageUrl": "https://ads-partners.coupang.com/image1/eS6kawTNSosomts6eXZmh9-ux7f-xZA8a3pWJpkHmcqajwNbcZjLegj6Gmzh2z8-fyI-2wdurSViBa3RCvYOBd2WUZhyBOzFAILZYTqFQrVhglW5tr0bsjEuS0CkFpAlBzpOJWhc6iefFVCFM03dOi_1eGzrZEvA1r8N1d9DncrMzgT4RmIj44JeeW0uFjbdLKPJuFmOFDrlx2UN3_8u6wn4V5LW7fUCpOA_vFL_nMutl0SVeVdzh8NaQzn2_txi8ZeLy5z6Yy5ppiEQ44hS8JlIhQqMGwkIHFQaVFm7_LWqv8KY5ZS0dcbSyB0qiefhIiCt7lILY-fbHV01uFKfFW1yxZz23NHDHMmW4kOOrQ5tPbmimM992PMAioI7hzf9uXXc8Wdv9jbHG5Mr7pqDN9uCwp9gq01wlXX0gufM8ueOg01FqnhtIousUj6T-21eS3lSkS5Sh1I11F2EtUPcGL-mz2PXa-p1XwKMUpZ2pV0yKJnuH7SjzNELMqFZKa2Zf66SNfktZf-IigEHSjxkFLzfSESqwRQC",
         "isRocket": true,
         "isFreeShipping": false
       }

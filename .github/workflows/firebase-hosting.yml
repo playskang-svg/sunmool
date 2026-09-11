@@ -55,3 +55,26 @@ jobs:
           done
           echo 'Live revision does not match this commit.'
           exit 1
+
+  verify-domain:
+    needs: deploy
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - name: Verify production HTTPS and revision
+        run: |
+          for attempt in $(seq 1 60); do
+            if revision=$(curl --fail --silent --show-error --connect-timeout 5 --max-time 10 "https://present.tipspedia.kr/version.txt?run=$GITHUB_RUN_ID"); then
+              if [ "$revision" = "$GITHUB_SHA" ]; then
+                curl --fail --silent --show-error --max-time 15 https://present.tipspedia.kr/ > /tmp/present-live.html
+                grep -q 'https://present.tipspedia.kr' /tmp/present-live.html
+                echo "Production HTTPS verified: https://present.tipspedia.kr ($GITHUB_SHA)"
+                exit 0
+              fi
+            fi
+            echo "Waiting for production TLS and revision ($attempt/60)."
+            sleep 30
+          done
+          echo '::error::Hosting deployed, but production HTTPS or revision verification did not complete.'
+          exit 1

@@ -70,9 +70,7 @@ export const NewArticleEditorModal: React.FC<NewArticleEditorModalProps> = ({
         "summary": "순백의 코튼 시트처럼 깨끗하고 은은한 비누 향의 시그니처.",
         "highlightTag": "부동의 베스트",
         "features": ["호불호 없는 코튼향", "오래 지속되는 퍼퓸 농도", "고급 선물 패키지"],
-        "affiliateLinks": [
-          { "platform": "쿠팡", "url": "https://link.coupang.com/example-byredo", "isPrimary": true }
-        ]
+        "affiliateLinks": []
       }
     ]
   };

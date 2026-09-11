@@ -1,0 +1,1672 @@
+{
+  "collectedAt": "2026-09-11T05:50:20.992Z",
+  "source": "Coupang Partners API via linkmgr",
+  "subId": "sunmool",
+  "queries": {
+    "cade": {
+      "query": "록시땅 꺄데 쉐이빙",
+      "products": [
+        {
+          "id": "6825809759",
+          "name": "바버501 쉐이빙부스터 스무디 시카, 1개, 300ml",
+          "price": 27770,
+          "priceFormatted": "27,770원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/EYJjEmq4dATUYS-MEZtBEeC14ifFHs1E7V4rWK6ypVJJfGSahHXf2SfMKhO6p48Br5fdF4buhLT91k5L85La2C5OT8jlOSqRP0eG6agyaflF6MbLqAgmd74gbPoUmZYVvAdTORtbDutOe51pywk0HHgK__5N0wyNZU99phJ1B_KnqS4rJQDHoLOA9H4G4fRsrRfQh99_cv-s7c16de5JKzn0daEHqCB5bqh3pqFpkYzwCwM4kz-MBeTY39BZS1cwUQWhGDCxgyvhko7-Y8hdx4gMrXudRzHWedk0FHO-3V9EWD_rW75pl4ab3jdOkhcStxJ01yvHahlv9O4AZWshdcdSHeLHyC4A9ywRyeIOMaalIg6dLnZpMfHh5yyUpbbZHp2sG6ZsKhxwVedq0THzQG7OWWxArmTfp0T6nfFAD1G_2_lyqa43XWtKfhPY0U6gDPXtUj8oxsJjZY0H9khtmaFAiswzIZQTt0rl96NkIFQch7yBvF0gvpAk5VM6TihgeHZROPyJDdE2fxIkbrBLNoOjp8Q7iSDdqm-y22q66taxqwMHvPBCMKH1yh13ZRcSLv-wdPYvmwmi6IQ=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=6825809759&itemId=7680009095&vendorItemId=91104363872&traceid=V0-153-24ee0e3f1e04a468&clickBeacon=af4da860-ada4-11f1-8f15-8901adeda0c6%7E3&requestid=20260911145025176096117642&token=31850C%7CMIXED&pt=1&slot=1",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "9710490114",
+          "name": "록시땅 쎄드라 샤워 젤",
+          "price": 33000,
+          "priceFormatted": "33,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/SL8Tnm0fHjDdunP3SKFQNYMq42CMt8-z8lpZzGB_pcB6H1MqjFDMUfrEIuoZj3wJwxTMx5Ub0ByElF8HmZAjTo9GA4oHS0D2i44w3P4j5p17JSIi51_ULe0BDZwhMBJjZnqR6_t5e1adIO87z3HZ5UctTdPOi40GtATbtGUxoKjjUcrx8Z4gL93yFYDwZv10s1J6OrlPeUlm6aroS8cvMR1h1Ko8Epp02CPVBgb05mnxbW2YMUfIfsH01qS8N8WLc8x4k48i_OINOfmBPoajuOgnUpm5QeR-T592egROr6c-zwF6HLRnq6zTBvdPqrI5cseCMrYSk6g6YdtA4UepelxB24CV58DYLTn8jAfYzC0IXgFzTSI9KqyPWjURvxo5tn3EVfMmEg0N2R1A5ieP7ZHIKwSRmIWci9Hy41IKMJad-8860za7c8zCGCEa4w3V57pkZA1tEmLOkm9eFqmxKAzd6QIx4dTbD9-0NdLVIdc1z4ierBrP_uDKSLIpwwm9UmdBQd7p74qSkDbkKZ_wFwoot1G5b1z2h4SzBTwQ650nuFFgSg-MivpPrHekMhAGfkYrK8jGydGjhLXQxSpgKfszrrSUzwJVGiGNAeD1shfZG5M=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9710490114&itemId=6031464694&vendorItemId=92775254013&traceid=V0-153-cda0e3a137a943ab&requestid=20260911145025176096117642&token=31850C%7CMIXED&pt=0&slot=2",
+          "isRocket": false,
+          "isFreeShipping": false
+        },
+        {
+          "id": "324540553",
+          "name": "바버501 쉐이빙 부스터 면도 크림 그린, 66ml, 1개",
+          "price": 11390,
+          "priceFormatted": "11,390원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/G-wChyZE_tU0fZ_qG5jB7jaxuGHaz7bemKq_0tBFmKmKt0W2IMzJP_L-PnC1SdcMRI_RqORcFvIocIQIEPKE52LZKR_huHePGJl4uueL7sj3ufzhyyThm5ir5Zf-fI_bGqh1_YuWKOiTNM3BIvhW5AEAD2G-UMaL1zoEVA-ZFL7RFkLmJPntl22r82bQd1YP6AJ7bDCvsKgP0iOMAIiHwxFZgG1mfOs72BmaFh0MkpzVU7Agu5AjC1cMauW-KwWTSG8xMS2L0endSuMvp2kMHlkPOJqADgEdZxAp2rlrjubBVvG0KPzKVnWeCV4cLickqxLeX7qUhSVeaKzDl0z9ywQqA4dPEhef7JganHE1HrE8NoSDaVUDBe8GTZPQnVFBBUQsd6T3J86uBUKL5SbPjDmjzvp8Of2G_fcR_4kYf_J-GqAh5rNIiYDmqFBOy5BCprsUj79or_J9gl79KF9HATWxXpBUlMfEP9wQUP2WPMlNW8GSam0bPaNFn6YB69g1Ln3rYcUalXufqD99thDQDZArS6tgi6ZVPrO1rmrLcv_hEyy_VbqyscHc5ju9veY1CMo26Ic=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=324540553&itemId=1038945438&vendorItemId=91052223675&traceid=V0-153-4b0d2a3ccc877480&clickBeacon=af4da860-ada4-11f1-ad70-8db7e497a98c%7E3&requestid=20260911145025176096117642&token=31850C%7CMIXED&pt=1&slot=3",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "324540553",
+          "name": "바버501 쉐이빙 부스터 면도 크림 그린, 66ml, 2개",
+          "price": 20900,
+          "priceFormatted": "20,900원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/ayxfzpyDi9LAUJ2Na283jwfjrWgGhZPmPh2Opk7nVK89IK246GmdMoHQMHLmPsNq06ZOd4qsmsSmzDxkz5CAaUvuUf5U19wTk7f64Pe9IP5KMtu7tjeW9gANI-fODO2oO6bydfugoX_IoZHvlWBfcKdaDFrAChP_AitQbubxZsjXG4BorR8elyPtODhGQsciWHJN0sdfzY-wQwzjPNab8jAJSXpWmWtLQigoMMBQYqlUKn4VZms246LKMQKGNos9NER_QwrEMWLOny-Px414vWzOPG54HwcuOrDQzuypLdSKDsghWlpB_4SqahqkxEi7IUEPH4kcVmRo3mCBGdWDcLBzeT4LEe0tSxr2E6ITKDfoTwAsxQOPhvxCxHDeKWeYgVyVG2AuqLq4NZ4jN_lpXGys789buiIJ6dVcVDeNFFLrdyq9WMdM0_qkJM_wIVjbPM9d1JxCu5ViHiLILSENgQ2cVzwUritpTRYEQgSzH7BRQi4hQNCtFsBU9Qqqy1UWofEDUDXKTrn7KVF3cyhBDuOfYzxGtbBRiMNnaEU9mbwZ9k1mli4rV71Xhby2DYQ5z0yp0xoH",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=324540553&itemId=1049305721&vendorItemId=91052223684&traceid=V0-153-4b0d2a3ccc877480&clickBeacon=af4da860-ada4-11f1-a4c4-81d4f39321bf%7E3&requestid=20260911145025176096117642&token=31850C%7CMIXED&pt=1&slot=4",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "6550307804",
+          "name": "록시땅 버베인 아이시 바디워시 배스 버베나 250ml",
+          "price": 178000,
+          "priceFormatted": "178,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/5ofl6nsPzFGHkJjm5u-32GBSP99BOIOFtXDYH9Jh0MwibY3ILzLy2VPKB0fXc5F3cNecNGuYkFQf3Tio0gChzuKzUAIOhQfXWbhgsveoeXD5jypjwKOnzD2d9XTdOTXNiHe8pNVDIfc0U833dqB5WrxPvx4xne_l05TznFj2rZ1Vvzb-pcAdzDMeGZ8BtT6962PilUhZKR0fWAZgiVx4MCfraL_SroHkRiBpZfc2yJUnJHqDxPUituclQudDIGKGYktb7ajuSk9hvoeRpeJp5C-X1AXhM18KT4SQZrCxtPok0ACThkBFCDO8cHCWitRRkOLKRCK0hX9hT2NXnmRItk0zWYguqveGVqTz6Her01WUi1I53fuqiwfQHHyKNlFav9q5gEawGdRfh368uneO1Yu-AaYWd6ZsSlipm6y9zXKy1600zsed-CCfQY8RydLNBS9LpFH9zzkK9vLgOn2oJh26WnO2VJ1ZoCpvJVU6BQ_21QP5FgJjgPLsa26tMc9NWF9MX8GjLJArghDLmPvyxBVejO1OJy1ANaI5KQYV4RsZraUjhAgN2gQ7FBTdugQlfAU-C6NgyjHP6BLn10HLvuQVg63I9QN5_QUk0RxH9Va5lGwN",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=6550307804&itemId=23640144440&vendorItemId=90665568773&traceid=V0-153-51690ddeb3c740e9&requestid=20260911145025176096117642&token=31850C%7CMIXED&pt=0&slot=5",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "9303995176",
+          "name": "록시땅 버베인 아그륌 퍼퓸드 샤워 젤 (시트러스 버베나)",
+          "price": 34000,
+          "priceFormatted": "34,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/NQiT2wxKYH-7X-ApNdtn5ZujPLDk_iYRnFti0rk6reoS1nEt85p3YbMSHjCNN0h_gQmQgL2JE9mih631XAVGUpxyCNCUsdG_MQiDBiDFe0anYG8hFO7nGw9qfkKuk-onWrXpr3zXqraXnpZTlCJ0cwHrwGO6sG2G5Cap5kEgjBEyYSb0-GKbnMij6YAcbO8xraoPJs-MNV4kpMnFbTtLQNGSvqmjan2DOsPlUwUQ_osbbC36PUNWvP_UjWy68FkYVKedfAtpPP8kz7xRoOYzxykd2o-TDhv1oBRx0xnAfsC7TOuYd0F91xOYtU-5QVeUpbmzh_Qj8sYyUxkCj5kx3iGn_wTQBDBcrNOFsm9nyF7QY5YZ_u6r2akgMZ0Df_uDdqKRdunkp5yYHZTdcLgxnDdKx5wTGfRvEm0CGDgFJzJNtOJmLhdUbA_XRpW_8syjJrOPFpWcFy3jzn_UIfLABbXjiKU4Ksn8XCWKntsLeRBfiAtdk9nbZvF4l29XyE6IXnOyPgFScN-8Mqt3KimMjv3Srz8rAtgq21sv9hSs5MfsuElvNTjRuur-IjOxMqs_kxcSJodYTko1mwEPxxXpgLNORT3xU8JyUlg7hC_pnlMJX5I=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9303995176&itemId=20273049731&vendorItemId=95531850883&traceid=V0-153-7364b6bc7a1b3e93&requestid=20260911145025176096117642&token=31850C%7CMIXED&pt=0&slot=6",
+          "isRocket": false,
+          "isFreeShipping": false
+        },
+        {
+          "id": "8298315445",
+          "name": "록시땅 로즈 샤워 젤",
+          "price": 34000,
+          "priceFormatted": "34,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/wgDOvt_YAHiavx9xwlZYGkt9pJ-MdXu-hhVHEOyjLj-Y8jWEuSa2dvO9kCaDvPnSLoeN4oc_XWhvIYvymuTaj72rAlc5rWFhrmr8GZyG79F9zvifCbtPl2hYHvABJy7gA07znecEoZuFbDUUd37vZstYfvc1uZAgRsuF5vpzhTxjQD8Eq5jDIwDIEOWIjVbJXKhqK51FfeWZEHtWoNwmtmp1J2_sCJBxrF_Qvb82oXsWB3csCqy8436GuP2KgORaFaLTC4MBrUOR1JYbhPz6dYMUwdlT4siHHutOJAP1VTmtM_3ZVleT6PHTVr4BkgXLk6GuyH6SuPv9M5PYWdao_ppOQqD460xTPhtoAgO_aJLv_MwPkaSKz_JDNUClVr24dBG0bV56dW0qUsQOYt9SfmXw0ytRwF7OiWV2fIkWLRbISx3GIf-nXISZ6VpCitHKMJhT7qQO2qpZviaMQHrO3DDnUM6lrrU5q-7eOLL86DZ-kcQZXR8Xm0cAPEBQNRy-TJYGGDh9lfDPPtdpuwC5HtvfKNDOxBM6Entl6T9M0Mejo7WYJMcyohHErQuo3VqUpAafiL1Lp62TrlpPMMqP2D97wwhrMahndY6gIH0XXU9GuNQ=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=8298315445&itemId=21632414209&vendorItemId=95508566350&traceid=V0-153-7f83c48b7928c903&requestid=20260911145025176096117642&token=31850C%7CMIXED&pt=0&slot=7",
+          "isRocket": false,
+          "isFreeShipping": false
+        },
+        {
+          "id": "7164351306",
+          "name": "록시땅  플뢰르 드 세리지에 퍼퓸드 샤워 젤 (체리 블라썸)",
+          "price": 55000,
+          "priceFormatted": "55,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/jVfgDm3R1rpYR9PJjX68g5Z8nKauX-jEfDFJHllaRTr5bKrpy3EwCQNdHuvI0qNiA-lxD6nGog7vfIdB6Srlyuocgr0Pqg_-ogjxL3i8ZUXjwrMpWNgVWdOa_n4GC5nPwjgX_GwGTaavjfkX0FGGBNwf9TIL0TRUKiCorP4xK3rfGzHleomQZmwKVlTFWTXPR0-wGmf1vpRft6bOXk691vS9NpdzpRq5Mr9X06mEhWZPvY_xBpnpDDvdcm0iKo1AHPvEQs1Bdw028ZNoiyU6zSs3fYcgknWHz10aXg2EcyvCiLjPcemDAHoF1pSAB8Ms2cNfZFL3LEZePDJfeREBaEhtpS0a44reLnhpjqNq3jVmIDqb45tgbsFAoM_AfErZR81B_AwPNBh1-NttuHg1OSoUgK-rO8S7sVXEtWp-vcMrC7OOk4E1SUDWe_oBGMME_HVAp81jI_A-w7kMDvmKfEJC0Tw4tAcLOz_HITIui4wNNw20_c3-a8d-TQ6vJP9OgT7iyBZ95HJcTt_EoYTM56Mw7ETaPwfUzjHJJRcXGIiLxydVACV73LLSleHVN83D_E6l1aGbbllAnthkEa3iF4ox8K1i3BMQe7AUZH6nzbFEplQ=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=7164351306&itemId=26861032589&vendorItemId=93830715007&traceid=V0-153-ac3aa1ccd6fe839e&requestid=20260911145025176096117642&token=31850C%7CMIXED&pt=0&slot=8",
+          "isRocket": false,
+          "isFreeShipping": false
+        },
+        {
+          "id": "9400666935",
+          "name": "록시땅 쎄드라 진젬브르 퍼퓸드 샤워 젤",
+          "price": 33000,
+          "priceFormatted": "33,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/CamcAmfWDtjOYCQ7CXWi31pDHfkyQJbFvCXwIZ1JmtYUEcdIj5BSwLbLwL71Kt1QRksOybeRXqP2ewIQEgeXZd_xRXj6Z4r_u_PI374rN1vEzOtxUZGjqp481RcQ_J6Cy4a2pcH3QjBMSu8nfemdzYk0MbXWqKgNlrCegGeMs3EUPSL5sYmhxuIOh2aNZxsUX8vfsYY3bERWwVPicHEqX3CiY-4bizWxLk52TmIXQbbe2c3CJvpWJsnxQkgOYPNGO_6cb8jJyg5La8n1ThEkC8QEsKi5USc_1QF-mVb-NlUXbyBs3EyGHkSyIU0IuICe6qePm5koRj8dmAYHHbmi0HpIrn4Aa6jVzKBg5udM4ar3UTeTwKfinFuTjnZjaB14nX3iwJMXNbGMMbO5XJs4RfSEvUT3MreyNi138_fPJktjUAtSmMsnjqtFr8XvIGg74P58gKF7kd6cUrY9A2hFq3nzz6bWkoybP86CHuqrxw0PmPkzzBfQD6Hjn_9ZYPEsxOfzmGFdKiz_R2cAlxVe1iZ-BdtqKU_7Klk2xkPLN-R3cXFRR7Llr7yLKSKHU0OuCtWinNQ1y7l9Kvm8Bhn3C1V0R4uwtHVnJbPWoQSVT1OgdZM=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9400666935&itemId=27923104024&vendorItemId=92775288436&traceid=V0-153-12d30cbb85703ac1&requestid=20260911145025176096117642&token=31850C%7CMIXED&pt=0&slot=9",
+          "isRocket": false,
+          "isFreeShipping": false
+        },
+        {
+          "id": "9616578310",
+          "name": "록시땅 시트러스 버베나 샤워 젤 에코 리필",
+          "price": 54000,
+          "priceFormatted": "54,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/5WhPUsJQKbJDxWtR5adDsz2beNLysaS4SXNgkAP8gwVQ0C8EO7T1ZqRG4_9qcq-sRCcokNSdGhqedlV2ZB8qjFdQKA8lavhW-DFh0ZTYKVDdhcZ4QmjnMdmRo8t6STxn4UWMcTew4m0jmDpwVXfGySQQyQJgGF6lpxxfaTBXLD_rIVk4EQJfCme_kLqBC1nGj78pzPCZfhZNKQ4wOx4U5SB6Z9AN_t3qI6bssvqtPnKK04OCcg00-fn_V2It5HA8T2gIMprYW6h_sT5qV9jiMhi8FyzxVkf6ZQq43ZsgXlatXykfPjCs-VyK408nlkKlohRVc6030yAPbjtjKgd72P2ZXbGbXIdFB1ykynvV_3wjnzhMoXoc7vo1Uxb5OUDYYVR7OcExL9afy9KEbhS-2py417tVS8Vb_AKi3BYZsbwQYNz8wKGwhNyEHf9vIQ2jxxc7vszZzwiAKTnjoPilkaEve3H_Mak2QRaz6ctFj3ZnekAycEGqwJHbNr2eW2YxkGphKfUziy6NWJgngB4_1sHONRe3TBLoN78yJNj19my49rzRdFBUGgbARInvQu7jSRCcaFBcp16k_p3Lz8jVq3nF7GMWTYo96hk7ZtwXtixfrwnT7Bc=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9616578310&itemId=28714388867&vendorItemId=92724988080&traceid=V0-153-262552321cec99b4&requestid=20260911145025176096117642&token=31850C%7CMIXED&pt=0&slot=10",
+          "isRocket": false,
+          "isFreeShipping": false
+        }
+      ]
+    },
+    "aesop-room": {
+      "query": "이솝 올루스 룸스프레이 100ml",
+      "products": [
+        {
+          "id": "6427575558",
+          "name": "썸유 룸스프레이 위미리, 위미리, 200ml, 1개",
+          "price": 31700,
+          "priceFormatted": "31,700원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/DPG-7EQyiBkOEqFxDO6j3rCMwP6xI8ylGNsgHYTvK8y-1eleg-4hEvdMgJP3GfqAS_Vv4uRfxgd40Xk9oehlhe_9xXHJr9HCBng8TeC6xOj52-O8EjA0YcN9k_fYBRZTZz_DpYgGnZQ9JLewwV3kT8h5mV5GJA8PlLEDsrbaU_Z6DhZWOULqBSTRSQr8NRgwHufO4dsiVhr-ydWzcsXKJtycU5pgCY1HpjamGYUpw7P1JTDkwhTapzZvSuEI4umz_D_3qtMv_bD79nEw4K6SLdima3RK4KHLHHvwOShEuzTKh3mo0-TGJ44oZVKOvsgrIjVWEk_78gxvBMf6X8sR_bWA0WloT5cP_EHW7S9O0z8YNPYh51AYfI1osQluq1RP2gYwwhiKMsL3eb5K6AfW-S5qbzZOS_bUUubqzZRnuIKGXCzDQ_rQnCX5kJgvSIU7FsLUqGtYdDQ3QlIb4zTbVlVcgYfEBe7BBedRQ1PbOVZemUnJFrv1SMNZizOLwgv6zi2Anx697zdbm9bwo21YTr5EWWgMfOOI9Gc_zsZ517Y=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=6427575558&itemId=7464530858&vendorItemId=74755382672&traceid=V0-153-8b52963f552e2f45&clickBeacon=b35bdda0-ada4-11f1-bcad-6d50e44d135a%7E3&requestid=20260911145031939115349457&token=31850C%7CMIXED&pt=1&slot=1",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "8553886061",
+          "name": "뭉클 섬유향수 룸스프레이 드레스퍼퓸, 2개, 500ml, 섹시 베리 플로리",
+          "price": 19900,
+          "priceFormatted": "19,900원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/8v9X0ibvHhdweIUp8oz3wZ7s-YTu0Gd8Pi5uwA9hPwX9pSesOU6GVFrzrXFjTL_l7Mq7CjL9ETvEYmu0z3eIvGQFaP-rYvehdWGS82gF-fy3_xanVC1t3dojGm4VqSg0UaN1q95whMqeQ1Ag-XMZtBpao07PS0d8r_E5-Z4MvoygmofaCFER3whPDHsoVHwV533TFZiN6WFzLYOjTLGMeVQ3pzTCgv1rx_JxYRk2aMtfO7n6ODT_q6z9uxhVcdTW9FqoPuVeEUbPVgCZYikoWCl7YN2tryAbAE9T0Xek1ZCzUrQ6QqW-GuTnNuM2Gcin_qtLVvhWMcqsG9WqGG8vO4Et5TBFiZGvxTZrv8HU8ZunX4Q7qh-2yJ0SLICFwlarQszpOGCtwIG73unjtC97lpZeLmAzSEb6FMp70_KV-WgY-zo1RcYj_DtZoL4KlJGH1MfNP7ca3dqLY1kf9y2RVnhw7LTr56YRIwMZ3TSG34R1_PwUV_FWKRxY98hdg039UAypI6s-gH8_Wz6mcE7fLwjaqnqd7R9tRByty5M9",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=8553886061&itemId=24768787323&vendorItemId=91776958723&traceid=V0-153-290448ba9ea44a58&clickBeacon=b35bdda0-ada4-11f1-b135-fe1318ea9750%7E3&requestid=20260911145031939115349457&token=31850C%7CMIXED&pt=1&slot=2",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "9369437513",
+          "name": "이아프 룸스프레이 섬유탈취제 향 3종 세트, 3개, 80ml",
+          "price": 34000,
+          "priceFormatted": "34,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/N2ufjQB_JXakt8ohN-5zDZSEeXisfUduFeDt8XfN2Z4rA5OsRGq1eJQ4PARetF2jABeVgPSV9haLz8_iyVj0RWoiWAlxBiIAVzWLz10TPboj-1ytR6maQuUZKNZpHljdw9VX6UZXu_vUdoC28suPhzaJKiZ2YMbtSFU9gHJ0xM9Wjd2j69XHWJfZcaxrzZTDPDludGBhTo5mW1pWFuNNxM8-TKvmRKPSeyYnTLhkfKRn7edp8kL1x1I4ZrycrWGJeZebuALTZV4heAQ_-b8lATpM06Bq_IYWYD6tQN0_vhcLhMyFZrgcOX7f-tOqBaO-9QaXjUjmgjxfX3h0rziHugY7ANX2uluiISYi9dxY8BMPLydZVaO24arpSeFjDaBLqvaQa_9CATLz_HOafWKwktuO8KWAChdjDPp9j9AckccE6NB0xqOTuSqdW7BGiRqX4SBrqGNO9CXAvm796s_rFVHbJv4hOefIXgeu0irlXnLsUhTwX889sxZ7ogCg7UAhHMQppJVAiK22NWLqPkhCfAD_SnEgJKTg2JePj4Hj",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9369437513&itemId=27807050857&vendorItemId=94606463705&traceid=V0-153-fb4996da8c9bbba6&clickBeacon=b35bdda0-ada4-11f1-ae96-4965ef021cd9%7E3&requestid=20260911145031939115349457&token=31850C%7CMIXED&pt=1&slot=3",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "9246623944",
+          "name": "이아프 룸스프레이 섬유탈취제 섬유향수 팜파스, 2개, 80ml",
+          "price": 24000,
+          "priceFormatted": "24,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/QdRAPqE2anrgG4KaQcmQzK9Oo_D5t8Jlw94YcwDcbyR-kFGNDN7kdr92EfJGZQKI1QxgwaAiuCRDVds-9xu4kGMwnJzgaGEhSuVdpzgzBsxMmbI6bYAkYhO86CQmcyeT97OZ29nCJq3xfHMsTHbMh_oR_KuiwqzBOEXTaAwEG8o0ScJG7YAwPCX7w4EXyU_G7CCtm2X3jX7BCkuymwugFf9EAkZRJMesUGXALdqhQM1VTLQ7Uep3Hw10IYuUiDC0P5EYlakEz2hUyaM0wvDyQ3dV6oYdOlKM2yc2olofzvGAtYL7hI_CocPBRhdu5jc21SCMXvOSJb9Xa0SRadm22OcvYoO7N0h4vz2rlNKWQ_RnK3LGugjjzsHj0y5mtk3KUkPLHc1WRPPoArE0bMtSOzAB7R6hbnfjefL73hmuFDN0xHTTycXdFYNie_yuU4mKQ6tXqHOb2F7nFMJ_R8gyFiHIRlES3JQViJlNlwtu7hLci4qVLID-at-33pDm_TQKEU_0N9oJA71A3gF8JaiBzHKXY70Hvea74hG9oAk64iM=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9246623944&itemId=27347200025&vendorItemId=94313415017&traceid=V0-153-e5b7b62cf04f36c0&clickBeacon=b35bdda0-ada4-11f1-9a46-3244bd8f7efb%7E3&requestid=20260911145031939115349457&token=31850C%7CMIXED&pt=1&slot=4",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "9246623944",
+          "name": "이아프 룸스프레이 섬유탈취제 섬유향수 팜파스, 3개, 80ml",
+          "price": 34000,
+          "priceFormatted": "34,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/Ua-U39tJn9Y-9j7iUfTDhyIXH3MEaIix_0a0A5-_hdLK3YY1x3Fp5Bq4Sb3NCG1safTlAgYgtCfOnTpV1Rp3pA0MZm2181W-2FFrLuHPeNTO-Tkvdj8xseLTMmAb2RHWElryG4EuaYC9RYwRJGyVmj1HQkkoICsLyCLiJC7CHLzUHtZwC6kszXnFAXB7vo-PXpL_qhFKQbHhciiJTqILTvLteJu7SpvmqzKZvaOnfbybnsD3BVx64IRulHMyBu9NK8h2TJLCTeY7fgeUZbEbo6fnyT1jC-ND_kqeSel727CZJvMy5UUtXbYYZ7fnKacPZtxRom4ea4Vj8Nkju5Y_x4omXvnUqBcpho4nhKhlekYW10k98dVrKgsYGSzLIdwabA0xhpZ4SRtF-g2f4XpfIuGqj-1YiX4WoeDB3whbjB3WXruUWM5byB0_oHPPS91ZBDTnerZ5nBadoGo20DUjsZT2RE6q8VQkZtGh8QdaC6Um5lXV2icsmOSmZK4aAffActbA1cS9UWQXGlnInq3dTzDd6fMjpDfV4KysLly-",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9246623944&itemId=27347241563&vendorItemId=94313455434&traceid=V0-153-e5b7b62cf04f36c0&clickBeacon=b35bdda0-ada4-11f1-b08e-d4eb04036b1a%7E3&requestid=20260911145031939115349457&token=31850C%7CMIXED&pt=1&slot=5",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "6968399538",
+          "name": "이솝 아로마틱 룸 스프레이 (백화점정품)",
+          "price": 72940,
+          "priceFormatted": "72,940원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/kdOCx1IgHpA8tlTvkYmbytdJFrWJhJXERI8JhMPQssGI0EAx_489f54quPv20gyjT7tdSasM0Yo39KN-N2Zp9Jn0quSnmMmRZy7h2ATS1ZmQeOiX61UPrrsrB6iKLJavPUHLPj_ucv9HLdBuanrEMWXstECZMtHVyMRBezBfKnnO_qhMSbkc6FvlpuUMWCtXqvjf_Q0_b-GfN6NjYAlb2YBk8DzKhhUESVixG2zTKrcvqEYoz0YaOqnXWqzptogdXS9s-Swms9YCZAij0vxU7-XQor8WH87j4N2Ipmd8o67RkeO9hbvCq4zm7B2xxTqrtdXKGBRGBwuc1Jbpir8lCgeLuD77zCBWKLnM-HYGJOL46s06CEjFUG3fJ0UI_CQ-f_hjps-kGXjg0Vwaw4R8QmWVyyJepidAwxz-2vasIR0wjSTExSEZvS7Xn5gd2pR44Wf4_61aDrXyjoHS8ORFZj_73XW1buwf8xzup_96H_vrieA0_msUnXvQNDQzrk9UMu3haglSLPsoqGVznLU_ZjduTF9saLenwZCDvm1iKh_1TEkUA95NBccRpg==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=6968399538&itemId=24254446354&vendorItemId=94725076290&traceid=V0-153-2b171ef8dc2b006c&requestid=20260911145031939115349457&token=31850C%7CMIXED&pt=0&slot=6",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "7212329043",
+          "name": "핫템 이솝 올루스 아로마틱 룸 스프레이 100ml",
+          "price": 74000,
+          "priceFormatted": "74,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/hlRduUUkvYb-4NvHhu4bptDc6gPDqFW9aQ3UpQlyt28kffvlMjU7AQxtE0cnQjj1J5cpBKBm5fKLZE9qLY338zJSnGW5kfgC_ZmUa4ZmMbOk9UnG6f9hxlZMUtRxq6GgBzYwedApQfk9MwkjJsac0HcnNgHS-0yMfpodPF7YAykQ0BhWoU2C8uuPkwn-eq1wkSZswkFfDfdrJnuZnjgBZsvQodUO-AyjRfLwS5S7v1Y71VkJwMs5qEXdlrjwJDOifYD3ThfLqcgxU8dOAYy_XElinZ7o-LCN98CuFElchWLFFZrwLQJq8WwcL39c0nyXdiqPMl9LlxLQA6BSu-awxO2QrqFywhVadRtIeeUOKbefM0DRM8-3YJt3-NpjgC5CNSKi6Nv4HRfJOwGTFJsDLNnGd3JiEeVlTHkePGeBaMBaxZw1cQ1dWisUdR5wJEcTb-pIiYl1fkAfvxTZ9dU7vjUFJClw5VlluGp0hg-4iNv2OuibWknUC6pDtjy_7lS_0SGIaq9Z5QjMkqpwP0U4ocAH_oF4HKroHR-NlNzaGBf-G69YZKvJo1RE",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=7212329043&itemId=16989887512&vendorItemId=92703083542&traceid=V0-153-8fdeabaeff8cea10&requestid=20260911145031939115349457&token=31850C%7CMIXED&pt=0&slot=7",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "9086769525",
+          "name": "이솝 룸 스프레이",
+          "price": 78000,
+          "priceFormatted": "78,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/e0GremgZq9TQx8PIe00KVIkH3ZvYjWEM6RRwyP-UKOxgTvQdxpieG-cYRcoNJ2ScN_HR06olnGHhpX9OA4z9t19YlDh-oQag7C1lyHCxxD72ifCLSkuSWdLBzNEMpIVN4XoXvDEDtlfVlLBjgDVFbJ432EKa9pTttvxAnLUAbqq7vK3WVNDWO15VA4svrPvGKEmMglHMgxEREcML-_EHLYIx_KQzj5nW2uVD34xo1qirliUlyGcoWaAcE4o6937cXl6vcm4AhpC5XeJhUn3j9JAKVzqlWMmKL3fEITe-xMXMAmhTj_01WVC0_4ViTNH-B4GMqe9C97BbarN2umjlMbvUAswdtMKFvcAvPzTNAZtK3DN0Xk_FxGeb97bOGgAcFYqzN3w_OFiQ52wKvIge4W2QXf2pWJf1OLBD8hOHJH9YdhHWczK9v9UKM8Mum7CvaDZY4R-D2pLKR_ticpgFjDfteHfMUJF_jGYWKAxX7M6slGwfkKwL7l05lKUGuht6R8QdWCbNwoZwOheTqH5ClzEnzUKNZK8i8g_xxRBYCX_5DNMmgvj13FOm",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9086769525&itemId=26699367780&vendorItemId=93595510175&traceid=V0-153-6cebef42dbb83200&requestid=20260911145031939115349457&token=31850C%7CMIXED&pt=0&slot=8",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "9093074490",
+          "name": "이솝 룸 스프레이",
+          "price": 78000,
+          "priceFormatted": "78,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/eR7MSijyTyTj3QLUeQfTnGl6N8GTk8oLDqgq4dl9gFXGoDxkgfKWxqlqZrCh7D5THS-HBYhz56lhVn8R2x0CdF3k0ggcizTTwJv9Ab5gBueQuZ95UQkZjvGbcApe_l0zik0KnS1NBL0fuOAsBI0M4VdqNxY0XoWxlKuUUy_MxXVrm2TlqS-sY4TeVGq69WKYb4JuV0Uwl7rrwdqIaYoHqCYWyCTxk4Ho0etn8MP85Nn8L8lIjY2_DZo74uc9DdSOXXWJoZ3SIw9NsW1mX7RuMeZSjvZ08gEu5Qk8bDq_BIb1pS92wh_prWXIcKgOXwdDY-V9nK4zkVXDd0B2sAeTN6JG5qouYMEmMAQXaTnKZtNuk7E-FFn9bWow0tfW7G_vaP0DaDpH6Dq2GH9R3n133Hmy5X59CKLPOdz6DHHjHrnoXgXOruYq9X3-4rYzk8Ddjh30OkhZV5nvVoZ1ctAvualXLyGj2WhOqxrFWWqCEWZ6nFGo3dmpuMjpWg9UzMHvhmMYCWBA5kVf8lt_xaB0RAnyGutkFt8mO8lAAvz6fhgTbHHOkgdF8cw=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9093074490&itemId=26699367782&vendorItemId=93595510176&traceid=V0-153-d5d9c21363714aa7&requestid=20260911145031939115349457&token=31850C%7CMIXED&pt=0&slot=9",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "9198809734",
+          "name": "티슬 룸 스프레이 섬유 탈취제 방향제 향수 에어퍼퓸 패브릭 옷장 실내 침구 집들이 선물 답례품",
+          "price": 18900,
+          "priceFormatted": "18,900원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/_2KdOgCpAa0gQsh__0IMAqQ9kbgZdpBAXEztXT0JAw4XRIMxofzp-JT7HFNok7CHFlxb-0FoOHe8fWATTfbfFRmCZipjsxYxnRs2QijwcwU28sR7IyY7aLM-cf6NUXxKqUXmKrxMx61rHKy3kS4_PhYI_s_fxfDT8oCzCb8q8_BTXDMYCJazMG3Auu_wlhQqip1mbl7qUYiX0JtsvQUIUiqQdE-dt3ERR-h7g3k3oVl5-j4gV4I_LWXrG1nsYuJ4-WElHcdqg-K3NjRYmoUL3h1GWsUkBawO04J2pSVVKnQFp0ChZSBh3hisNKONc0P1QBsa5IKF841IZRaeB2KHbCvcYUvq289QEJA2tSUmc41idmWU0G3q0oqeUn9WdlDErBLzd1pypynhPpJUUhTw3HsQ0fOcslSYVSV_5bAvlf08fLMi21NcJawb3ASyZMYnjM9umKWB7yvqK-xxtJNjRp-uXrUncFBE8NtMfyqWu1WIwyxQDEMsbZAFnWH7DYFLLtVhafGo5H8g0ggcStfKj1dIGY0BkVFPyldPzm0RiUUyG0lC0cyjC2AJ",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9198809734&itemId=27369552166&vendorItemId=94335510315&traceid=V0-153-a4c56f570eb16a6b&requestid=20260911145031939115349457&token=31850C%7CMIXED&pt=0&slot=10",
+          "isRocket": false,
+          "isFreeShipping": true
+        }
+      ]
+    },
+    "orbitkey": {
+      "query": "오비키 레더 키 오거나이저",
+      "products": [
+        {
+          "id": "9597194102",
+          "name": "유앤아이 회전식 키링 보관함, 1개",
+          "price": 6930,
+          "priceFormatted": "6,930원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/vzN5shp6EpDLO3SEv5ByvqSQb5nLZJgZMut7IR3778y1ErKd_H3aWBYKU5f2Lg1L55snO_CwhRk9rok4tG0e9MNiglduEb_xAXAX-eI44_XOx_9OdrU3tuGTWKOJO9Qg5zlDMuUmFos7IvAxfmFUBuQnljFCJii4cgMfB4Ce3NKAnvWNEotfXajeJvW0dKyC-UAmIAT_UR0D7wRelEmhBV71IYLPBxpEE_G77-ilPlRRxhCVwKf2clq8xTKHDAyzz0c-JSAQJKO36dU9A4bqSJVQtNmMvUy14p0bbE7Zim4xH6LTGp4WMHgH8yJCn7i_TAXEcSPeNSpA-aHe5x_KJUMhePzAUITKDArhJpXybODqDbcQsqthAB8RDq3XZd_P5rNdTpXUEA15pRmP7m_8GSMIuw_GNR2Mxxs1bAYPEbKvQzJy6zV5WcFFdBqM7DWThOIvB_ikB8QjHpxqPwmhP-RF7lFLBKxXNo7Ky9Rykzp6v_vgSWeUHSBYWOAS41X-G0R7KoCOv-AjaIIy0HE=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9597194102&itemId=28649815790&vendorItemId=95592310389&traceid=V0-153-343f906315c03071&clickBeacon=b75922f0-ada4-11f1-9f42-156432510197%7E3&requestid=20260911145038657234256915&token=31850C%7CMIXED&pt=1&slot=1",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "9507689210",
+          "name": "오코통 감성 소품함 정리함 반짇고리함 다용도 함 책상 오거나이저 데스크 테리어 수납함, 1개, 베이지",
+          "price": 11900,
+          "priceFormatted": "11,900원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/6s7gIdfgP15z--Al6kHE_nr9SKWC1gNQOC8EzlCytGnYJPbHCoGQ1jYLl17KI1sLGZtyx6gG5h-dmoIf7SmdzPW_EbBda6ELY6cqDMrnv7IA6RwTdMqW8iEEOms80LG_APb1AA1bOL3OOpcxIlM-vAJVk1AuUNEyASVkSS3KDVh0-v3N8hoeI5Eek_t6HL0I92iLC1fTlYpzc-uJaPJ9JVTPeJ_viCT9nLigRTguFxyY8NdygAsIF9isbKIyl_PVw8csJK0sTk1fFHr6KTKyzUSTkFQ4blK0R6611BdrPiuJgBBeYgKVczB_wbzkRL_Ym3cYNB_PSfykvtCpv_4T7bRcTx8vAsih33m05uT-KXP_sTDz1qKXJNn_SqWcJWLDoOAxx3T6y3dF5I2aGNwATEdi7dM1S4FUH5Kh4sFy3x7rlHjfRvZMHszAXG4GdPmXA9BCul2Z4R_A_03XIUkgR-HJornV1lYv4lOlu0pSP47HANvGt3dp2DPEIexatfFHhVuZ8UGWZZTnsLLDBbn-EC_tmrzw9aWxG3gD29LJzUY=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9507689210&itemId=28330582262&vendorItemId=95282971886&traceid=V0-153-816c301a821067ae&clickBeacon=b75922f0-ada4-11f1-92ba-ada16ac4c721%7E3&requestid=20260911145038657234256915&token=31850C%7CMIXED&pt=1&slot=2",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "9232616555",
+          "name": "위즈쇼퍼 모던 래더 사각 트레이 현관 차키 악세사리 소품 정리함, WS그레이",
+          "price": 15000,
+          "priceFormatted": "15,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/YR2k4lJ_mTRvsU6HYVpxvBdzR2_-YAsdVENfYt_wRd4j-JcFBTNxcGqC5sjM2xx2ZSPGujTB6dXEfbBFZ4tA9PZheh9yfELb45uiprwOr-O9eUCpYTwD97DweiVXdK4iQkVnQy0UI47x6v2si5swv0yLaUxDtagLWMnj3LKyr_E_tQRb2Zy6s6bNsPm4ah0mDRKXkvkZBctAW8QGX94ttq5aK8CN6tNELczFiBOqfoInV3CX5eBdY0EKo_RFIPWq0cmCB-vcNSakIffhK8v881_PudgKG3g3Wi_Bqxze-DyJGFuGSqKdScArCJlk9QNzbZxk23mQ00wohmMTJlIBbZQTStfIgqXTck74iik9tSjniRBPI_1GSaaXUuSyKeSKNnfJp7-YtcBm9N3wsFUGdrC1M39AnRp5xVSOgZdzc1E46HIqHP7dddba1FqPF4qJ9HNt2t_Ghf6rdnDctVvuT_k6kbCX5lGYkGvEm7V4xharxJWIHAbHFB7lIHbqu3hBwwziiFAswC_eOd731Auf6_R6pzENS06Hy6dYAAU8",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9232616555&itemId=27293036029&vendorItemId=94259785206&traceid=V0-153-a4979f2d9f3fd3d7&clickBeacon=b75922f0-ada4-11f1-bdb6-708d3872854f%7E3&requestid=20260911145038657234256915&token=31850C%7CMIXED&pt=1&slot=3",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "8773938181",
+          "name": "데스클린 다용도 서랍 오거나이저, 01 하얀색, 1세트",
+          "price": 10990,
+          "priceFormatted": "10,990원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/nul-S8aV98Yy6yUDnvlt7aHblekXUk_PjNJz-TV2HcVniCSQhwLo1sCLfzYjiu0DxygkmQco3gQ1CR2w88I88Lk3fo7-uA749le6kcPPq-sZJC7GFb4JfOfEzlm08YBXmYQYMvv1RG7a1VyGw2sEl4b57tAJ0IgZt1CX047veKsOP771AL2dEyDZCGCox2fu-l-3iotN2qPce63gQ5cwbBhPqmljeFbtQ3OLWHBVzpUu8bIyqlP34pfznBFfmJCSyhE9ZL4kCpqSK3k8Jg0c4AM-vywRwLL91POT_jQF4L8ca0AGZ-SYu5fFx_7BCAnl1eaawpZao-Smxr2_sqMqrIseZoJj3GkwWFmRXcs-4Ro4s26HADLw3bYDXfPAvuaw9da-cksN6NvkyzxcLFDTCUFdgBPku9Sr4S8gpXRhfd_G3WUmJQcFSu7jQ_XdHDulG6IxShh82rNKUgxWps5aUr-5C3V74PMof0Hy5fS2xgR6sBTeobqTq0RJKrFU5eGMkc9CkS-SIquP7vlexo1gaDmE7Ks9ZTM0_DTcPj-O",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=8773938181&itemId=25523509854&vendorItemId=93478521036&traceid=V0-153-56c4b627ea0a24aa&clickBeacon=b75922f0-ada4-11f1-bab0-5f50f3809bb1%7E3&requestid=20260911145038657234256915&token=31850C%7CMIXED&pt=1&slot=4",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "9122162875",
+          "name": "그리트 데스크 다용도 서랍 오거나이저, 화이트, 1개",
+          "price": 10170,
+          "priceFormatted": "10,170원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/OUrTD34---rnf6VcOc_Q943ABbyJnd8BQf0xh3SJi-baWQiBW33aa9ZknAcgP9jJJdbmU2LxeMWg_WmmJeEyzjse7hc0q4EB0ePkHSikmjYy2gqAPU3s5wyq5GIj-upliRLn7NQbXXtpWswqUtzBnUAB7Z4gOI0geAEi_Dxd5RZbSbi0TtnSGkel4UXGFbb8NjM5Oc87uTn4lPLB_Ol0ghYW2DrDUi-G-P3ea8IUqDL7LCENb7yaO3kHvfXQ9WnXmII79KEUJEnCf_qR-NFqnjnJqt0I3kHjzyS9TC8Xfz9lISQ1M9Y0Z_2f3VW47YG2s5iXgZPG6bKdgn1LJC60zaWdLlKc0f2PCyx7psg7Q2-3QhMcqCJ2iRLLVMb43t_uR1BMW6HJE__re58G_bxolgsQXWQ5HSji9KBDElwrmEYfqTZXDhKCOK2NMbWvZ6hZpMbBGLL1gLWYQblGuK2LWdl-PJX7VGJ6UTs6URSEfoaGfeN5ct3gzTH1vCiUVOHd7Mg78n9Ia4tPO-dv-Xbg",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9122162875&itemId=26833399166&vendorItemId=92515327388&traceid=V0-153-1de79c4025d4258d&clickBeacon=b75922f0-ada4-11f1-84b7-7f2732a73c4a%7E3&requestid=20260911145038657234256915&token=31850C%7CMIXED&pt=1&slot=5",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "9723253571",
+          "name": "오빗키 Orbitkey Cable Organiser Pouch 키오거나이저 열쇠고리 키홀더 EDC 가죽소품 해외직구 정품",
+          "price": 137800,
+          "priceFormatted": "137,800원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/p2PFoMdtM8rf9Zw7pyp9YvFo4dZqNm6Oovn07Oe-UNmiYvDOu0_BCzOxkppjxYPZSHFAbD0e3NZp8nSc9OcaLoy1R485lSYe7rxdpeL1otsGvDQ9uZjBxLP1EVccqCGDBBsG9ImE5lf6KOpejB3K7lLNa1ghXz8eiLGFDpI6DzamUoVx4f99BJkxV-cTkf8VtWahdufIbYiFiAM7748haEwvEdZ2NCPuIyXLSNM4bGEC4HH1F2KDjHUZ4KxntAwkU3Ru57yDlqR1MgiupNS9Teel7TNpeVEmd_-x9b-ANDnB19Q7DgqgxnE3tj9wi4AS98EQe4zw7p1DeecVd-kuAnuehbWDQEyokmrQQf7RZSZ4Sg2j8ccXn--t8r_fDfnWMqriy5c4TalC14gXDl34HDFkJL59WdkMVmTSdK_oiNDZhKXXxNd2RvdbRfg6WQHmxaQor6siKHvNzGjeLw5YZq0qBbmGDyg3_6Xx0MOBNfVJxDo4AY19U7OCwFt7SuyPARzMw65hG6h6IC3EFvjwxme8O1biRkNdVtxcQE7cBgZ8Bwl925mQ4zo=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9723253571&itemId=29097570720&vendorItemId=96023018946&traceid=V0-153-c025ae9c14e28eaf&requestid=20260911145038657234256915&token=31850C%7CMIXED&pt=0&slot=6",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "9723254027",
+          "name": "오빗키 Orbitkey 2-in-1 Toiletry Pouch 키오거나이저 열쇠고리 키홀더 EDC 가죽소품 해외직구 정품",
+          "price": 171600,
+          "priceFormatted": "171,600원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/snoMkF74u446MzzDsvzRnKGjOgSeMAKW6BbHgK12wS4nY3z1e0ighfr2CiwkRMZDuCLy0uCBh2RjUQP4Rzxo65qGandE7ZA7626jqbL184y_nlzx0V9lMPnQRBDM0Scm_sIdTzMiPX_ozdnQ45KS4-zozkvWT8LnSoXnZDEBml1AWvppUEdRpj2WN6c9TmCPsZWSmrEn2nvibGtSGML75e8621D2wLHqKVeMvpjZR7bPgY8nPGGiKkzLFqL33SS5cxXwbmSxlg0fs-ahPB95oYYnycFpPpV9BswkZSgnyrxEE_CFYsY_RCqugIc-NHf57HQ8zlBLafKJj6NGJW0An1prNa81jA4Pt2J3Kd2_SUchcNpcnyyviD-3N-2Kiei5CChcpKV8eEwxWqWBzkFtSdJbqVKtrpRtQwI_vrDSg7SxGztAYsJheowJlICUde9cdzfMRq-jmfd0Z15D28ps5qQ99uVtBfSyYI7xnPZykrxN7Tbq4mcsM4E_sXgjS3cwGzGw7dd8xpOcE1Kok6UEbq-Xz2dfJtQGw2QuSfpw43fh1bDZbhV1OV8=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9723254027&itemId=29097571849&vendorItemId=96023018081&traceid=V0-153-fed5801bbe44192e&requestid=20260911145038657234256915&token=31850C%7CMIXED&pt=0&slot=7",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "9723254692",
+          "name": "오빗키 Orbitkey KonMari | Orbitkey 2-in-1 Tech Accessory Pouch 키오거나이저 열쇠고리 키홀더 EDC 가죽소품 해외직구 정품",
+          "price": 155500,
+          "priceFormatted": "155,500원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/h4wmKyIiPnF69Mehh8bCZnxqiheDC4CBt8uhfYPW-53SJFqDBRfECsf0dbqQ7sF0N1MLIy4kzW3M9lo_FBbKSMo_C2xd12PzSkyn7v0A-3NXqPiajxUF0Xyft4XYNczJrM0wew_ItO-ns7_8a9ieLE-wkvi1Wl-N-dFrrCtBocT9IRZ2VymofjLyapAgdHStBW-xyCxAGMTABChX9E7MuTZ0R3fwlFjaUrE3JdSj3vnG0Ifh0CS-GvVogTyjsjdVsipNajckHxe2ZdZc3pVooeUTX5QTKYLliokA0NYpdoRZYMB7gRq-FNP3zcw7C5Fjx6UV9t78wmhq1WKX98k2-0SNNbmUsrjLdaNidOCvAas5FRkidZ2aWCkgObVleWQVsUUAcFEG5BrKDuUl6ZboUYUOSNz4vVeF2hBAszveTNB-5MzRGmra-KgKGS04sK0NwxEMWQi-hfyphvTX2ImzT1kWqkZ0AQK1tEN3sk15EQNyvEm-DwvvnX3oBhEs0Vdb5xCUrJGTmHGqvMdDeFgvqwd3wZBZ5gejRk2fjIUEuLQ4B4RG8wPJvGo=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9723254692&itemId=29097573580&vendorItemId=96023016762&traceid=V0-153-46ce8b95b6210195&requestid=20260911145038657234256915&token=31850C%7CMIXED&pt=0&slot=8",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "9723254837",
+          "name": "오빗키 Orbitkey ID Card Holder 키오거나이저 열쇠고리 키홀더 EDC 가죽소품 해외직구 정품",
+          "price": 128900,
+          "priceFormatted": "128,900원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/rGc8A3hvA2807dpcrATZ67INi172Uk0qTS1jj1Qr46R12vlwBthfv5Yf6gepzIRpj8JPOEW1gY4op-4HF5H7nY6rBgxd7UtnkHCKJikXC4ODfpWxxJ-h1oATBWYjEqNj3PbR8kMzZgT43SE1FnPDTO25-fI2fbmKZ4FacLHg8PbZXNhRH8MP2mG0lgU46PhTjK0D-YqibcVg3YMunKgse7gZaB0QEac2kdapfGtr8y4SJCKs7mqOKsVDevIxpDFUisbMRUpkqF4yqDZx32bqNWF-EeR5KpaKl3hY-ONbOq8YxDyvBXR33Tbr6iaVbS6m4PN3dnOlN4gSlVpzkQzthzRqPj6Ru_UU8O6-5CzWOYQ8Hzz2mPDOjsYhDiWRcqSEHkcssj1vB3PtkYEUacVNgrloYROi_bxkgaCx55HHEzCmvGXNK40Qbshx4IoGLO447hxCKMdkoUxbZXyvgqKQRIFoSodtV1KXZPpXjSEEZsA4EjDisW7adfX9wFItPNBbMY770Ta3WnsUl67lkzbPOT5BUTG_U3DSC3Tie28DxxuVxQj3NMybsUcO",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9723254837&itemId=29097574004&vendorItemId=96023016470&traceid=V0-153-d8e3d25cc8476573&requestid=20260911145038657234256915&token=31850C%7CMIXED&pt=0&slot=9",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "9723254631",
+          "name": "오빗키 Orbitkey 2-in-1 Tech Accessory Pouch 키오거나이저 열쇠고리 키홀더 EDC 가죽소품 해외직구 정품",
+          "price": 155500,
+          "priceFormatted": "155,500원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/Tfk_DrqgtOXvvGzJTWi6lZQ9OKF7XH9zWH3ef0Y-vYZ8lKo6gk4gnTAzY-3HxEH0IdoNBHukkMoWzapSlLVraHkNmjmp8jOZZncL135ycHtiscVqbJ7ceJI_2-CxGOq1N1LiuFkGNsAUeezLIfTOnseWMIZo43twtxGcveoeER0GOF7tRCCXPgDTuPLQYagaV6s5uWT9rvwjSJ2OlwuxW7-NBVeoUJf-MPpuNFa060RVkG_TIRb-JGMMjweunA6IGti8HbehzgQJBwEd5j5ibsQh1PluP3tOzA3qvIdsPs4-9dih2ED2mq0PsrR2nifBs8Kj-_1SvxKSYAmhytqE_ZXZ2x0TvF46HS5VwuUDVMoMxrerndXW9A_-mS6cYoniEWc_W8oCPaRPGXE1j2j99QvzZ8Wy-AAwmMVV7DGp-NPZJij_LQ7V8F9AznENAJAnF7zjLu7tRUENnAIXMU8t1kpeg1K8_GWVKQfOapAgRkSy6MWHRZ_irMOvrZuyuyAhd0QD_rQv95xe6ZpdwMY_HGpOl-9e_ygv-X_mev7Y_8B2XuxGGEYrpN6L",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9723254631&itemId=29097573438&vendorItemId=96023017023&traceid=V0-153-ffbad94f3290a4da&requestid=20260911145038657234256915&token=31850C%7CMIXED&pt=0&slot=10",
+          "isRocket": false,
+          "isFreeShipping": true
+        }
+      ]
+    },
+    "redginseng": {
+      "query": "정관장 에브리타임 리미티드 30포",
+      "products": [
+        {
+          "id": "7713557340",
+          "name": "정관장 홍삼정 에브리타임 리미티드  30포 정관장포장 쇼핑백증정",
+          "price": 119000,
+          "priceFormatted": "119,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/JSsqiIyhQA38hXsGJeusnSCWRtN8T0N1Mv7SzsywPQ30XQsSNOH2OU0kP5qyFThw_ZwvUxtPutl7L9x51yHdJDlfEXWNr2s4GfuleXAZOutWmbo9cLZkaV2xcUyaXvf0jzFJcAsmKlJwFSGNW1Ao0TeLPdPkVmZTv5Cq_4ec807Fm3HYwXv6s2Q21aTaj_Ll1_s0cZQXhhez2sBN-QCgoVGOWn91g5viWQ06lv70DpjnPXZmms7-0R2lRSds8_Fu_RKAtpAUOwHSdqMQ352RTTDsdAwxNcFaGkoNyyYhrkyL3MqL6Iz9ZwokA3AkR2Y-ITpDfs-pW7qprgLbiTP4Biv6VqjSyPmc-5otxAmHKug9Z7qyHs60yOv4xIzjTeXwA8JqnveRHtFJv7xE3fbiiJwuvtom4wM6LDznKRarv1nT_K_xafBs11koXhBiEWeyxktP8E7kNOCcRNkvqnuV_KNTuzMIAvNPylT6aMXFcQKi9rYBNPIZmpYl3WW7_BldCP9Dsu1qfXzerm6pFayMqXR9roaz4pcRiwwRDXDWxbPwTDuXhUo=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=7713557340&itemId=24159395459&vendorItemId=91786923982&traceid=V0-153-3830491e47150d01&requestid=20260911145045490324760862&token=31850C%7CGM&pt=0&slot=1",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "7713557340",
+          "name": "에브리타임 홍삼정 리미티드 30p",
+          "price": 121300,
+          "priceFormatted": "121,300원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/GfALNpj1sP-zKywGGX4tNejlED2HMRceaS6sX0sWpFDhj-FTpeJHYmm9NXbwwQoJuolzMDFoVxaQHGJ_3mtEHlO3478hAjwNJBEL8L-pnR2XqnQXO-_sdsyYYro7pnRrH1rY3HYBM3Jy60a5YQT88FI1cwvheoFkuRnMOeG2N2BIUT6OHE09f89f39y_oaTvXEojlZnj-RSNZ1ZM3mdvspNJOTT4RDbvZzoaqfgkgxtZ83m5bNsXzxyQQvIsdg_nh8npV1UzKoYaHGHSAxXOfK_Q0-Dt1BvjLiC_ib9yt4YCAaWNYkfHITlLeRnpFKIld6_y491ApNQCHoOtS2F7-MrABMwOISkt2NOWJ66QzlzfjOruOEKZd_rQpPgJXvmb8fmQeYosWw9OHS1NckfKlkJpZ4UujypHo-lZ62lQG4C9xBz0uPBtqOYxp1ufg7X2ae2pDIfhPs3IuYRkKephjOyyQ409E63ZU-1Ft1JrwiAu_gg7lgDqLUDtZzRs6XjFbbsalQkoIwvC3WBW4oFEotFvlnM9UybTAfZIqYp0oXONWJeO7J932g==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=7713557340&itemId=2532197586&vendorItemId=85422799669&traceid=V0-153-3830491e47150d01&requestid=20260911145045490324760862&token=31850C%7CGM&pt=0&slot=2",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "7713557340",
+          "name": "에브리타임 홍삼정 리미티드 30p",
+          "price": 123900,
+          "priceFormatted": "123,900원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/1EHFB54Sl_HB0n-q1NUVKJZKsM5KAP5VnFLLwc-KbnPongBC1tkGOmzIxZWvZehHHueAbCcPGOo9ZS9PG-zMCLjKQaoISWlS1A8BHgDozRM5izjNWI8_n1ETDggD2eHXUBjNHun0Is8ZqtYc9qqAksqUnq-8UysN4X0EAgO4_ZCuX50qZZvFsMJr-XQBwpcp7f3Cmk0A2DNvDingXaDlxuNqs1mVeC1yW7eKdH2EiOklehBE0BzhiU_xHRxcsDLICjQTh2fcbHF-i0pkeurDQt6dDZRGFZs9s8J6hU90xAgYmnsm81_DJ5fEj4tMOwJPXOZvEPQ8a_Hfo2zhzjrc49oFee9tFvLUtk8zXREObvWR14PPg-dCFx4wykWcWGuobmLZbx9bPSFvgwE4BSpkS0sc-WJpq5q5Xrnnu4ek9EhR1pET-MryCZOY9gJq69LdtsAEqARf90fSXCBHxCAqh4ftwKkoSWNRwxvAmQCqkcNEbScWJ9-Ag52j_eH2uoCmJB9Btj9iWLjinQpZmEsRRwsz7E0bSQQLK2-GmaHBVx4-14U8R8Lang==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=7713557340&itemId=2532197586&vendorItemId=87638099626&traceid=V0-153-3830491e47150d01&requestid=20260911145045490324760862&token=31850C%7CGM&pt=0&slot=3",
+          "isRocket": true,
+          "isFreeShipping": false
+        }
+      ]
+    },
+    "pulio": {
+      "query": "풀리오 종아리 마사지기 V3",
+      "products": [
+        {
+          "id": "7928286027",
+          "name": "[MIRUM]미룸 슬림케어 라이트 무선 종아리 마사지기 지퍼형 공기압 온열 다리 안마기 좌우 1set, MAX-105, 보라",
+          "price": 79500,
+          "priceFormatted": "79,500원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/O16Yc5qj0gDWza5dO0tqzMwvnt3bCQR_RPhtQwhdXpRHygEVaxi-KNqqQk1joRRV4lwNKdDs6WJvNFGn_5_ymhhoEMdzhF0BV2aEGyfr_GT-Gu_E03aVMD52mU40WHcev19JzU4mbO9HVOZwqRFMsqh9kbRrkdYNJ5Tok824sSjgYp4QD3TINX5d1zMLUFR2TeZkaCmD8ikHNVw75N442FjEHPQUBGatuMYDe9tN-wF7jmUJWiD_XlpC6XSgdRjJEk0iyPdyIhws5Ij-2gvwDF6l0Vuy_5uBafiodUw5MWjPYoDQoC1FAXIYXkiLMF-lZIy2V5c8PXud5eUIECENyN8LJGRN1vkhKYEzQ2CwjjHGtZ3VC1KxsPNNkmu_Sc_sqP1ObleNTD2akK8PTc7OWAIz1H-WkpJC9W69-MgqQ8xpvWctXhCzGNR1MHeRloYDPMthsOuUX8WRMn-0B3RbHcdCyysa9StRbCmSneBjJYdBuGICejzTQ3GS0cWRM3tOicYjHZM2fHt3NjET3gkG3jKdzF57LxoMsZ2jtrcC",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=7928286027&itemId=21800878698&vendorItemId=89339800078&traceid=V0-153-03968c031eeea48e&clickBeacon=bf5c8730-ada4-11f1-a729-37a5dc0ad6df%7E3&requestid=20260911145052176153059270&token=31850C%7CMIXED&pt=1&slot=1",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "8464929270",
+          "name": "스파알 포터블 다리 마사지기 PRO V2, PRO V2",
+          "price": 199000,
+          "priceFormatted": "199,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/np3TN1jqssyLRD7ynncVHRZO4u4GyxWi-4GMSIRvCB8g9C_s1CkzvyVbM8KlDDURUE7pqinNorQw2nrQUE2EIJ3JswyHTw_kTkW8czAAGZTcyCp8Jowy9vaC9lJR9YoVPpvTYbdf54lvJWXRZz_9XvqnpOptj211v2TrtfqRY1gApWEbpXCXPc5GAQNdZ-WBIXKSn-4yJyM3Dv_WhvxtV-Fq6q1mJHEzR9I1tVdPgV9IOJaRYAAjY2EeANMhrV9wruOkMpAMPA9G_P9yCGVwYxPYW61-5SPnlfZDbKplqsTqXP9LDNmC7JbBfRgAD7j8e07oeDd5JbMK2uPTkIyEUasbE1Esb6ZGJ8yafSAF3gWPDX-jxG7nFbWpW05dJ21AU8pm2PQmYPk-_0A90LyGCSZkCuxfPUZnlySfCN42oN2LpNbS3MKu4hACl6vj7MlD2xXlkyWaFOh9Y3BDGgEDJ7OSPQY27UbW5OaueXqsaljLdW3V7T2NsyMhesMm5yQenlIJGy1pZybeU2B3hxUVMfiPMP1D9Nx8esf7a5Y7dA==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=8464929270&itemId=24491165274&vendorItemId=91504403366&traceid=V0-153-1f7b6e165bb7ad6b&clickBeacon=bf5c8730-ada4-11f1-9f28-781a4a676ae6%7E3&requestid=20260911145052176153059270&token=31850C%7CMIXED&pt=1&slot=2",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "9312495929",
+          "name": "[MIRUM]미룸 슬림케어 라이트 무선 허벅지 마사지기 공기압 온열 다리 안마기 좌우 1set, 퍼플, MAX-006",
+          "price": 119000,
+          "priceFormatted": "119,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/nDjsvmbZ_3c_cq_8nNyebUFKEGYhjqFZ69haGGvrhTwzvmFwOjM5JZFRNuS0DWiLgxfuAe3WYp4zC9BFUg6mcAgH8j0PgxiSt2BLkjqoRnuQy-TXldXfgDAX0NZ0B-4HK0Y_bK2xOlq4QKifw3rZk7H3oUYcmX_H9bUy4EtmwMYVzaGOxeOq15veyswHz8KM16rdvTqyg7He9B-qYfemVx2Ho4E7KTObbLieFoq9INmx9Mcr7kQtd-cjNYwRJXmAErGD8kRVUNOXMA7zjkQA5N_Cbrc9YfAR_87jqyxjyRQyCP_AHFKmR3wPvBOQoxSUOsnFtCnHM1o9YwKGUEpq8-4z-fgnV7BDWPgSNHM5zF6GvvmbFz8Bi954OxMkiJjRu2T_5g-2QYOV1874R9XYwVlP7Qm0JvZqBaIyV3avTalck7JPlHA5NZO27rHfGHJ1oHokCbe4pEu4fj462r8-pwU19NhHRM2K-6P676L7IYyfQz3bdcb-uzDJlhDYbXIe1vdq2OPiTLyCPvJCTVi5xt2YepkH4nDFcLrPMb8J",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9312495929&itemId=27595294777&vendorItemId=94558697169&traceid=V0-153-edb6b4a265b51a57&clickBeacon=bf5c8730-ada4-11f1-a6d3-f90b2f17b5ef%7E3&requestid=20260911145052176153059270&token=31850C%7CMIXED&pt=1&slot=3",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "106662165",
+          "name": "닥터웰 에어라이너 공기압 마사지기, HDW-5000, Pink",
+          "price": 145000,
+          "priceFormatted": "145,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/F5wcteh7xqqcnLDfFzxnpmLhWvnqh1t5ch0R8sYMhLrZXFoqD8woM2Le9Bwptv-Qx-XFl5RhqyzsY3ffi-LdHIsvIff3vsDJeoHVUyl2mKCBieBS_bSIigc5oUMP1tYbNpR_i_Ab6QE9gKPfFGh0qiqPXv-TdAQqvkL0mF07JbDyT00cODGbvlOrFczHvufyE9F6bLjuI7iLeXiIF9TFKuAGtV5mRSxACdzdjwfiS3_mkVgVUMYlfijERvAcWz0lU8rq4p9AefvhOKw9vr83yzBJCLsUfDg3OVl3vOvXs1fpWXvnxB1pCRnoBHm3faeVPosBSPzHm7Xkj042lFJnJD7gRXtkKg27Tf5kyCKCBeRi4F06YL3dCFKiAuRZbOBx73vWnvn-ARmC2SOQMdV8SWyrvMUqrF7zmAdMTrb7K98V32B5A05k6_wS2zDmp_zStV0DFRQ7JRLc-pNVNSsvb2xfqg-sSRho0EGemyoDd0dU4frqk-ckAP7-tbGGXrIRww2pOHcgE-Jainay0Gw=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=106662165&itemId=322378422&vendorItemId=3789373529&traceid=V0-153-acc3cf94cb047fa8&clickBeacon=bf5c8730-ada4-11f1-ad8e-8678a3222725%7E3&requestid=20260911145052176153059270&token=31850C%7CMIXED&pt=1&slot=4",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "7196277043",
+          "name": "비타그램 에어그라운드 플러스 4방 마사지기, VG-AG0901P, 핑크",
+          "price": 99000,
+          "priceFormatted": "99,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/rlT94Lou85_RN02irrwNkggwaPxFC6c0ZEd5iMJVMPb-yQbDpZkjOMWlRdpBs8qOwaUaclJReLEfuq6b_l4sSreB60bP2QMieHUOH7AqSVc5Qpa_WDpJlrD8bVcYpIeGSXWjUFQP_F4glyNXhgM0ZGT8v4Nw7uYlngQRMxptPTLZlHQJyHMy3lywj3Z8FE64w2uH1aZR8PNl47cvPxXzpDATbRpe9SBZUWsbzgdsxC_x5YZsPUYOWUsZW8UZPWGWvdp4A_eXwqcGHU-FuTlO3_Fl21HEHmFP8-t5TiAjU2Zv9A1BbdfF_D8nD8k1urvsgfQeUE3jqfLsR2F3-S0baQJ68D9p7GKtjTCXDJvGEFod0s436Aejc7z3uooh6LWh0a5B4cp952XEj1Wyzw90WufkuhKNfLqqwJ1ZkXahA0w5nH_NU2ishdnd1rAOR17Y6yxJ4bPOb1Xz8Vvn0SlygOgD81VQUIp368sZGK4Zza-dfEbLzooc5vfj9SATkNeIW1Bw1qvreqUubOVIh4y9kQ==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=7196277043&itemId=19431470752&vendorItemId=86542719162&traceid=V0-153-ce995f06930853c9&clickBeacon=bf5c8730-ada4-11f1-bb8f-b629e6e441b2%7E3&requestid=20260911145052176153059270&token=31850C%7CMIXED&pt=1&slot=5",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "9572321950",
+          "name": "풀리오 종아리 마사지기 V3",
+          "price": 129500,
+          "priceFormatted": "129,500원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/4h2CnRuYIXV4rtjS4iU1t8QIVZq1E5qZyYDk9gmjNPi8uQzqU7m4x61uXbKxfT8LVpKL_iObb4jxsqQhXLIbnOkb_rCin4MPzk6WATCGMzolbGu4zT11BUgK4J92S1-oHYot3Ck6aXRJl-qlhAslH-Er4nDo9oW4tFu4Bx_Qi9GEg4DMl1ajAb-HvifVA106pCNIPG0RuZkiJ7fbhWGIO49YfP6kSpCBNpNhDYxc5qfy0oACuMGpXEY6I1APvN7p0aYlULESVLvWBSr1xF1sPnWEaBpenYA26Y4TelnOExcsgDMNJSBeCSKYvVkiipZNxBAiNqiB8_bjJd9D11g5WcHzZCMup9JSfvLPyFMq0pA94eMQPfLqqEYUW3ZpMgAQo42hD1EedtRrhOBFB34ygjYdYWJxlUCgDcc7l5J5OAOGG8KMZ7AAVQlirYrmEe68XobtZUqbqEMTi396lmMXgonqLStkGOm2IEjREwPHHIRoWp9butgvxuMfNTcGGbOlg8_Rxm3ghXCcuWtd3yniAV7yyKE7HI8nTt3r",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9572321950&itemId=28571335105&vendorItemId=95515698293&traceid=V0-153-6c414ae26207db5b&requestid=20260911145052176153059270&token=31850C%7CMIXED&pt=0&slot=6",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "7565074085",
+          "name": "풀리오 종아리 마사지기 최신형 무선 온열 공기압 강도조절 발 다리 안마기",
+          "price": 103410,
+          "priceFormatted": "103,410원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/73DmH5WddVsVf4Ux74GIEQgu9T2gyvQLHk9HTdZ-nOXLltbnCa1wwz-Vg-cIDgXyp8hsyYWxxZ48hOPjsS2E7XY-5rnCs7NTp25xoHESaHT36nXvbwsqvdV5Me6eTvUdpdL_C4hVDaPetcdz3Bp6sx9tsDOb-lTsWABJKvSErhfSC7SBNVGeg0YZCXvOelVYLUymmYoHVGYg8tzY1Mc-U84XoPjQBCGMR36qS068iJLRmTxetvuqdyBB_SQY1vHfeNhW2oGED71OlQ1-hKpySodKumO5G9edQ-yHE41rB9li60_vYxyRgrKiGbt_NahK9DBhN_AQqxmfjq8Fd9nHqW7Hp-xhKN1Ge9Mnj3L_88pqAJ28TxBcpQQbUcCS33bCgRuRNsVrVJa4LOkMD7GdaSpQa7ga1xFDSHlIvEF-NA0JwL-Sj8huo5y9CIDvhvT8m0hjwxD9ZV7EtaiZ32oO9DXecgXL6W40dQz8h-Sa1QMKG_9-KK_p2ceuADH5kzFqYNA_NEmiiboeULZ6L0L7Y-c_eT56HKjXx3RPCGjFOWzxxlQUKDI7IaU=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=7565074085&itemId=24893917807&vendorItemId=95979565498&traceid=V0-153-ba87b8f3aa2290aa&requestid=20260911145052176153059270&token=31850C%7CMIXED&pt=0&slot=7",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "7473961765",
+          "name": "스파알 포터블 종아리 마사지기",
+          "price": 99000,
+          "priceFormatted": "99,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/w7b4DNNkTYa81qPIw_wPIWx2scALwb2z8jR3VZ8TKi_1-Bxsf6JcdCEVa0XyUu8VzTG4k6-2alFV2R-GX2QfJ5tnXyFb81yPsnm-bQoCIdzyr_A9WnBB8EmRzHqTAtaxUoZQRvP8vKqfTbvzcrX2CPabx1QP2s7Z1ssohezEfPXy1Mm5BuvYwExUGxuBv7BgwHv6k2eF_a0e8_AnZqIyv1F2z5VZ2A5X9mcETAGZlMmoaXgpImg8wcfwTBzHLYxEM5ILuXAr6XMOxlgFO-sjbm_T4RtDOQsKHy1yFgY5dXfrckWkH5HYCLF-h0ccHm_761knE9YXPyrm5kd7N2yFUI_C68yestDFlcLQr9JSyzQ80v0w44nNcryeKTaGrdExujmBebqIge5bD0RC1H3p4ofeOZDh4XiCEhMe_HnWF2xq8jrXqjaNCw05et_UOTzb_KCtITnrAUiuAWb_4nYFsygkSm2U7L93s2aobtkSgT6Tc0rwo3lzVGrQklKdAmUSlhInnzh9oEJt9jeuKRMtMsqiGpxF_OC3cNb-bQjdqeJayRyn6qozbnMX",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=7473961765&itemId=22274838154&vendorItemId=91729025960&traceid=V0-153-37e1297286c203b5&requestid=20260911145052176153059270&token=31850C%7CMIXED&pt=0&slot=8",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "6176581936",
+          "name": "비타그램 미니 종아리 발마사지기",
+          "price": 28900,
+          "priceFormatted": "28,900원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/27PGt__RXKMxR_np29_3jEpCdCzn1Hs19lK8-p1FXzjBQiQy64yhFnRd_n4_oeLFLCS2R4mnTe_pporJJbDeK0Iv4dlXz925ifqBjSZMSqihQaRDW0yOLmt39FjIYm_TQDw5hSX6xv6RVnULvGNjtT6ZBF66WLCROG4o7ftVK6Gi1ekUyYR8ZXH4ss_Z5KEdS4ML9BnSV2RSAEUMRy0n23WnSi_waJwg32CXN5Xcsy4iFU7nq0JsD_IRQ8gyqUG8QQouZcmrKabhQpqwav74JBfXfbaEVMe3yHFOheBvSoUUljJ3SWbcXMMr0_jTDsAOAWNIgodzCSvhO5Po9s5uxRyfrwT8-YJ6_L-BMIJTCdOV1tLV0Q8wilpS1M4toEUWFHXyfYgB2H4u9wEH6Ws8lN_SLC-r40_0e3PNvii-e14wjLKU-ECpCRuabc10gVQNezWuCn0m4KLbI_J_m6o6tutiok8kdSJo5u00Dy-knCejyeZrN-2pPrNFeoF3Y9ji9YKHSj4Pa7ywnrMv-jZvo6UlxeZipXNrG6H9iEaoMKBFvB8381E3iWA=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=6176581936&itemId=12094638057&vendorItemId=95985330980&traceid=V0-153-79b6ed0e7d36b307&requestid=20260911145052176153059270&token=31850C%7CMIXED&pt=0&slot=9",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "8535525785",
+          "name": "비에이치 슬림 파워 온열미니 종아리 발 마사지기",
+          "price": 24570,
+          "priceFormatted": "24,570원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/V8yGW0iXXZlLIWttV1xIl47-8fTgAZLmgwHz8wpzWPXZ8hXtm1e9L7m9iAxX0lOtBIZrgHkpdwReGuo4_qmp5qyFrNrw4fY3nA1h0_b0pi9pDhERk6rhbHEB3ebSPjUWQdCeg98LW1mJJbzRbQOmmWuQ6nhYhysrFnd0PW-mFx86y_BpeHO_rX59dAlHZ8PUt17-srPY8UCNos1R9SJLgD_bq0CL3n7Tz_av-EMFQyu51aqM0-M-ClE0Bvh6N8oyVNhLWE9DKEo5l6XdUT8kHqIN7TGpwvjGjz6Zy4eEleQ4gMzP588iWFrVo2QZ19thzwrKJ43enhY_OBtdp1qPpvc53yPrY54KoO4qTLkEY0_E75HQCgVN_LvNNKK8virZ_u3GKhTBpsr4hU1AKergfvI_X9320VFvLEJnyQ6NzzeUY0QsjUkU8NpCDC9eIPS8W2QUrvX3JYTxp4pLfNWTQRPQ14LyyX5v6b7W3jHZOGgGTnoZYEWl8ArMNCOCcZv_ib_xKTSkth3n0ku9N6hAvx_4TdlBUWw8lyNt",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=8535525785&itemId=24708989805&vendorItemId=91743008142&traceid=V0-153-896521511f179628&requestid=20260911145052176153059270&token=31850C%7CMIXED&pt=0&slot=10",
+          "isRocket": true,
+          "isFreeShipping": false
+        }
+      ]
+    },
+    "nonfiction": {
+      "query": "논픽션 상탈크림 핸드크림 50ml",
+      "products": [
+        {
+          "id": "7283853757",
+          "name": "베다이트 핸드문크림 손주름 케어 전용 고보습 핸드 크림, 50ml, 2개",
+          "price": 89000,
+          "priceFormatted": "89,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/1tlhfil9xGeK0Vct1uU6t0UtYjgRcqI7uXIqGeVEHlFLxhhm8Z-k7Jn605yVKuq7XgjzbYEHiL_oHT2yvdEkSt8I9cNBRYIuSOaDM1X9TRmf6sKhwbpepCNuI9axvtPhkuLH-tqC8DjTSi4R3w2lhZsfiLofijloMccXU0OQ1p6lVCtCZdvjlGEWi7H2tLgjhpf7GzumxhA4lRtzo4JdmLxqWgut87rQYUV75AJVFcKFryttotKd44PcNJ0KuhOpz4UzkkV8ZVRhFAb-3zp-O2ln9JBlJ6HCO-tTf9RDsV53gQ_ghpWSMrZYabiHU7kubVrYR-Rqqbf1ijXn6r6W-DAeFKVa_ntG0pQZz3vCQEKh4LfwRoFLUy2CCAmRWUUP9fmdOOopil1afkhFsAGAcSCplWi5Is_30KMOKRYfukWqHZeB5VmVD4lE83kUnU5O6669QQ_lgBz2rjTk3Cpyq6ZdKt9GYOIP2n2RACQ1sesPuFWgXzXxHdRb2oEzCtyPPxoMUrrjImYTVN9wv-GJAq7Iu9XXy_Pf2F3Q_g==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=7283853757&itemId=24271394164&vendorItemId=85738079215&traceid=V0-153-723b28234b39adab&clickBeacon=c35538a0-ada4-11f1-b21c-181f44ead3d6%7E3&requestid=20260911145058792059131617&token=31850C%7CMIXED&pt=1&slot=1",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "9488251549",
+          "name": "솔리튜드 핸드크림 버번 나잇, 1개, 50ml",
+          "price": 22590,
+          "priceFormatted": "22,590원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/gyLrCOwOsar9TPt-g3rV2kSyC5uxJV9S8E5vS3bPFKrzFvao7deWrnPVQ6Ekux3ZoKz036h0wFKqP1lwZycc_PexEuhPC0L2KF9yHzyyrYATMXzGthe7Jr_NRphHRS_x03N3WCRLfq5K9Tq7_xYcKekxftL-bh_CJdwFXF995aKYXwo5bCCoMZGkcuElIJzJol2bAW_rJ7rEgR6SrGspX7Vrs4hKbyXDDsDUY14fy9eRiP8MVKSMMHE4Kvp1tJV9_qE6km67RUjiDyx9I_quR943l4Cn0foWb0cfeq8FUKQr828DllemeMhCywhPih6KxTrT_AboIVNGED-EZYNRHxdKnXjD2U7c9OlQ89ihgpNFJXOanqry94LgZLBTOjl2Vel6SyvIgEGqlJVKRd-0-lCx511_2VYbtsq-tDMmhO-nzVfaugEdh2z8jKeEec6qoQEZA5wNbh4vDevAK3c6FYbsWhhT4Wan8zYSH5UphCyk1HspEobf7oa7LXV3zGasq1A57BuxsXF8yIYG8SbnffIfyBANG4A8botdGqRsglk0cPU_n-BQxhiWvOe_9hhvKRRv6awBmnFY0KDiF8eWCw==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9488251549&itemId=28639222402&vendorItemId=95336324164&traceid=V0-153-65f8e24a2e7e6813&clickBeacon=c3555fb0-ada4-11f1-a368-6942e4281218%7E3&requestid=20260911145058792059131617&token=31850C%7CMIXED&pt=1&slot=2",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "7283853757",
+          "name": "베다이트 핸드문크림 손주름 케어 전용 고보습 핸드 크림, 50ml, 1개",
+          "price": 49800,
+          "priceFormatted": "49,800원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/D1WPAja4u1yrxn8_D0uCqDvI3wFxox8cNsJHici9Y9WG7_gsbgH0KPjZaS5K6SlmmbvKXC79G_UUx-Hdcmvdo2AmS6u9LN2s8BQ9zOwDvXFfb2__ecCDVSgLLhsJVRPCbzgjUelMbOFKb5fjI6nUSAPTKFucXqWSWfsyy_ZIn2al53WDgUhBOaximRevL6vlmgax1n1w18CrOMdfqPTNGAvrAC4S6AIVq0BtvkYuZd4wto4kTkzhwny7AVz_ABX5D1LIGluJoyl3kKAD2WE2z2Ct19x8WQNNj4rc7FZ8Ygnx-FCjhb5_y2bEj7n2sOx1CWslWpTxGk5AThr2n1tacoZIXTssTpxwRl_wV6tlZUMJ8eAjwonwQvjs0K0J4QE5hjN8YurG9SxKQndhmRjmYTrq09TZHzx4DHjM6cRLtpAeP0tWEm0ryk_XA3qb9ndHAMnZ0QGUibVC-FDm6LDzRaid3movRb6pXf_AuxhYkIoIdi0kdvSpxzOHLf8GQZiO1pyVO3FifsTFeguvHlYT8CxZdbSY-Nwj8yInqA==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=7283853757&itemId=24271394165&vendorItemId=85738079200&traceid=V0-153-723b28234b39adab&clickBeacon=c3555fb0-ada4-11f1-b053-adb37d0d7d0d%7E3&requestid=20260911145058792059131617&token=31850C%7CMIXED&pt=1&slot=3",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "8938542001",
+          "name": "더블유드레스룸 리바이브 핸드크림 SPF40 PA+++, 50ml, 1개",
+          "price": 9900,
+          "priceFormatted": "9,900원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/3XFHGURs5gCGbQxw3VNi2FmYV7iWIHUw17DQZYozxN_mYoe19yTfkOKmCp9WHwR2J3iu71xDh4tZ0x6DjzqVjOkNGdQa1Zc9Rv1U6bbLVXY91GxqLxvNUAf9t_eNHF_AHZYBJDKL06HIcviqFoVXz7GSQDEnMLDSgJ56JOweYMRPZy9CBJnY2y2J_RBsUYn7Wq4MyqMJpdyZq2YTMQ_XVg8v6PT7OwxXkriWlL09czjWs11fHVE5Jtm13QRka-5xdSr1cdkA_9gkfW8fWOwM5hlLo1_ywrAfeITHFYb3rF2O1n5ERvzufhXt7H-0vqt-0ZvbvRwcSX8qzjyzSfGADmnzyU8311zW96TpM3ZBXKYex1FieYwyQJSGAWPrnf_zLi9DoJFFy9L1DGxsxtNhDwdt0NKjWKn8wnhrBTVjd5AkZb9ret1sKvgWApfVbpNEol7aeAwXQK8Yn8SrwD-HGuxY7JF-dhy74TUVEl6_Ax32aXvLBdnOFk_4x4K6pPf3_qWMLgFABlGDa-e35cs=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=8938542001&itemId=26520079259&vendorItemId=94764084258&traceid=V0-153-d349cf00ab13236f&clickBeacon=c3555fb0-ada4-11f1-8a72-8795d0befc60%7E3&requestid=20260911145058792059131617&token=31850C%7CMIXED&pt=1&slot=4",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "9169341970",
+          "name": "912 퍼퓸 핸드크림 리커버리 아로마, 2개, 50ml",
+          "price": 9900,
+          "priceFormatted": "9,900원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/BpF5jFLvlHUPYMbNBqYU48G8nZx8UiIRwjfvBC5IqkjeE2TZgBCJQOFVJxK1nQwgQxop99pwIzrcFrxDG5uD6oMj2_TlB0sGJELgPLreBKegDp8Sy6bqKWh7_MiMA_zGXbUTLI2ea051UlAibOpJiG9k8rYR3tXx1PN9LRCjrkdKOmXDcqdLyAFuAp2l5NEjy1YZRcRp1gLth-UJ3ytwh2ncBnZzU6QfxEMx9fqs-eu8F-hyMDGF9o94pEujf5T5ehZpPJ0Ibz-HzewukX-QXaurtPs7ZDW66ncVLTdmfXqwBV6Gk7kW9dyYDKLUr7PKu4QJxW8VEjtuMB6SCGLMGNzZZD-MiHzSs_iphNqEILQm3ljgiFP_ZVwtg1jvb6CPHrrVOLt2gZbwSyYVZWDFc1Y6czFOXnGor1ftyUfY3tLRLwnaynG0UYzDMynz9UG4BY1jvtru6AZzxLJMT6YWjIKCu9BOnUjXJYCjVdfVrRqa2HADLhh3bUQCraff-xzoiKRMPR0u4h8ZPb0Wzso=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9169341970&itemId=27021075238&vendorItemId=95507675385&traceid=V0-153-f5d8ac08a7879ed3&clickBeacon=c3555fb0-ada4-11f1-ad20-20a6d2b10cca%7E3&requestid=20260911145058792059131617&token=31850C%7CMIXED&pt=1&slot=5",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "9304193821",
+          "name": "논픽션 상탈크림 핸드크림 50ml",
+          "price": 44700,
+          "priceFormatted": "44,700원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/uMf7FgVCvrn5k-I-uIuUJT_iC_gTh7QJTqdkOgeSvvI9EEdVGh69QZC3BnWNnXpmscCxG_Z2SyNduEvlied0upNJbH8cs4Z1y3FiymStZvtG3yQJwsG22AGyq2VOPz4h5xMJ6hvXFNC5Q2P9ySO6u37-UIs2ZJaNixlv79Cv9pMJFZV42ZQ0ZkcbTpdd3aWU4rMbbZpI4444aoL5T57WBt2oDM9BQ1Eo45KxofC3HLTMwmDK92gWKYxORxskFw55MNsIvYSiNdg1KrEU5q_kzcnyyxYtl2t2HyPDIuXY_9A_yymERWzYLZjdZxm_us7GP1LjN2ZEtDKICdOQov4qbqIfPdGgCFPQNQNWyOfPqVu68qdR94ENIWc2GhaLpXVQsplKDzMhFtw_aIYaIwMCw78qV_yZy-8KjDmyAqRCxHcrN9f-yJ_o8pW1ZfoEsgsGOhEHSxWr7ht-H2nZLUUSm4Dzqeq6q2VaCRcOC9THtFBrXN70zB1Ow3BkL_9wvWkEhW-Wr5pr-UgcHry5g2-63osc5ekor5eIVmMu4moPhQKt6R0K5DOrtKj7",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9304193821&itemId=25039579851&vendorItemId=93410383473&traceid=V0-153-f12f8f0eb2900899&requestid=20260911145058792059131617&token=31850C%7CMIXED&pt=0&slot=6",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "9304193821",
+          "name": "논픽션 상탈크림 핸드크림 50ml",
+          "price": 37600,
+          "priceFormatted": "37,600원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/EKbd1Pxgx_ZDYxm6ENrprSd38_pBht5GodPfJIprjf-QIvaVTDXpAVy7ICjj_PqM_XB_u_Zo6QWtwWKCr3nl2YXvfxm7N-q3r0N4YCN6PrmbWnLgoHiqtnpBZZXCEfd1hAzQ7j2ofekg53X0S6trolBmB-wPm-7LWYu_DdkDes3ZHV6_EJBaz-okt6flfQrMgMo3aT2V6LnpMpAv1GueL1n-pXBcrgDgVfy5SjmqZ2zTwI6KmrKeS8dpPNzr0jNTWUTOed_pOoRxNPZy1b5H4HjdZzxXMvNmI8AxfZuQ2k0OeBIUjlph25-W0zjuQNhKCgTU2jX27kV7n9G-X3U9IlRcwu6Bpwq13E-xjbHbgGBMh6MD74iEG3SIg7kkfC6kC1inM7EbhNXhxp-JEEhkS4UNhH1_2TQa_J0XU03L0lTTAGIB_ven7DYv5x53KzsZSf8ufQaFL2n3PwRijUTaywTOTDNGw7ugzxGexFYLud_ScfBqqITDV1u3nlS-hjrKKMsddS6c_CXDfh-7espo1t-QSIqphu-_aW8G_92f-YiaxqfWESRSWQ06",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9304193821&itemId=25039579851&vendorItemId=95900419546&traceid=V0-153-f12f8f0eb2900899&requestid=20260911145058792059131617&token=31850C%7CMIXED&pt=0&slot=7",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "9678458844",
+          "name": "논픽션 상탈크림 핸드크림",
+          "price": 35500,
+          "priceFormatted": "35,500원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/H1i6gAY2tHZ-p3J_H1q_fDYscrQvnFFDOU3puaWsg7Q9MFoRWD4OgnZCnvI2iaajGPUgOs8HR9W9_coDOVqvLq57seoKj-UMrllmwsobTkZwqnyp5JS912zgTBbmKoLRRxFUae66iK-rwyoiVbETOJ24nvD3fSLtnDmIPp1QYS1OifS03gUQJ7y77xb9JxTz9kxhD23ZPdE6CSd7N2AiBnJSJdqamiQOFcaHTUZ3O_p7Oi8uYtyBu3q8kND0drNc8aOm6wM3DDcnWiOXSZlEgpkL-rRK4xJD2ayRx141EObXWB5ZT5HTO4-5iH3fuM8sCxDQiwDDVikuzN3PtOetBzlWOUFUBftAyyhkEjCxFQfHKyW2rFo2HxBOiJmvIJCK7iDDS6uxwL15Mmg5Sib-SSwXZYZvTFiVthpVe_FGhWYxb3Cv23ngJGgn5aQuxpI2c1WSqSLg8Klym4fTq1WNp0y760fQhFvWgoNKwcJ3GSQhIIl3-ti7nl-QwUWmTpn0TANM_Gy87Qz4c7H5uWfo0e6UQgAnrCWVvJ0Bp1ApN3DKbTLLeELEkfrg",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9678458844&itemId=28940587735&vendorItemId=91667224691&traceid=V0-153-cecd8fb2e9082190&requestid=20260911145058792059131617&token=31850C%7CMIXED&pt=0&slot=8",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "9678459036",
+          "name": "[정품] +-+ nonfiction 모든피부용 튜브형 논픽션 상탈크림 핸드크림 50ml",
+          "price": 27900,
+          "priceFormatted": "27,900원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/1Z3JbVSmPq_QfWHj1TzEjk3MStuxgs3ZI04znY9Xg83Qnikw0COZPVbwYgeTdm7h9K64HNqhEepWqR0l0jEl0pZ3u8kW3sXhCyawkedj5v-Qvl5so37KqOGawmWzHJJH_N5DOmN6ZE-W2uGTkkZmwniRu2PgnckvVB1LHjooutAdhN2kO36dys-5yMqRnAO0eXVo_WPCb4ZqTeiuflA0Qiz_oC5TRnfVwoUEJLtyOoLkCnihPrgxsE1oqH53NKgX7Tl2GQvk4XU5aFDpa_ko5Ie5LXv1MTYWtsuiAamEt5hp-58e28sqGmA6uMLFCXNn2J0Cps9sdV2ZpjthEb6EQ3MmVL4p3iCCQh9Op9tLcEBGyhejoLZ37Z3I7pMeFvf18EUgxbaIA2YSk8ANEMRzsDEeulRpk2kFTPEXsqbeLfBGdzZ7Zuks7j_FqC2Dg6gVkd-WWHZBSVh8Qhu3w_v6LEcyAQIQSIbDLuiUL2YslRoIALALmnte4ZoLGNGqYU8RNroD1dtUV5HB_DpCWBIOjCxJPpY2xH8osZbXTiwW0HfdAdGt3V9m15Q=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9678459036&itemId=28940588451&vendorItemId=90936670721&traceid=V0-153-19258b7e1011dd72&requestid=20260911145058792059131617&token=31850C%7CMIXED&pt=0&slot=9",
+          "isRocket": false,
+          "isFreeShipping": false
+        },
+        {
+          "id": "8592573771",
+          "name": "논픽션 가이악플라워 핸드크림",
+          "price": 54980,
+          "priceFormatted": "54,980원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/zc7akjr3DSxeO8RbzWMFlgkdF9lNedm7ILKdUZ3CoNsLDQ5FtAHWaRr1PKCkzXzQhaUOiNCQx9pcnMczH-OyjV5P5Sdee5ZWt2PXXMiWVagsY4fVTCzZYziyZDqV1ciCg1jGIP52_c0SR3XEleTVe9NZOaB-hkdpS92ZC855QcwgPhbE0XlztqUlR52rjFjg6sgYidKC6cnnceMj2l2CDrBrra-byA8kRhSXatHhQS4371HuTKPr9rPKkDv35z3bEGpn3Z26HIT2arzb7YfU6vDLkF4G3fP__XT6NeyLglEXw5XetB6P766DuCq7A2dRTHfpcHdg-ikaysA4O8GInIHSAnvGOjxbqG7Ro36eaN5KSDNo8mCJc1ybHf2uGRbVdzkCZV33bDGartfmrXQt2chFPIYFz5hQg5bNfkOLVp8QshbxzX-B52e9BG4j9ybBfbFWLawTSjkzIspu0J47freJgS0XoRYfmtAwvLR7tK_OAfoIsO1036Clv3grH5TLZmC1NectOSN_NqFsVhaeIA01YM2OmJDwm-WsA7puQ1m7jRcxvHsQ0WM9",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=8592573771&itemId=26562437989&vendorItemId=92922269684&traceid=V0-153-3b812aeaa4e326cb&requestid=20260911145058792059131617&token=31850C%7CMIXED&pt=0&slot=10",
+          "isRocket": false,
+          "isFreeShipping": true
+        }
+      ]
+    },
+    "kinto": {
+      "query": "킨토 투고 텀블러 360ml",
+      "products": [
+        {
+          "id": "8330681316",
+          "name": "테크진 넘어지지않고 열고 닫기 쉬운 안전한 텀블러, 1개, 화이트, 340ml",
+          "price": 18900,
+          "priceFormatted": "18,900원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/SaaTKRDx1ELgc5t2SZMILOPjpn6MYUjH3P9auIYpt37XxIPZH82WgdP-yvmwAnXg62CB6Y7eQCeqBRQEqLqbrX1RKj34tVKkCcdM1PcdCxu0oOzC3tG3jOzvl-yzihXnChvDA1o-8e2l_QTzR_xPrDuKx05Qmvcxubx8N3hzAix4oEpN51v-XnFHfTs8cMGal5SvUxzgqbjICesO0uTW06I7nT9uHxwa5RJWL1Xep2KoBHPQy6T6Zo-4QuVeyBtvULApKHs9dQPsP2A9nMtacJ8gWuaN5_I8GK1KbUMFjeXPRmfkBs4xWiocdY_79x0jXhEv6eBLEnEC1_HbUfHkwsfOgY7ptxPdjZHFpbIYJ4k6tyis-d9mEqzVdVCAgi0p4hfEK2WROKMuqZyxyj5NSgR1wc1VvwRIeYffA-tZkOSAK4cSydSveFwyNXcSiN_MhgvnZNMRldgJl7aaBxy5BNFRMHm0MI5I3bVJEgglpSAvM6kMGrEGRHt-UQgcV9FU5MrAbl32",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=8330681316&itemId=24051872649&vendorItemId=91608246881&traceid=V0-153-9fa3b07030314e3f&clickBeacon=c787bec0-ada4-11f1-9e9a-4291bd813198%7E3&requestid=20260911145105838153054017&token=31850C%7CMIXED&pt=1&slot=1",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "9555955087",
+          "name": "코울 원터치 316 스텐 밀폐 보온보냉병 차망 거름망 티 휴대용 텀블러, 포레스트 그린, 1개, 450ml",
+          "price": 39800,
+          "priceFormatted": "39,800원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/goD6ZQApZlMQTLo4goVX4lNEr_ovBAx8tYr8eGbEsp_tGymmu2ykX_xd1FyGEC1lQhF9PdXS1v6RXW7Q9bFMpDsnowu7wOsdKfNOD5RTjQ4G5d6C_GoVdDhUJbXRSBk_4bVdwlDYEkWxfhsFogWEjAhuXkZTyg9nBoB-Unu5sbfpvz3lFGQIU8_flr2q5dA3i7P-8sfNmGzvzpq84Cr-AJ4eoUwLEI2oBLG8ske87nuAFtTKMuq28Z0dN3NzQo5opR_J3Ebg0zSfapstoFgr-cfR9SN0DXgh4F8zt2DgtZibFxPXho6L3ZgtvsJwImFbPOmJxMwkV-xDOOMiu8RbQydFdh4jH_eUY8OoFmrmfTSW8BIZeBqkYz16AIKgqcb0l4D-16Hoz9MdLskjzZE113xvGZGaNrs-Cv0P4wo1Dk1-U1ggcq1v6wlSIyg5C0RsDm3nVEVv01Ju4QF4InbL2fmOLa_tHL_8lSlkZl6IN7OjoWAyh9TN61_AWN1etcoNMAJwY2JDAhOcTlVSXB9hqY3my1WRn_IeKP83u2w1s5c=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9555955087&itemId=28514073356&vendorItemId=91930173152&traceid=V0-153-fcb38d1b59aedb71&clickBeacon=c787bec0-ada4-11f1-984b-f8c6264d9d1b%7E3&requestid=20260911145105838153054017&token=31850C%7CMIXED&pt=1&slot=2",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "9278370824",
+          "name": "캐리보틀 이지보틀 보온보냉 텀블러, 옐로우 강아지, 1개, 350ml",
+          "price": 19800,
+          "priceFormatted": "19,800원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/WxYfRsZr-mcSuKdUW1YgY5MeTP_fhiG7tcAaCMZke2rIG6fCMcMWdrE1qtIIy_9zb7NC-7W1fTUgBqZ5EwDxW-pngGvOudkvvQEjlBvTq4W6f3h3NuxONPUczIsglHpTJAFgcxh0bLV_wfqNsqeVcqJi3mo0RTDyuJN6V0Q781N1rR5P8zW52a4zi9mb1_hSAzA7eFx_pfgsZg05qxoGdO-53x9vqYoI1oNG1sbG7oUavf8AXZjpT7Pwj8_F3urG9jRglA3gmkzyebA-n6582_9zMFyhlE0CadK1gFaW0Kvx74iX1DgWcKRoCwF8SoyQ1-cpqmTCgin78E-kay6_HMByySHMUpCTUgz6S31EBCnzfhyXyfEAu3BNprFgpM9zdZSzzOkYLNpHo1ti83gGfNvcgiacxQ-OLtkN8QbAKj4OFr8vnkXrRpop4qXfvMHzm3X3SFLDnTlvRnOWZBwWfLzlttHOe8QhGy5R0t8Tq_lnCsSqlqfnBnXCY3bhMDZwYI2UBj9voxvAFBwVp3I=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9278370824&itemId=27467882738&vendorItemId=94433109758&traceid=V0-153-4c969bad59b9bfc8&clickBeacon=c787bec0-ada4-11f1-9f90-5fe23296e837%7E3&requestid=20260911145105838153054017&token=31850C%7CMIXED&pt=1&slot=3",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "9555955087",
+          "name": "코울 원터치 316 스텐 밀폐 보온보냉병 차망 거름망 티 휴대용 텀블러, 아이보리, 1개, 450ml",
+          "price": 39800,
+          "priceFormatted": "39,800원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/atHwEzRkTYtQV6RtanT3yP3NShO9LD-p5uY-Y-0X48JFStqvN_ojuuVxSD_i2o9mGkwIkI48dxR43kaf8v4GY2qNxQ-pmMkM03K4kjS9An5ecclUtwb9xUAxAkmdy6soT39ZbO2rRM4gssy-IwJMGSg2RXHu6B9Q0CgcFjlZVbtppcuBoQFZJOwHD2aTvq60ct8wismfbnD6wSrM_Ic_gB7zlo7qxdrr85h249jKhaClyp8ClWv9i8e3-fqAmHPZv1q1MLFTmstmtg_BkH6IaGwle1Cq-8oHb3AEbNMYSkvjJwTW0mxIuRdkfZCpL273a2uEZY40XRh2FGL0lTDyA1-LHhPwU_unnRU9aJqYcXXqMefp56LLM5BvotE9lkWG-8icJ1oHEFavZ25aW_t3z-ncvo31KOIK6LPKYWvF3i6Wp-GfL05JJcSIGS4eXsjz_X6vxtA1vxXJ9FNpzNJqOKnPlYETiEyRjHnptiYJ2ZHBpUXcIVPYNfMWaAVcUnNXzpm3nYGZ-YlPG5gOplnlCC4CgQbvodqLltseeTeRkw==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9555955087&itemId=28514073357&vendorItemId=91930173180&traceid=V0-153-fcb38d1b59aedb71&clickBeacon=c787bec0-ada4-11f1-9bb3-d76bcb316aa0%7E3&requestid=20260911145105838153054017&token=31850C%7CMIXED&pt=1&slot=4",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "8710082415",
+          "name": "세라토가 워터톤스 원터치 텀블러, 라벤더, 500ml, 1개",
+          "price": 22450,
+          "priceFormatted": "22,450원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/ncNxhkyjSyrW381tnSkYCpCHhZoIyvCal6l1qcuF8H7bYcIlcFOaUAO2-NYfP73nEGo7fQ6EUKdb5VqmwuzSYwA9M_u3Li8T88m_va9bgf6XEyl7DVaR0-lrDA_0_-lL3Pj_ioEbEWr99w8Y6mT-_c7WKA1FXQJw3luRrfgG9DustLnlzlUjryKSQzPwjhCKUXiWPUK5GT-KY1vl73oFoDAzZ15HBnFdeW0y_MRh4wjwa4wxb1-RJwumPrWQmkM0i2PSbbuklYfLy50WjezAK4Rn8Xmwpoagea-Eu9e0y0MImhbOtB2iEwkMVwLgcDXXYv0mrcOPNEnXtG6N-7DLvjJ65643054Er8Wnk1fbTBvcY8s89SS567QzRf3ho8xQaPxJcYP2QrtSnk-NBmlCNT-fJL6yBjoPyIxpBL9yWknugOeWXrl8xN4-sqLZnC0OBUGR0CbslBF8H7TtfM4zMDpsm4AFpXLrXsz8S7FFeF4l4TeNCBfiDJzNqzcRdifE9CjIVEv76-OOq9o_zbY=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=8710082415&itemId=25295241969&vendorItemId=92290584826&traceid=V0-153-5d2e28a8be0a8d25&clickBeacon=c787bec0-ada4-11f1-9085-06f93f2ce617%7E3&requestid=20260911145105838153054017&token=31850C%7CMIXED&pt=1&slot=5",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "6188307023",
+          "name": "킨토 투고보틀 360ml",
+          "price": 23900,
+          "priceFormatted": "23,900원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/pDrtTB5O4nqDNgTVpEkhj6by3KgqWneBqCAk_k3q_itqHwRzy-ubtRiZWTkZpMO29gxmd59BCrCB9EJ82ty6G8l1O8PG-Rb7ynsJhHlxzH2qIK-n_6h5iFTTjliK7-6n4N0Xr_-wWZ36llmL3aJ5nlApS6Rj4gMtX5Ho5AZgx4_hR0eScXtYEycIqmXOkeMY8IrcO7qbfXtiOJV_0PGHik6O7Wn-GYdq0aYz1pjliN0yLdfhxgyj_SL5EjLXqpGvT0T59WGyu8lfBEh0avAQh7Di4P3mt89-okbTWtpUobenK2zamnpXAxnyVHfPY5wr8xSR63Okl-rzBKtHuP9xqGFZFvoaiPji63w1tJCPVoZ1Jqu9jij6zD3hRTNnCpFoGA7Oc0XvjZhBqQaVqU7GepWu6dUsT0yqDNqatHOtpooP7HNHKfuocl2x16DUTewRbubfGFIS4ntxElDhQzVfH3LqA6aZlu53yxUBbKitNNnTho7alV_DjWf886Ii0FVz6zMK1CZ-YctKUJE9eiiqGY9c0uNy6dFZ04Dt40CDbd7j13iEST_d_4I=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=6188307023&itemId=7991154063&vendorItemId=94676811315&traceid=V0-153-9cff1cef73edba4f&requestid=20260911145105838153054017&token=31850C%7CMIXED&pt=0&slot=6",
+          "isRocket": false,
+          "isFreeShipping": false
+        },
+        {
+          "id": "9712718740",
+          "name": "KINTO 킨토 투고 텀블러 360ml 플러그 부착 스테인리스 20440",
+          "price": 49470,
+          "priceFormatted": "49,470원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/x7A8YF4Lbmur7u9axwMJPhqL-rz4hSdV8HAGvvWw0EPBaJ1gmO3pnw5-_7TAhyba7z1VzlsFKJ1Z0WR87FMVOpCXUU3bAEFLNuFRzhBwXFbXPOk1ILTXd-55980bHNUXshW7U93oBEizTM1nuOmnVEp1aNbBQlgHzebL_7jdUMcff4uGNCbi5_62LwE3z8198r0U2n3VzRCtaOVaxYowiZb-PjR56ojQH5_dr6Qc0bRlb4y6YW1PPhPWflviVOhig056iUWClz_7UwegrChRM-rGTyr6m6OvkyiSzr9aHCeDAYus6aIqmpTXxTYClvN3DHXr2B8ZmcGvvg-LGUSjVA6pezEcqbZ4Wf5lKKtzCs_zNPEzlGXvuOOznUYVM6rPuPNH7d62nU2CTGeNzbmSjp2zMaazzK4yLufoCbfah2pPyPaxIqd5Xjr5dAb-Ys8rh41MdK-W7uINd3V5X9yIflHP6eiOQcrqEdhsgFr266f-EXZvrvxKXTLKAtS5viNnGyWTohOrt0qaI6zTH3SLoJWr3v6Vb8Kh8SJdVg5yHyunDGRP0goQ50NG",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9712718740&itemId=29061186647&vendorItemId=96017978220&traceid=V0-153-d1be6619260ea6a7&requestid=20260911145105838153054017&token=31850C%7CMIXED&pt=0&slot=7",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "5265630979",
+          "name": "킨토 투고 보틀 360ml 손잡이 아이스 텀블러",
+          "price": 38000,
+          "priceFormatted": "38,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/TfgRvJnl3EJEt7WJTeGth83o0f3DZztkZV_j0J3Fk_PseocBZyWGzr6psmQohtTUSoTTJt1t-xQh-9CLGXXJiEq99Hbsa9F7nXqtGCH6vFB2-u6wicwMnlzaEjMVlEiv6LR7Tamb2Qsr671phvZiMAIqff2zcESxMrnQmNsh-cq0pkdrU-p7EZ6KWhSeI-H_k3MgergBQ-psF5zmM0UEf4fJeO637tijzDyGl_Uld0vmXRSphGEIP_rOm25OXAqaWboGR8IzbhyLanMNbuu4R89L67TJKsJBQ7GncmkMGxZtO6vTng0hhtXXEqpPdQettAuWTvujslrLBHdDLso5HrRYFdJpYlrSerFs_eKNIvYqsNDNuEzRInAbdQfI0kWAH32FxkG1PDPPiXKqhBjvGtVzSgeVR-gDF6O7DJjyWBt3fNyxTY42WwCP8oI1swspL2UK_LY2pucu5IFGmMh4HDYHBItvVArgabt3Emh05TvuqJ4sXTZysfIxTpTCexb1uRgHnCGQQ49nQXm7E78uyav6sMpsSMXAUrC3e-TNYiBjN1xqg3DYbqQ=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=5265630979&itemId=19990321967&vendorItemId=87285836060&traceid=V0-153-4a8eccf6aaf5e3b5&requestid=20260911145105838153054017&token=31850C%7CMIXED&pt=0&slot=8",
+          "isRocket": false,
+          "isFreeShipping": false
+        },
+        {
+          "id": "5265630979",
+          "name": "킨토 투고 보틀 360ml 손잡이 아이스 텀블러",
+          "price": 38000,
+          "priceFormatted": "38,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/TLS76ISNpbxTZ9xKTG7yOghOzKyW_oSOinpMJ9UeDh83r-0TDSy_-BCdo3uiA0cmaC3Z6RfqqlDEAuSXdeUHgaCb-Q1uMtDKY6rlzH8MasZLiOeO5Ufsnth5enrbjO_PaBWiF-eZ-jGR1GaH38Q-xoEqTn3OujA20lMM7x_WANU-dn6XmkeUCUpEufVO1OMYGzit1cyj8xCLpSRkHO4_B4d0KeGt47O5ADEAHGH5QDZ2buTNuN1kzclzLO0Q1Qt7M2wSeeVeQ5rxQ2lCotoQPNj0d1dQSnTX6ODMMDrLqCBjsj6qDNduDQ5zk8VI_TT1rWwnbhqoLOAHLu_dvCXevz7LZTgX48bQesQo5J_LBpJlWOE94H8OXNZt3jbzyffXkmWFB5rlm1q-QtYJqQUbGD0GDgIVU7fgWqPR1pw5JkSoihgfHPd9L_R4dIB9r__WPM8OH29hiSB8jsdzODqL6mB18u_TbTzpHIMz2ljAkAq3_j7qec4yw704-bYGm7eO_bGegSnQag6cCqJbMD7lleX5gHqwGjK-NAuU3DLU2ihMXrcvKBQMAL6s-g==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=5265630979&itemId=7697137471&vendorItemId=87285836052&traceid=V0-153-4a8eccf6aaf5e3b5&requestid=20260911145105838153054017&token=31850C%7CMIXED&pt=0&slot=9",
+          "isRocket": false,
+          "isFreeShipping": false
+        },
+        {
+          "id": "6834664090",
+          "name": "KINTO (킨토) 투고 텀블러 360ml 플러그 첨부 화이트 20441",
+          "price": 49460,
+          "priceFormatted": "49,460원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/0VHNMqWTdOTEM4SA0b732CibL5V-l-rYajVJrYNBq8_QnKVnEOVDfjoDu3e__pUNtjW8p-bdyQmiauFIt0y_tplRy_W2lg2LIMVnnrrdzCDD5U8U0vaoa8Ey7hf9aP6j4306w3M_Sm0qUwfKw2F5drWoHTqllxgXcT2brwChGUKOx_ae0LNKp0-pQW3olJsfSoIFVBL64eHXBphxnN751PEEQgwjynJdLCa_H2cCv8ZXiwkCuD-V-PShuPMfkNEOlAZKzJQJ5znmJqgy4hWkqv4Eq1efwrcMTKG13cUFJqhTA0V_CUP7mSq4iPHRtHsAqZo1exEznjw4ahRfpuARIa6EatN040i4BnpL2PzwV057pPuVFDbM5lK7dNmfkd5x2eaP6EprDSAVi0rqG2bTmUO1CJOcM5XEbUbCirKaGljZs6DiYTiV5tAwySI_DTQkQl9Dy9vayMpijKyuxoVxnuIGycJHH71pGIYb3xCKB5pgtwa9b_r4edDaeFcnxaIVNc5UU-ikIsVuUv2EXc75GfkuJzzA49IKxsq-UQpE-2tItAmE_IarCNoRUA==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=6834664090&itemId=23917432909&vendorItemId=90939723371&traceid=V0-153-f78e4e9fe358d605&requestid=20260911145105838153054017&token=31850C%7CMIXED&pt=0&slot=10",
+          "isRocket": false,
+          "isFreeShipping": true
+        }
+      ]
+    },
+    "lexon": {
+      "query": "렉슨 미나 M LH64",
+      "products": [
+        {
+          "id": "7327215263",
+          "name": "LEXON MINA SUNRISE 미나 선라이즈 멜라토닌 생성유도 무드등 집들이 결혼 선물 알람시계 - LR153, 소프트 골드 - LR153MD",
+          "price": 93000,
+          "priceFormatted": "93,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/qA3GQH4okUUzVkYKqJyPCT4Eq3fJpmOVva2MYzgBOVQl8WYUnD0Ts5avZDPQLpztsbqF2ZO16V6Jyq4GlLXRGK-zsnhpNxKBn-EfL7p9ImHAd8GO0zvyOIW5PiYjGM9ZUgZ7LKY9TzHbPgnWtoRiff7X2gWnCO4UMA8tyKrcX70wT_Y43sHnO8-DsnfEA6PgwtOEEJlGA7CrgCJOuFjh5Kk5SvVXp36Cz97QSxJ2UJmw9ITWncRPIgKkrctm9O7SecG8SbtdaFv2vnfbRIBeCnWzutYzuZ2SUKKTxKwQXXLQIrKUfQzRuvCauHeO_PggLAKC4ZtPyYSvbIT-YFHMO5WQg4dkiw8NN9O3GCo5KC5ZfGZzvQupB3iY0DE5Op7dsiIcWPmo4EZlj9U8SLBT-6gL6S-tOIAicki5WRJQ8ZIfA_X28JANJI0fQzk6L5vrXix3vWCDxRNTYvc1PUOrxMkMeqn8xzRpzKy06WLK8P144C-FMg9Pzl3xz8pdC4uqc7WI-8hLFXw4ngOvD-6__aIzdTzsixssdM_APVv3",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=7327215263&itemId=18804432265&vendorItemId=93535112368&traceid=V0-153-d9eb6a2c37f67aa3&clickBeacon=cb881150-ada4-11f1-a360-bdcb962c268a%7E3&requestid=20260911145112516044779107&token=31850C%7CMIXED&pt=1&slot=1",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "7478534567",
+          "name": "LEXON 렉슨 MINA L AUDIO 미나 L 오디오 미나 조명+블루투스 스피커 집들이 결혼 선물 - LH76",
+          "price": 132000,
+          "priceFormatted": "132,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/BGdQD_kngpeGc68oBLX-KlxdVQCNUu7x0nx_we4K_EZJHnZ5bJAi6uRIJOCWiSsbFJcUYBzhI649MlYb2cnwylZ39B27xIlRyetEGNW_3lpFra1pFaUZS3Wys4svUhRrTsr7J3OTYRlPwOQf4E6PZbsIdWHVnITW4OctK8Bo--MEDShqtgAvCxeieifWEpgG-s9lEpZbJiFbdHY0D6Td0KxNBUq9ET6_2iIZ5MErUbxkm-Ir1xjYOBMuRik-CwTLJufEsdqGGwB3XZzlLNVpO-ilfrGKUNaeZsUFGcYTzalqyAzwgT0b43z_vpKNxL23koXMcInj7jB8e1y4Kzeqi677MRND2934Rnrn91BhFJFN2c642x8CLB2phPk2ZQh_TWkRS_Xj2Hul1-W9_uO-ce8Kvio_oSNMHeQOyro56VjgguWd_YjwixCJkW2oiAJ_qq9_caziWdXyHsHrzqim-3Cyog5I9xTRZC2jfqeJPyY2mguTQ4yrQ7Li_UIRnYE3njhvtFTWUNlvVTb1KeuRFIYQlA6uTTWVMlQcTLe9QZWA7nBr-IEuUbd-",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=7478534567&itemId=19529380406&vendorItemId=79071093914&traceid=V0-153-6c1fbc2d88e32a8b&requestid=20260911145112516044779107&token=31850C%7CMIXED&pt=0&slot=2",
+          "isRocket": false,
+          "isFreeShipping": false
+        },
+        {
+          "id": "8491835784",
+          "name": "LEXON MINA 렉슨미나 M 무드등 집들이 결혼선물 인테리어 조명 - LH64",
+          "price": 72000,
+          "priceFormatted": "72,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/RbCsuPnEOVvfPyvORQaV1Q0jNysXcwbE_sERiwNWoDMxHj_zpbROD_EQsKuyoixybsJYNV-ITz0wuxNzpu_meMql2LQDKWzcCOMtV-58ex-odf_1izKcT67P-na5ypLcGazKUDi00B3NaEVITe5rw3miK4GgRkxTm4zclpt2vNFdXFymN50aLcPA-MQemYzPagKHr_ndZHakghcgJxbrEIHUTo0WRrhiRGzdIg6Rn6BjFIqqURuecahuCFvuueNhx467KcUIkZdfRdJXZfrYVoL06t_zzpt5eQNnVEbbwuUhzdOtP1lgK4UuAxFfwOdQpPb3hQ44_1L7qAk0SrqX9fCFMU3Itnc1AHCs8Itr55L323nqLGb6OF_oEBTbN28uDhBHEeLZOj-jfxaCO4zmgQWsyy4Be8SyYuTNis2icYAhujxgSEN4rdqZ2Uc98kf41Rahy7gXgHjTam8Z_jglwWrNEWLc3wZsEWgkz15gY_XxuEJIongILicMSnRL_5SlTdLnjKYWmn3KzMafwK_RO26rjVTytRbs7Yg320SNlnL7u1b8BDkziFCi",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=8491835784&itemId=19529383206&vendorItemId=84596526740&traceid=V0-153-8aff8d003c6843fe&requestid=20260911145112516044779107&token=31850C%7CMIXED&pt=0&slot=3",
+          "isRocket": false,
+          "isFreeShipping": false
+        },
+        {
+          "id": "153924929",
+          "name": "렉슨 미나 조명 M LH64",
+          "price": 11080,
+          "priceFormatted": "11,080원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/WZ7w7DWkaU1M_3TjWXDNv6N7JmFf7GKjnTTyaEdnPUNeowABirvLOvheSMGy5HyEINf2sWfCalcFn-rV_qQ6HPFWg1VTfrlHVxIke3-HWWTTfIqGKvt7lBHj_CB9cR8Txyf9WISG44Pefmzf0_leLkWF1ucnKtBe1nkL47vuBA_F-Q2rK1ZZYmEezQPuClewL4hz-G-Y91gnTWoTIsaxr5C6XlLw7CubG5J_1sJ4ixcXSeOX3KjsUrTBsMBB5r5Kyg7qVlqHDwpiBQjMDfOATQ-1xv-TL6loHtkKzWpkcdQb_z68QCz8CLHJ3LEMEm4sCjuFbptdTstH5CuMPYNlC4H4DhuY3ghEPruWPOHVOwvbL0-jqwmB_4h-zbFH7Q-DR11qIbeaphs2Aj57RNTLYciUmDQSyIlyNSWttPdGo8VlGKm6oN5H_IyF5u0O3gpnQxeNoPBTG4r7n8ae-LGf0YuRMbvI9XcWTy2Eos03fITPTagQ2pby2yA3qiSCEu_T7mOduORKlWI9tlY30XaAzud3cUe4-SC1HIiubl7MLBhUVwk=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=153924929&itemId=443915941&vendorItemId=4099737734&traceid=V0-153-3f9c0b415e08e242&requestid=20260911145112516044779107&token=31850C%7CMIXED&pt=0&slot=4",
+          "isRocket": false,
+          "isFreeShipping": false
+        },
+        {
+          "id": "8492468357",
+          "name": "LEXON MINA 렉슨미나 L  무드등 집들이 결혼선물 인테리어 조명 - LH65",
+          "price": 92000,
+          "priceFormatted": "92,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/yQMF_jG9S8ok_lXVyZyVAKuwvr3B7ObLHK6RJLELYRG-3e1r3U6io0EZQz6PI1xl3rM_2lclO9gic1s2HolwioKEL3AAbbt2lEKzTxwasb4PBjKta9yjL0D66CPJvrRg5hJFSSkI5hJxw0-xzGCJS_5RnZDjTwKDPWd0cjHVdGAntUdpFDNFrCAoEGHV3lFBtsDcQj92nqluvMCmiJnt-Kr9ExTTOYVTHP-nTuV8NTP7vUq9iX0_ZClvPVuYmQqzgvNL-bJULScf-35-JAD5C6NSrDx2W8SC6pZ2HPIFiLtfykcmUTFFQFVNRshvvHMqosrT3V3OxyTWhn4V0FpQGXBQfLtKE8HxTeYmcIRVikI8WltD3LRQMLp2UefkyHZptSpLLqMbWLtNa7pCKAkhFkAq-H0x89ksUDjU_sMv8nrBx2PwGqJoKC2uJSqxYRRBlMDXs2cVmjI_giur4xACJeAMd9mzzSJkUC9oi7owWsjDWU3-Rjg5aLhi24bc7xVvp8sAVkz2-NBuLL6fxBNzlX9ScavbP5a9rpEIrCIiEpb3OOgdsOE7UGNA",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=8492468357&itemId=19529387566&vendorItemId=72520498080&traceid=V0-153-e67ea3f127850748&requestid=20260911145112516044779107&token=31850C%7CMIXED&pt=0&slot=5",
+          "isRocket": false,
+          "isFreeShipping": false
+        },
+        {
+          "id": "7478539543",
+          "name": "LEXON MINA 렉슨 미나 S 미니 무드등 집들이 결혼선물 인테리어 조명 - LH60",
+          "price": 29000,
+          "priceFormatted": "29,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/YNK4oIKWyUJ5rsTAYNJZ0Ys4KJ1LPE6xDTrja-lXDr9Q3kOl4ZkGJ4TnvJS3rKHUvjLip0638UVf0giZl-ei25FYSGZLPCBQSN1K9G4zRpTNB5YLiP5Z_rPX6I7_Jr317y3AEdJ-7vjoxsQ3-YQMnw8SJhyiNl_A7FpqKhhSg5Mq2NiDwZuZf_6YRJhl1R2Hzdn8VMl3ZAiXW_ZUjooz30FmQqSCg3DLL6-G93LlEteHVzTVAp4HYiDuFmDusJZigSDozqOJN_Z2n2LGgZyiN-0DZDYST9dELetFFAJfXeSZj4nqwjkTBoLOi1PXx0ACDrQipTTroNR290vaAIxy1F8Liwlnwut-8w3TZjFbek-VVDSamYAyCoK9hzOeZFbdGGCf-GcYJJSx0-cVYrLJ507ziu18OBmztzERE2Xai26D7vLnQVri_apqAn6K92ZR3csTik1SORjT4830dPAX9-i1UjdRqeNtgbFMVX_lChIvYPZLMqw7xIhfjcyNqGCDGKpcm7jlrOGFCRiwHoGQb867MeIV9_LZxqf5y67tIBCh1uaeEcNGv68=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=7478539543&itemId=19529402631&vendorItemId=95652880189&traceid=V0-153-bdc4c375ec7dfac5&requestid=20260911145112516044779107&token=31850C%7CMIXED&pt=0&slot=6",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "7478539543",
+          "name": "LEXON MINA 렉슨 미나 S 미니 무드등 집들이 결혼선물 인테리어 조명 - LH60",
+          "price": 40500,
+          "priceFormatted": "40,500원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/RCSVZaVWnmsyP4t9RDc0KFJmM1hwilCf8JP4-920XOIDjFxlYom0tmSHMZl8LBgGAsyX0r1Agwf8iHWv6i8c7NlTRfs5ahPoLpeNeRIjKdkJDdIhHfJXW1N0vXhucSpzwWVKXs22ynBdqPeYu1f4SAYyUBKc7-BIgZK7kfYxko4Ik_lgKhityAPfNSDrejBMrfqWY0HbSMd58PEZh2lJko2R1XpjN5nHYBId_70ypLjp0FUCOwR77d-G1ZAFxRx0PUYBw7dRDelNFlZCghXBprKaZ3eKKPK1m7zqNNqlfPMjqrQlCEMFveN90SV6irl6TTMlPPAk_uyroBSkpgHmf_t6X6oleu-KMiA_2m-iGQKo4kU7Y-L5nR6upqlCGZ0EGbDIRKwZv1AFiq5SD7Rp9UCoiFZMnQTBb0EQlj_-RvZ2zhA9KYMUosLqJq4hIit3ouz-OXpN7x5i6nq8yJJB31zVVVSFjWpIvTWLqi-BwspDUlj_cjt-3Oy5jOrt9CUpmAjhOvdaOoBZiBq7htj3RIG_Ub73K5dDQb4YzUySUxgtMrqFAD6yJ88=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=7478539543&itemId=19529402624&vendorItemId=90843286286&traceid=V0-153-bdc4c375ec7dfac5&requestid=20260911145112516044779107&token=31850C%7CMIXED&pt=0&slot=7",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "8782564983",
+          "name": "렉슨 MINA M 미나M 미니램프 미니조명 무드등 LH64 인테리어",
+          "price": 90000,
+          "priceFormatted": "90,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/pyEwTSk8tNcgUgnUp7TjQBGKLk4wqP1B-zVIgdbigzukzuqZ-sbJts4Hiyb1nHiWWUZCFMfLf5mhhTjqFuKHtQUwgUVRt2YgFUAVwPWXzXYox9bn4KG43HI0OaSbZcAnCSX2jvRU0Pq44EJlYubiCS_X8C0TQVAMRqMbRlHq9M4M72sGMldYkJZAF60d3XX3LFuXiu7hPAoZxbmy_kTFN9iiH4J5UEEiOFyjrzU8v6WkWUdP6F54KoC0Rd5sVkLdk0r2YWDtfnEnvUUTQW1FKc3DOKnskXB-gVreqVe-w_NCsTJNCA52c6tQK1wiI4s7ONiVbnxlc415lpl59cBow465eHb2AHegMSrWpd4zPy84dXnhg-JwegN-pS5wiPMhiz0Q6ZzQYgsrKAM6XJEPmIOqdipnFf8-Kh2uxfjXgyZREqcmLuiM_R_GJnukgX0sAAltbG42c9ARZRe1XGS0Y7xVIyZHRb7KOJCvAQxSgQZ7EARbXyA-bkwJ7UnUfhAniYasvN4T1d020LySOI0vRbYQQeTpWFykYTKhXmpcHQnRr0HlTfrl2eg=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=8782564983&itemId=26090208637&vendorItemId=95621304791&traceid=V0-153-4649f2b989a2c40c&requestid=20260911145112516044779107&token=31850C%7CMIXED&pt=0&slot=8",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "8490582204",
+          "name": "LEXON MINA 렉슨미나 M 무드등 집들이 결혼선물 인테리어 조명 - LH64",
+          "price": 72000,
+          "priceFormatted": "72,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/nGWLEVSGZy3CePyZnEthSDkFxEd7p77borwIBRiT5_AnWPvDTD248bM4JcyYWELECFpyfUOMMgHC6ndoCIJMlxMy8bxyFnygrkuPshOfCxMvIO9TBRxepVXahwM7N8s8VwMY1XS-HYRG5xs4l_8HSlsG7XoTHzwtK98V4D8XzWrbQhWMMyvYVynSPnfsLVxxnKZvfvhlAhAKUgBBKIwyuuTCWbTN_vS1fQlrYHtSSYlwF2lCxtBykfPUUyD8LSBWdqk05iHZpIAhv5r8ALUQuqZ7GvEBOvuuCbyy3hW82XMl6ryCnpetaCNiN6HEJ8G1gBxDD45mEO6TsP1w7SWz0lsbcQ4t8bYPwfzQczMiJTJvEMEtRZlqLJCb77KkJxLh7FZJ3lmGfzHMWBsNfXjhB2XRfyPhy1iox03XOCDFn_NS3ztEHGlpPkrfc7Ucahyo5rh1GmOI-ubYVrj7s65fy3FCZb0_41GVyy2P4yxReyppXfsVBp5-7jxIYcKZfkdJtr0vI5iA25n5RjHdFXiqKvNAXu6Bqn05VSdYBjcC54dE-TWct-2MPbOv",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=8490582204&itemId=19529383209&vendorItemId=84596526758&traceid=V0-153-25860b1b7bd8a002&requestid=20260911145112516044779107&token=31850C%7CMIXED&pt=0&slot=9",
+          "isRocket": false,
+          "isFreeShipping": false
+        },
+        {
+          "id": "9633941410",
+          "name": "LEXON 렉슨 미나 인테리어 LED 무드등 미니조명 버섯램프 LH64 미니램프 M",
+          "price": 165300,
+          "priceFormatted": "165,300원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/o7auVqx5DuD437MDoy70-uf_hkLYOko_N52phDpdBeX_PU5bM40qW_HJO1BsQ0Lnc3Sqn1V67qf5ygr0qXvpZ2F2nOed7EEaDQOZJaCbxU9otFjtV-f53yxczMnkSQmVWiBh96-2e7ud3Duvsx5ZONAITXv6MoBz6cFTFl2mbpiXbx7UJxrssg_Mx4WHO1MG7VZCGyBmnC18FJvlmvZ9xV9aDzK4HZQdR-CsWMwM3MgCyGWA5KM02HHUawUkhZtAu1M9OYMK5mx0TfgTjYm0tYoDWA-JD29c0Cl3KpQimCjAtcURfBovCrD8i12ocV4ZWox56HDNH8ChjINSVKLJkTttHHmI_8i_2P_7q1XZqbULJQoy8B7UfzKbf2L47_At4vosQewYhZ9ZeaYlvVF81Vx8kDivB8AG1FK7P98rI98cCI-WF27hjfKmgy6ezvibCt7_cPgpKOzuA0dPW45N9lAg82G-1_rC97tBllcxHqrO-bMB9rUG0zkn6Z0QfnkwfVXSCCYf3fGA_Mn5jCCDRj-SrHrhueetFagCg7JANhQVomeo8ryjBwN0aw==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9633941410&itemId=28779511144&vendorItemId=95665125620&traceid=V0-153-6e73614fd0f165a0&requestid=20260911145112516044779107&token=31850C%7CMIXED&pt=0&slot=10",
+          "isRocket": false,
+          "isFreeShipping": true
+        }
+      ]
+    },
+    "osulloc": {
+      "query": "오설록 마스터 블렌드 티",
+      "products": [
+        {
+          "id": "6320248388",
+          "name": "프리미어스 티백 에디션 선물세트, 티백 18종 + 쇼핑백, 1세트",
+          "price": 30000,
+          "priceFormatted": "30,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/V-2L0D3ROwYpJ6d_VyFsPnhS6IaiAFsmf25LbaJ2-UxRePXNXZDgA-MinFB73AL_UGqlPfo_8qjGW64cg6U_CEdqQfkKgJgb8ohZ1gYZMD3OhkGPkS5Pa5PahkWQ2wqsD5bHsIyPRDdSdpY_AcGOl00SZ94ars0d07I5P-a4XTSnOX-y0tR_WwF2SZw4OlFRLMtu9Dv5RRzqJzdsmL-MTsdtDCDJMvEx_RLn56uTeiJjvIkCKp9fHnKjHv-b2GbEr0WsHWUbAiHEzDTiLJ3Z4Ut6a9MbVZ28Vp4WgMyB5nX5Cf5cx9KbPaj2Yxc8rAB_8QkGz1fyO5g6BTdnBnwCjLF-WQPpeTw7mb2_pVKsN1-Yfwx8IAdkqnm2PWTQKOlyuZ3inqW1o6XxOQsHxarJZcP0f8Nx8ZpQK3YawQDSnnWjkxUCdYSSfRZooBi5qc7ZJ-EL4h1ZIdo2ojm5eswTOJpwQl88iLRaq9YASXo8JixWS4qpCZLRee_4xBDF4nFO0ETlfZJIGf_4TiFMm3VYAvxgLhiuvzc5f0eCIvtX",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=6320248388&itemId=13168515729&vendorItemId=80427200437&traceid=V0-153-2fa693d09e19a7cd&clickBeacon=cfa3db20-ada4-11f1-8413-bb5aa13ec99b%7E3&requestid=20260911145119427076638883&token=31850C%7CMIXED&pt=1&slot=1",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "6320248388",
+          "name": "프리미어스 티백 에디션 선물세트, 6종, 1세트",
+          "price": 17400,
+          "priceFormatted": "17,400원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/brueby46MHbms5BFbu0UqcFpVePVViJ9Hetfat2qHU88siXCMOn7UBnfOjk56rTWkhZk7GrcrgLNw3-xjC9fy4Ub4Uxrh1CKX-eAamZjI6HXUFayQ8YFvSO8prehz_7QN-yRWVkfJHAb5PMsDeWCHi1jB1nEeACmcsvKyQvb-o6-BLcvfG0Krp6qsGdMDX8DTX-wq6356HdVN1KAbPu7uplZ68ga-wwmjt1iV4jak3VP4FiSzUQkZOYThpGIhbFI9dzKByjnNu6clVVpKvs06kPS8Wf3ZrjPWGJ60EUIf2NSHfkXD_zWOSOzuh6S77zOVtrYA0Fuk4nap0U5F2Bz_FDCZ_fgw5zDnquQhlR62PbSkZOUtRNlDGQAMicXvlXhe1JwWwSjev5_2JYmLu9Lo7unah5MmLes8tLlmjTSWcs1sefIVsavJa2HLNAja50KsU2ZMCO06rqtrqc2z4vg2jfh1LOajELugDXpw1pwcblESOPH1YQsg2gamBR_sLWeSxv3k1GvQmY=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=6320248388&itemId=13168515724&vendorItemId=80427200407&traceid=V0-153-2fa693d09e19a7cd&clickBeacon=cfa3db20-ada4-11f1-a459-587e5c0f799f%7E3&requestid=20260911145119427076638883&token=31850C%7CMIXED&pt=1&slot=2",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "7136520841",
+          "name": "티칸 루이보스 오렌지, 1.75g, 20개입, 1개",
+          "price": 6900,
+          "priceFormatted": "6,900원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/Ovd0A3CaQr6uimR0OuuxwHhS62p7lIlr_Su3WCOm6wu-umNKSUoEAhf8CRc3V88zIwDnN02radpG-X-FSKJpYz_cRchH7zoQz7ucPHAK0Elx-huWpCMRFEpLwQ-Rs9E0kqCpK2BveCzLD05hBClKifchW5mjApxPeZmqh-ikbzgqd0_DDU8lIeovqxYaM2cuAuws2xZwiS9520gCaFVPH1FQWMembGWXu1Ruqham5x9g5ZZux1isv0-YfN543O5QRs5hDfI4uG5zq4UQMYtAvUm41OAtMqGHTXgPpxWTR-wL3ZIfBc-_zbriy5A9z-TEy1CBBhtG6v-TizhZbsHv8Y_raflp7b4b9t0Kp5p8ppLDB-j3GDxXif2KmkNhio4uj1yubgvKEUPICiSr58ePXTDNQv7UzmHgDrbRjt-XLiG--aatHAq--a1NY8Jd69RP37LcUO8yhuKLEGiHFCs8FRcA2uacGR5kNy0oeTEx5YijHfpLXev380G8qhnv8fstq-kj6aSL45DH-f2sZ_t4_7BUCutjotULZ1Ma",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=7136520841&itemId=17907988456&vendorItemId=3782339613&traceid=V0-153-f8774a13c2111f26&clickBeacon=cfa3db20-ada4-11f1-af64-61f1cc0057cf%7E3&requestid=20260911145119427076638883&token=31850C%7CMIXED&pt=1&slot=3",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "8425490933",
+          "name": "오설록 제주 화산암차 피라미드 티백, 1.8g, 10개입, 1박스",
+          "price": 11000,
+          "priceFormatted": "11,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/2pSMF4C5tjpQLyOn2l4yimWBDheEn-DiE8GO1_XWjqumewv2RJ6vYA-dBHgljNWiQWlkWqSTrrZpR5fsRxvrCI4lQzqgZXAy9jz-wTXEpIHM-2JhRg799HFAkdQ4nRItmO-YHXuRzeEMLbg00vVdB7Yo_jsd8vDeA_l2exUHNJ6MZm6Ct00Wnze8xFy5PT6vQFtMRSViyGS5F7C3As8artERC2onZ6_nUylOpzmQK1xOaZP7-RFTX-qikj7F77GIWfOdJTFnon_GsANx6aV_bbAQN3ou1EsM2aRyHEGFzLeT7djBpsCF-9o0pvK9iuXHNavxppdWypkNa2qDq2i1WcY9LJcPk0P1HIRk6g9pH-3OS5OdpXHJ_qcvLccPAbQcFcnrrgIvlKwHGf71RT6pkv13YT-FePEcjSlWkAw4ENYgouJDu6fktGbErBpncLJ-W3vnIIfOd0rNVyUMb6zMMKcu9YiW3wLZpmPveqiyM_WJL8XbXqddGY4-aouna2pT8j33RvPKwq2NVsTbKMs=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=8425490933&itemId=24566350492&vendorItemId=82110444224&traceid=V0-153-ab56ca199c78dd7a&clickBeacon=cfa3db20-ada4-11f1-b3d7-519c8c017565%7E3&requestid=20260911145119427076638883&token=31850C%7CMIXED&pt=1&slot=4",
+          "isRocket": false,
+          "isFreeShipping": false
+        },
+        {
+          "id": "9717222081",
+          "name": "오설록 러블리티박스 세트, 12입 +쇼핑백",
+          "price": 74900,
+          "priceFormatted": "74,900원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/JCgR8cQcnOWqH9TbJP7Daz3LgkXwQhu1rGOkcc3_LTHdLjfKBSXhcZXd_5otKAo-Q47UaHpOVeoPMeqLM-cgNpmZe9y_Nyi7S52rCiQnDk9od4xJF4PBY1Fw3T7gweW_uGDQHQMcQX8LcVZpOyl1iDXEaCbmMMWn9_PL1mDGKb4fhpAIdUd-YCLLRMG39RPAGp8PFx4ei8sfXiE5RnVS4C9hkDilM56I99S5R9YkK-AE3oKJ9lrgFtJIylN6qCF9XMSiZNPDCKS39WgMOQ2-jFmwdmRea5zN8ix7jGjGvElPF9zcg_ClRoivwQ8eBaaD_iSCkL9GcDVLQ9fIKDjLvfZ_2yZrx9S0c6CGOzXXHu41-waU2qN5QN7wOS-XQsaACK7nhZIti3kj8YblMh7xxq_iPjXfzaVquXnR7clZsRo5z3o-RjCxM69gvl0c0VKUJwoLGW8XIYv2PCZd7Vgu8HA_6j8pRO7d9FSTZ8feU7DZFkfxCNbwPFphPVYBcSOOHF8Pkc5B8ZHk2naMfWSxyTdBooz_lfYgeqSRWkNaGKbUo4hcMeyEMxKx",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9717222081&itemId=29077605983&vendorItemId=96011427420&traceid=V0-153-cd794d4b13552298&requestid=20260911145119427076638883&token=31850C%7CMIXED&pt=0&slot=5",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "9716257389",
+          "name": "오설록 러블리티박스 세트, 12입 +쇼핑백",
+          "price": 86700,
+          "priceFormatted": "86,700원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/NXw30fdEYB-_rBe8NfkJB0_bUq3IINBTtk-nH_D3etWpn7BiRutHf5-6byXg2ZJ89GtYM4uwyJjH5IVphyTyiJcHk623uvyv1iItDxqaNl6ZJfR6HONrF6j7Icy5wubu7JHGQRACxUwGpmumEdFfJ4lq3IM4H1qGP66U6kYH3fg3zuKDu58wmx1nLb_K1Cm93pwD0EPKEr4qsQNTg3ZxYSsbqokTKo87KXm7JFiO9bMtDWl9KEPZBCq7Wsqv41rxUAhgWFCUts2l4BUEXEnA96XuqYl3KtoS_r9InEgzJ03feZZOdcwUzgEbRN0ls2nV15SHE7AspepIImDFh1nnUmVxCthxksDhVWQl5-w6MrlkSRF0ievm2Me-Y6ViQM5Yl2Zxz6R3jCFeE9IFKf7bMByFxBhxffgy5oTuzFUXBdttxRONq1fPFDCIGMe7NNdPLy_5qIyLOSeVoNalVPP4bONsm3E4_Lwgy9Z7n7hyc5PCyIHuR6_IuJ4kCcx5jGI7vlT4N4qKeq5xLxY_MtscfY7ci-4ivkraOluhqFnLA3KFcgwd4PTqw_D19w==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9716257389&itemId=29074053703&vendorItemId=96011427424&traceid=V0-153-77dd9fc200927c5f&requestid=20260911145119427076638883&token=31850C%7CMIXED&pt=0&slot=6",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "9716300539",
+          "name": "오설록 티 베리에이션 오 6종, 36개입+증정(말차 콜드브루 티 1입, 2개)",
+          "price": 86700,
+          "priceFormatted": "86,700원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/eTaFPY0UiVSCIINgeT4Eawdgp-CGn005r0iSfPSMGNUeCcorClC6fzS-6OGcVaIrYyBj-aZEUHljyyzkswtR7vv2dNCnddkiaoDJfba0dPfOe6T2PoH4_ZFIcH8UpFFdCLdyD20AkmC8_qdrSaVlsEJwu50BHfOt0pAPOl-3ub_tIYS5CXNBFNPemab1XtveOIQgi8reLdhIAbgOnm23aMad1t7dJdsZ7lDrVRAYY9qNQrZ-Y_L6d6Nvfhvx9LXRa-xkFf7UVDa_itBqJKO1Rkv7TwkuWdbRxKbF10ViA_ndwXwQ3YTHaooc3KcJJKDsKYBBBSmQFgTBTQnX175Z9LKD_25j58whOLrQlSGjyiepzq5mnwdtmKFncMAjos7fWhuxNUyHH5VTfiE_a-ZdKLXFju0DSJltXAgGcI-0BGGp0kAGZh2TBTt4_XsKlrsCZJvs6WdlpEXLAGTomZl6QfsBsX0j7aNOH6DLi-pjGfxVAqUBPvCprlFLybU1bv1PoqCjDx_M_MZhklt5R_V4tB1oUODsvRLVwJ_KohbVDpBbKohPv6WZtWw=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9716300539&itemId=29074213056&vendorItemId=96011464584&traceid=V0-153-0af86ebfd730a104&requestid=20260911145119427076638883&token=31850C%7CMIXED&pt=0&slot=7",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "9716300539",
+          "name": "오설록 티 베리에이션 오 6종, 36개입+증정(말차 콜드브루 티 1입, 2개)",
+          "price": 74900,
+          "priceFormatted": "74,900원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/brH6Evo4zcX2ijW3bgXxe64VY74Jv8u-YDIfTzLSztgeppDE17rkdvuDtZI_wU4cVCOsd4dA2pLU3Lz9qtrDEk-dIWZQD6qTlu5fCAkp5kh-3V_Msue4s4DI0jFEzKnjVYA0kA2feJGCUXO6ipIHNKWtHw12MbM6jDRIpoiEswMrUXS0VQ12blXCqp0khQbRAngEIhxIMdQGEtJlB1Gd7hf_budY1VkZOfNFwCmL7YoC21StShyZTbGWYyAVCZP5ti8tkWMX7lgXPhLAkoX_5zWGTtYgbazFt9sljwgoieOjfl8cEBkSthntU-t5jzfc-MymOcaF-k_vPYSVIVUoPr04x20AG-SyhTR4-zKd_EQWL-x7yAuIBxFJXuUDV3YAJVoTpzeNjj3sAbIHYdX_rM11D4OgcAlglt-9tB1PTuZNoLqrgzgGiXCP1iP40hgnkhWoPpFyhPb55TH6iCp0PO5Y3hHrd8hMPV0U9IThN2Q2QufnMJaMlsA_LCyxyPP-zV94JIJunftNP61XsYmVzlobzjS0RUB7MaozhOKwKoM53-a1od9kCSp6rQ==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9716300539&itemId=29074213059&vendorItemId=96011464595&traceid=V0-153-0af86ebfd730a104&requestid=20260911145119427076638883&token=31850C%7CMIXED&pt=0&slot=8",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "8243741394",
+          "name": "오설록 마스터블렌드 선물세트",
+          "price": 599000,
+          "priceFormatted": "599,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/UAAmZ9BEaa3oCzQ0UOVINv2nJvVDN6JmYf4-2hal8mRIWKyc7MeUWWMtll7ATLf5M1qzUgpH6sP0P-es043dPlgbqQTw-kiUm9J-tXWDbxtovuen8_QyiI2RnYhWwZnk0J4V9E6purecbM2-tl0Tktu_c56LbZe0Ie6xoElutHN0JRS9cSktl1W-jGlwJlRpW2dVyBGLfMQU98Sam3jfLpBB9zp_aTvp_C_VYPyG_we2QhPq8cm4LaIP0MjoYOBeZbPlh5cGB79oy6gQgyO8aikKysYckYkXhlS3vE5OLprbI71oJp89ivyrF4VA1c-UmkvwKpHaBYPyQ89MBsZ-UPwAlg3yCGK5fGX2T8YjmF2HR4ppSPM3iM_3HY8g3Bjvz0_6Y5hvJZh-C62u44unoWpscl3idC3ZZSVN4NUsEVamTY2S5KfcTEqDx5vtYd4kK2HIEXVg3SZZjiCayalUVhDPI0uuHKt1NuDGarEO2zT29rGsVbkGeCcdq89P2KNIjTc4qIwhMuRSvF-5BQm8fe7M9trpPhO1vQ45McKssStCGDsEcJ1-ixI=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=8243741394&itemId=20381666703&vendorItemId=92155958990&traceid=V0-153-48f8fb46f18c48c9&requestid=20260911145119427076638883&token=31850C%7CMIXED&pt=0&slot=9",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "9302535019",
+          "name": "오설록 마스터 블렌드 티백 선물세트",
+          "price": 51200,
+          "priceFormatted": "51,200원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/Ph5kRpO9PRW3S0lWPqO2T0-blCNX6C0izFBMWARV_YS0SgE0kGYBlUo1GjebQJX4MJQdUWL1BNVsAkUqiIoltWhxwD_0KKIBZI2uADVC05wLJ_EiV_9WXne2InfhdxNe11hHIzqOi0O9nUtp7UCId5ITbD6RJQfXP6WQ2n2ign3FGqRdIrP10dKnkineyrldjsfj5Q2R5aNNb8IHST7c_04eW0MlqZ02B81YbFKzsNzOJLs1fONhlEpPhAMKnNdYzFZzD4ztOXjUN1tzihHWGUfbpBbtZKUtkdN09qTd3lDQ4nAsZ8pYIbDRSAK6NWdDKQ4KI6D4oDEjod_2gGiisPJ6c-KWLsot8RuoQkKOlG8TB1TjmW_2jGoKMcvMCAs2syVq4_9aC1mBKiMue54nnjI2G6HA1MyaJwQ0Fi80vMsOdjmodUNRh0_3IofB5O1hXrt0ev9G3wa4E6GO2xw4ExY6lHn5n8Pms44nTmq4uUkU2JJLxOQFSNNGAzilNZxq6G1vt-UDU0cTR-o-9qR_ozl7qv_Vo55Trnj1SQ==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9302535019&itemId=27558398817&vendorItemId=94522493989&traceid=V0-153-8800b539018073ba&requestid=20260911145119427076638883&token=31850C%7CMIXED&pt=0&slot=10",
+          "isRocket": true,
+          "isFreeShipping": false
+        }
+      ]
+    },
+    "medicube": {
+      "query": "메디큐브 부스터 프로 미니",
+      "products": [
+        {
+          "id": "9144097326",
+          "name": "마미케어 펜타프라임 물광 모공 탄력 EMS 피부 마사지기 뷰티 디바이스 핑크, PT-0425, 핑크",
+          "price": 139000,
+          "priceFormatted": "139,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/EuhozOMoVuNon3nSEvbNZwnePE7ob-aCdWmb-qs3wN9Hk2oMOiPbvxSERfvzBdfmUeaApLaRc2rSKTGkhPrKOVccNMAMZljX3Gp7EsaYMg4nlIFUYCSsGUqpctN-uff441JZiU9_5whRarhqTPoMXqKm8zxWLgZrRxaz94nh1B2rvJNgZPslUz4ZgdXNZ5d_JT-ylHHyIn5r_jqNDx7rDxhmgyhhZgsXacmZCTPypmX22G5Pv0PkVdwTlqTbWwooCwaPT-VRWefMyp1M3tGP6NGxH36nFjAZ2KtJpox28Ruw-hgzCJwzAzwXRZor3sxsIk33oeiPkmHx7Vj1Gxu5sLNDofX6hERGVH_BKHO58b64R-yophvazxWpZ_6Qwa2PEbeSqQF4g4KfaRrrY78wx3VSWtxV0P_hFQS33uu7rjY4rwnE0gMT0HK3kigfc-Qz-7Yvem4_x4l4-xOIsFA3Qs0wr1gH9WJVn2LCAC9eSPz0LWlh88Ix4GcGDDuYseinlSzjzs8LxjNKqkOFEhOpI8l1k6yYyWTNHPab1lCx8l8TIgiz4pE=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9144097326&itemId=26918473326&vendorItemId=93869749477&traceid=V0-153-8d4eb6067c52d025&clickBeacon=d39c1760-ada4-11f1-90f3-763955616ab4%7E3&requestid=20260911145126149051124783&token=31850C%7CMIXED&pt=1&slot=1",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "9521636187",
+          "name": "메디큐브 에이지알 부스터프로 + PDRN 초음파 젤 + 보호 헤드캡 + 융 클리너, 부스터프로(젤,켑세트), 블랙",
+          "price": 239000,
+          "priceFormatted": "239,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/FeNOUNiQk84T97-oFU9s6gtr9IVMxU09JKhAfhM-MLbGJzzipziJ5uhq_O-UJz8y3frbhOvtIrCjCoz7KyZCL0EG984Xr26TTDs8Kr3OZ2xjUVUl5VkokRFeMcPElo6Ot2jMu2zzD0iU81bHEt4VFZZW4t7IblD3v_oe1CFPJKuRHk7Q6X4h0bSWpnVqfCELWdaW8EvjCHnCqB4_NrTP98iRcqvmFvsCizMBH1jYL550OVYTlD3zN4trtJ9MYEQPwgwuBS3yhM1vfIJ4gwcrCS7JfKjTojSsG2j-zBceoFJH6SfT-oNN09-I4w1DKqye14sos9n463VAzV6vkmN3-PDVmlfd5A36XVUVyXSbwkP3Yz2K3MblnLrdNvbUBBv89J9GXRF6peSYLxdN6maJ9oB8uV3nvr8HTMLfmS9Lu5ydSMLm57WGhkEPz36HpyVsKGL445knfJtKhIt75fKrQbxpkqEM4MYbufmjex8gjocpwfVKO4aglQMHahEXb6BLKbGHQNc1xsM21OjfigUZKUjAXeHpFwhORhMAclEHDQ==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9521636187&itemId=28385315494&vendorItemId=92047014929&traceid=V0-153-122added1635d2d9&clickBeacon=d39c3e70-ada4-11f1-8201-386bc06f3e40%7E3&requestid=20260911145126149051124783&token=31850C%7CMIXED&pt=1&slot=2",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "7471791031",
+          "name": "메이홉 갈바닉 마사지기 쿨링 얼굴 피부 관리기 뷰티디바이스 5in1, MA-0100, 혼합색상",
+          "price": 79800,
+          "priceFormatted": "79,800원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/2NdBTKZS1Txc0J_T2LBMYEDfco8SGE-stz0U0wHGLurRNjgpGCreGZyo6hdsjFLA0AnunCkgUgfkcCH0Aeg_7I7VDA_nsgcvARK71SuRWte018JfEgF9Mst5OEWyIDB9jOQ4RbrKfrM5oRlaNw066A2fUEZv_VT1e_7zPCEQGDko1AzNAnwMqJQByCIns45wJn2WVQAhZDunwnFNH3vz3WUFtjXp-YdmaJV5fAvc2826w1fVp2nG5dUve3SMWQfMw2vyLjiPch2X4EygY2AkZcSr8qAmfsa37gILgf0qPSCgL4Jh8LopTJ0te5VkVRFDXckOubPjAXNnGAV7Ctc6f8NFBgy9PmF6LXLOpAPd02E-LT2wh6qB8vV-W8y8A8KUY_koVb-PRpKeTW9Xe3F8N5dzPWogxEWQhU8HuWPk8fEpE-b49fIqGwkGIbrE115b0-QKNrWfn3GxhQFrwx27spxyXV4CGnnwENzK_VatNS8d7HRp-MsZXqgdQRV6CovIk_TvOBKnIlBJ8JdmvzQ4tVo4rq0Txa9-bdqsALryEQ==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=7471791031&itemId=19497888562&vendorItemId=95391821886&traceid=V0-153-ba30b47e2311e677&clickBeacon=d39c3e70-ada4-11f1-ac30-b44bf30837d8%7E3&requestid=20260911145126149051124783&token=31850C%7CMIXED&pt=1&slot=3",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "7679447614",
+          "name": "비프록셀 갈바닉 고주파 마사지기 LED EMS, 단일상품, 혼합색상",
+          "price": 158000,
+          "priceFormatted": "158,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/YIsp3nEB-sE9EQJwYF7-TgVN9YpPgBE4YHJqu38y7rJwJOKw8NfluOFh1TPSKllLA67ncDvbSvyl2t1myePhrdxX0YN-Hjf_CVm9LQ-pkMUAyO_rTfvyMg2RV3NSZdYcY5BKdACwMEsLzto99XqJ4yCglMdUteiXixL0UTbUfIj6JUpJ6KQhcMYkhFMN5O9v8Wnw1edQrKjlbW0s13YbKFvAOcyiZh6aDWSnKJ4PtoepwNu2_mh5Z0aWBMlkXEKEyYI4EI1kpFxGpV8gHZ3t66XYqm6ZgmkoPTW8FS9Eb7YT-D5dXOjPX0YBo9FW8U9kWpmeIqEngpPKeQ6UckYfBYE5M9Ux-rfnkv5uddlIEdvaoTIRWHF2FnAzka9_OsyEVYqOQDWjq2UFtORCvU4H7qROIneF99IrWEy9YhEwHli9hMh5ZezCdc8C2ffVDSF40AZCpqj-UBIIwDkD9yvU_wja-6T9qvWrOz3npXN11zFcCwA1fp6AGuV1N5SDUR_icrss3v_LdifU9ieLH--N",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=7679447614&itemId=20507788430&vendorItemId=94424321773&traceid=V0-153-2a17a86c59a3ce8a&clickBeacon=d39c3e70-ada4-11f1-8096-dba1b65595c2%7E3&requestid=20260911145126149051124783&token=31850C%7CMIXED&pt=1&slot=4",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "8292063414",
+          "name": "ERANSTAR 무선 스마트 V라인 EMS 얼굴 마사지기 LED진동 페이셜 리프팅 주름관리 이중턱 삭체 저주파 마사지기, 화이트, S1",
+          "price": 69900,
+          "priceFormatted": "69,900원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/a-1jsBPQPtsY4wRja44vXXTF71zHeuxaZRnCaT-Iya99Kv3gy2857Gd_vS4drl0nfZjYtbwPWOGfCgbMSGG6aG-DdXSnbUOtOan79aNVBv22iOe_bsxFuc8_PnU4i5BjhfgmXEKEADmkU9Qr4klEuusURSvCQdgqfQfyVSxF7eZNsFy2NnvyqJ5Vy8IFZboFj6cN96q_NwoGTntNcZCAdH4MW-jZ7RaWaVD3OleE_D5tP1xSKeaZDx3nF_sWCW7HtXnEXmeGiGLC7gU0O5iHL-CEyNrWpwiOQRuUJaMf1pNYU3Osg2j1YIVTfyBE1X5gdXVlkltrRKk7WcygMIgKIcgWVnqK0ro0-9mGaNyFxA_tCY7FbfJMjraKpurYZaoGUImyAMsj-FMxe-xAeFI15Qj3PMumfaGVIlvbHFN4aj-NsRlGVaOnnwwWYZxluVzcLuv7DvOzywrCgKXXW_m2mK1YNn_AkplI1W_1BOALNx7NHAXBEZYHyLV9qLaDlpbyzvmNQ2xy6oOOC2kytXmpFBFEXTSgQvvW5G-M7WzeGg==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=8292063414&itemId=23914788072&vendorItemId=90963462547&traceid=V0-153-dc3e06be30877bf8&clickBeacon=d39c3e70-ada4-11f1-bdb8-9583be942746%7E3&requestid=20260911145126149051124783&token=31850C%7CMIXED&pt=1&slot=5",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "8959521578",
+          "name": "메디큐브 에이지알 부스터 프로 미니 플러스",
+          "price": 100750,
+          "priceFormatted": "100,750원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/lGxDKCzEKcX-H30YlFipBug_ATPZAkfmlSPMY-JuSInwo4aLjWexaa9yw1uepzjIwTV_xKgTWU3IsBCD25vTamKUkWxfzQeeUBw2HevYjfCHzcT7r6s_8rFbrzUj4falxZtHr6R-yWxgaNHUJ1oEEuzoWjAPilptveCEDpacoK9TSnfuD7c0rqiCeIV7VTWa4P0yiOE4tvGRb1xMnOxUm6D39swNggY2kWQtI49FnjaHmticIcuI4JA58QfzUSAqKEnVSEjfoQQaOlxTLkbEThIUyXngAdGYXpYN5rWz4V1sEjUhNw5kHr7rUzqHQXOwJdn9ILu9BNQqy-OhOnRZN4DidmCvRL1h7eOqnD-g2dUHzxcivxQ9CUjC_2BeGjQiOhIUqdDIa4PPmmyvYGxoUMhWbIUNYdDxeBuXKKsm-GF16TmB1ePFNpiZriyULUwmD6itMpxJgHrWpugwxea7tMf2Ho8W6ImjQd8InTvbhNcO4Dcfw3jQAJXbtUh6QOJIJCp-_zdusxQyp_SOkGug_e7VKWcgpnRynxPBI5hQs1_CU6X7jiYmWlMI",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=8959521578&itemId=26215933153&vendorItemId=95625460339&traceid=V0-153-45486294e0873aed&requestid=20260911145126149051124783&token=31850C%7CMIXED&pt=0&slot=6",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "9640647013",
+          "name": "[국내정품/AS가능] 메디큐브 AGE-R 에이지알 부스터 프로 미니 플러스 (베이지) + 클리너 융 세트",
+          "price": 115000,
+          "priceFormatted": "115,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/5UaFPkVCtCtD03hj5QOFSHVcI00n9kw198aqAU7lqC2SoXMaD-GIRxBk0NPoQHgumRLQtChftCckca7JyN3YtvXy5MjC58LR_iTEp0XIJ6woozUWPYeeGzHBaKSC6O3Qdcr2cN9gzTtJ2Q8GhiBpuQ1W-icMw1KSquoPK4e7zyRBVrtSNZDUlgRhxUzFlEmH7dk96Gnb7WFJ3iRGxiwYshmGGg9BpeCOE-sqCuDkfw5NfHmdl7UzV9tkzrpCzIVlojpI__6ya1rf_cjWcxt74B3pteP3U48gTyTX8GWaC0XVpE1qJm3YzWSewRhXfMfr04wXjQo9bN-NDQ4Unv1LJvRmDtDONT2Q3XUsjI7gL0_hQwDZExMiyXQFQQpIFQOjm_NScgcqYPEMvTXdE1Nap6NwaZa9YNFBIEtpcRGyt7-vsGsHN7IWdpCs3b3Yim2z81uOCtA_z6Lqe4Gn6eEziai0uSfA2H8oTy4jA2SLJehACnCQXA6OcwODekQM28LKOgOCPkFEVOqe0wlIma-VPHT1FXBQ4McG_4oYCPKZCbMFUf6Zsu_TzqI=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9640647013&itemId=28805623311&vendorItemId=95741089766&traceid=V0-153-1013149714467865&requestid=20260911145126149051124783&token=31850C%7CMIXED&pt=0&slot=7",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "8464437029",
+          "name": "[본사 정품] 메디큐브 부스터프로 미니",
+          "price": 106310,
+          "priceFormatted": "106,310원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/mGGs4wPjleDonqevmHIh_ll9lfeYdp7YzkMfrQa0OiQisrDvPJgp3pnXykx6w6CZsUXxLR4CN5fz9_lDSEe6gSixOLnw_Ney7cwDLrYCRcPiBYHJvANUZ1Nqae-7muvtXQFXJz33Xf2FeMfe3HiJpCdTuhQXPP0nhtiAWbkky884k3T5xRhqi5gc0-QG8DtIQb6cwLiKtNbtGB9IBx9qaLE2ep0sEM5OcfNHjEjRiR-PnURSnnmHMJ4fXJB83CkiZT6kG0uSRQdtI1nxjF9oDu3NSqKvK4TugqIGEDR9Jt64BmleeSHbL71xTxfCmo-hePXorCttWQlUOGQTbbPKHt1G2HSolvW7Hqc9lUjf3ETQA49WB9tPYPewpSoTrcM_ewf_YZ7P5c4W95u7DU8Gd6zsWeIoZ2rZrTfrYm496VL45uHB18ewWUfZJAYwOGjknT2nGbaL6gxInpkVHuBZKobR_nxDIOV8SUIJit_2PHsfn2QufMsmm_ooFz4LXppVsjoJar8UDPh1F0_71P73GewAs5fyza-E1_bbtL_i7jqHa2CE4rJqR_DrZw==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=8464437029&itemId=24489528784&vendorItemId=95125758418&traceid=V0-153-a8042f67825773ac&requestid=20260911145126149051124783&token=31850C%7CMIXED&pt=0&slot=8",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "9175052413",
+          "name": "[국내정품/AS가능] 메디큐브 AGE-R 에이지알 부스터 프로 미니 플러스 + EMS 브이 롤러 2in 1 (핑크) + 클리너 융 세트",
+          "price": 179000,
+          "priceFormatted": "179,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/SCAGqx1GQWDSbwBtSEPLUUdgYYz2F4tFHF_JjxnNIuickHWQ0bwx-MXbzQ5cA8M1S1Osf8FmGof1oq_XCOPGWoll8qXCRUtBrVXXFNP2QlAYnLAF2Tp3_QZ9r6FG5ySdI1yzAVLUDXfC-9TXblfTI0T5r3NufIwwBSa9TDQzIskK5MIudAcMHGtdsROsQFK0ggnjcO_OFqWU1vVLqkMRbeJe9zfLVo4hHvAS_3kMEczOmuYg4_2n_YcGnm_QF10SciBE8lAJtknqh3etBfxC5hYD1dl-ffLnxSf4MJRq2pEkJ5oJUBc45BmWRir4L4SmTNoiqeUQYAK_vsOMkNEWdORnUgupY1Afu_btIigVbRf3C9q2oG_1123TFP8NW7D1Uvtf4cstgNDbPhWtmprYNHOW1hQPPqAnOOyhmny20E2x-p_RlhGczULn7WKUFAtnXvmN9aSUkr0MIuQgxzDUk-W2FEj8uQCwM3nJLJUW8p_4zk0Rkj8cllPr-S-nEqgAmkOsGu8uO10AwFmxOlYt-rIeEUG_Tgi8Cze0GvC1xT7mL_qAk8Y2W6M2lMfkUp8mIw==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9175052413&itemId=27047295791&vendorItemId=94586907560&traceid=V0-153-8b8e2d4fe31eb2d7&requestid=20260911145126149051124783&token=31850C%7CMIXED&pt=0&slot=9",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "8959521578",
+          "name": "메디큐브 부스터프로 EMS 브이롤러 헤드 피부 관리기",
+          "price": 109000,
+          "priceFormatted": "109,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/njvMXjA_5nxm5UxYnnU3THolX0qqvJ7XO7zurdOHLu0_RvFIQnZa-wkA8vTCYhfo6E7q2Ml6ZV9Kf84kOemdgzddzBaxPyrci0vtrUuBOo2zy1FQ4MkgmPg-oJlcWPsquPgVfk7SGnKzj4t0CwowesivcGU9pyvBcgS6Xzv1pENLkdNUx4XqACAcyPFZDo7mC8j4s0a8TdO-20VMrQAM-uyUtsR2p57nbMXXi10gvxfwYQdMj-7xrud5oXnUqD7NUEMX2OXRiFeEC_Fa9VThyU38RXsiz8hNFeIBm6ITZQ3HwuYTYXd1_cHnHU1OVLuaVN84EbtPbvfjL8t765XBEeqleArzZHCGRFRPEyePkR7QdeD4dJv98lOCMniUItU_wZprmRDhLe4GFNdbOJSO-Me_2Q9X1t64NaB8q5PeThj9q7LwKuVXz7-bIE5bL0Ur978Uq7qBog84Iu7inpL-pyY3iicvyQNHyYQ1VIT7qStmIMMb-vdjPNh0govGzwuhMQHCVRdwfDa2GIe3ruSih1I9xahaMvgc05MymNv2_x4MJmnyCsUPmo9_",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=8959521578&itemId=26215933152&vendorItemId=95625460338&traceid=V0-153-45486294e0873aed&requestid=20260911145126149051124783&token=31850C%7CMIXED&pt=0&slot=10",
+          "isRocket": false,
+          "isFreeShipping": true
+        }
+      ]
+    },
+    "aesop-travel": {
+      "query": "이솝 어라이벌 트래블 키트",
+      "products": [
+        {
+          "id": "9059604624",
+          "name": "자황수 보음 미니어쳐 여행용 5종 세트, 1세트",
+          "price": 14900,
+          "priceFormatted": "14,900원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/mfOml5J27Y1BnZw7mZNQfRQa8GzRlUNOvCBX2nGaTEDpzaaX-lxUvOu8-JzFOAM_bpjyjaNM5S3tdpmQMi-J4bVpPi5ielbvWT471wvSjw3bljsx_zfq7nXXz1GOZRjgUIYVJ2TFVwF4F6kGoxYMD3aFAVJXGyVJnTPHOu-UEI1Cjqq726qT20hfBnprEsNE9oS5AmaOm4gSv-EScLQIdSTOVTss3jPkaCU8cG2TPXkXZcu4YMLJXr5O7ONp8LLcd8Cn5TRnQSVtynbiSA33L9NcHevOmnWnNfQYENiUHTdKRX-EImL0rcBn6dXApxuD3QM3M066sLvy5zFSLS--L7p7Njn1iJ8KW4BLEDH_lWUmIeHGQn8voysQdmr1Visr8_cpdA1XnnHVyLu9onrauWtywhhlCePRVjyCKrD9BvmOifP7i6qpIbZ_KZBvrtxnyXwNNU9dpB4QM2yrsuDju57RjutIuUgLweHW18ff2JvLCJEFQuTRfgw_rzOhhK1G_6jVH0HwLlVT1Hw-LY9ui7HJtaX044pSkbQIBxED",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9059604624&itemId=20421798357&vendorItemId=89213897613&traceid=V0-153-b543a5bc3a1a3d34&clickBeacon=d79257d0-ada4-11f1-b96c-15ba227939a4%7E3&requestid=20260911145132761059132553&token=31850C%7CMIXED&pt=1&slot=1",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "8888451999",
+          "name": "디오프러스 AC시카 카밍 부스팅 트라이얼키트 4종 세트, 1세트",
+          "price": 14000,
+          "priceFormatted": "14,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/I2xQBXnbYG7QyDs6I0AVhEv269JCjlWEAzprF5XVokza0so11L__xZLedC5Qd6m02qHTBWZkqP_PjeSrT7iPUo6uU-fDTRpze_IAZHjdGsBZGK_uALCOejIRKPg1rqhm3RpSxov_sBM9Cupl5jvTuGkmQ8Ohox-j63zZit4UoHPnurh8krLG1Grm9YThgpgyDkxBHuH3dDJLbIS7bbYhOZmiNdG0txBBfwGLzoueECEecsegVQ7s5VIKSuWyckl1-giuyNw-e17m9Y1Ahdcvx24u-irffBLtWh-5--N3NRraDfOo86-rwEJL0FfbEw8v75rZw_-wUdZCuy4QSMI4hzd3qFTJkyDKvVVTuwf7Jf0Oeu1fnOG0NCqfdho8W0fQuvc3oY0YWN0OkK34kM3mwgolaF904Pz-zYpR0x1LH-6Jefa3SqFpkco2byRw9T1LRHOPcYsEf2C_KYWLPF3UQoJ60qh4VS5v8X0_6VrG6oJa__KE0qCPNnhz5MR7yBLYr2botljkeUrWQKohwQ==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=8888451999&itemId=22798478269&vendorItemId=89833418375&traceid=V0-153-b5326736d47aac26&clickBeacon=d79257d0-ada4-11f1-82c3-948a26fd4743%7E3&requestid=20260911145132761059132553&token=31850C%7CMIXED&pt=1&slot=2",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "9037380649",
+          "name": "이솝 어라이벌 트래블 키트 여행용 바디용품",
+          "price": 61000,
+          "priceFormatted": "61,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/OlZew1Oj1uu8Rm2QOrkYr5dnL4y7D_6L10hDZFwxR_LbuCbF2ShXosf61tFpFp3ilP2tNN7WdiTmI7DOvoNkNkPjjaWgZHzx70N_ZjYN9sRJK5NbRBPtb_Fvo5OFIgvAlAgh27qpkmmavO4yUHoPEp8z2G0NIc_ZuT6NYmpG_bvSgfW_bfJYE561suIsERdIjXGIglRWJHGWvqQnjhXfBb2MiGX_3LOJanfBYlm0xHkc2Ph-8xa_3yLY44stYyPrhgRXWioL9qNvmHPPDk3Yss9lIiIoA4mI4_4pP4C3A6rbzDcopTVi9ubDXunJ3VeNBtswXWiu8atHrBXHCz_85FlAEgFgdEplgHDEBunapwR-OdUFQrjY-kgqHtvuADlXbdHwMeqZI9_xDgpQoKyeyAx6z3dpZ0LGJxoIosJPwBEmKK96uYHc2ckICOQuna780euqrMMUTdrT4OWP01AHRQL-r6QzIBz_mxfxAi9RcIoJ_LbG6b8uzppis8_RrV5qK9n-OAfAQU9kUwZOv5f28k639eo-8WdydEoOM7q51XoVTuDd1vbvgIw=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9037380649&itemId=26513528023&vendorItemId=93488035636&traceid=V0-153-4733ace06d38f461&requestid=20260911145132761059132553&token=31850C%7CMIXED&pt=0&slot=3",
+          "isRocket": true,
+          "isFreeShipping": true
+        },
+        {
+          "id": "8887104636",
+          "name": "TS 액티브 올인원 바디워시",
+          "price": 14900,
+          "priceFormatted": "14,900원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/NZ04WHIYhGU2Y0JkNSxDJCeeWE36Ws1XUDF4viLCLQQYxzAZAMIymNjW_1ryCFOAEO6Wy8E3FyA3Vf9LxAgGLA2JE9uUb31dpikQdz-YDogwZkdyfzZ8CWL--GnglC86C7WsEsVx0DNBRNAuYGGYNT9tQWsWqWTyxh4sLkXYQz0k3GlysJrktnvKfs-XAkrGvQISMEOrpjmHCVt_4isRwLKgvwGLdekStUsfTI91qQzh9OqbB2pEaDpuk9xuQF8MtxXZS1XRp0QQapHp46h4pgps2tyr4HPxTQ9WetN5mObGMR6ISSsKXypidlBBZq17UP7w1oIu8HWIVYZ_7RefLZ3FRhmmcKTIn8TCTP3Uz_OfHKMnQJONdmixmaW7iKpk6ij-o9wP5LJClQ7myHdnEhL5UV1kl6BtYkEN7m-vhTjzTC2gcqorFw5LaLoAUr9Z-H8iu9zcd5RP8b_ZOzo3Gy4cqRPpmsbmAlQmrZHSMg1u4MJRJTC1nl3S2aB8TLD_olEqehxEFviEW2abXuth4el7lWhsJHm6",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=8887104636&itemId=25945478576&vendorItemId=92928657112&traceid=V0-153-4ff21f60a269704b&requestid=20260911145132761059132553&token=31850C%7CMIXED&pt=0&slot=4",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "8560087611",
+          "name": "케라시스 휴대용 세면도구 5종 세트(샴푸+린스+바디워시+파우치+샤워볼)",
+          "price": 13800,
+          "priceFormatted": "13,800원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/dNenzL6UTbV99pb3dM2q5d_bjf7JVQhXY_tDyxR7m-sf8y1pRQ3XypnUN8nXBgyf2XCsmo-5YvA5CRVCAfwhSYtCHIBVhq8dULizL7llMSHuXIr7kPkcsuCFS5wXpqtIZ8Ns2T8f278CB3CwFVROW8genOPNafgm0IE0mNABzitRi0w2Og5twv9gb6sQ65wc4DTct6WGvv4q-qQMyuTsRu_gF00P_5zoShteshOuuLc-9u4FbIEAlanQWMZhLvTG70AUOeyeGLwMC0cRzmvzzfVqHxZ3H9z9GJBBkU4s9nWEbFBLZWOHh8pokAQBS4wJwKaJJWoPzq3Zmz8wXtVo1B3Zqkt-iS4ukZgDDPB_N_Nm6INllp8NEg5DBFx5tKhtQVF9IdENXRduAhSzU8MLQGxk5NEC61tei9R2OaDS5SY56R1ZLj0_FNFthP4-XrMpxNHqjO-I_OJLeglLILl2Drew4Ydz35lTb1HTWV54tWAsHZe7N7wC9BPoEXnwhFPReXINHcnxLYAH5vSAf9B4ThHdJDyc_OwYDFDJcTigvT04GuxuKbW-bedG",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=8560087611&itemId=24788664391&vendorItemId=94521936340&traceid=V0-153-1631778a7fd7a6ab&requestid=20260911145132761059132553&token=31850C%7CMIXED&pt=0&slot=5",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "8548534773",
+          "name": "나드 트래블키트 5종 + 코튼파우치",
+          "price": 13900,
+          "priceFormatted": "13,900원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/kaqeFNCqEucvLLqHkSAeE32wk4m0dNPCVwR6MWp7GlU6o2amKwRPVIXYiKP7TuSpOWR55oDBAyGAldIyaq94KUat0bXwjKgvCEQarqg2DKlWbQocB1qo3VTafxAgjTLAENgxlLIPwaG-MfcCTdt26H1Gn0atTPUtBppTKHLiN_xk8FiY0dXIVwMLkL7l-95JNpd2QKXUX1jREdmE_R4lDoCdXn-QK6LiSZZwTsSLPB1BCijrrZhQ0kQZiExpF8cCFncElhJNJIQaoBCmKJ_uTJtNHa692WkJSOa9Zk1MP7AFEwGPiVyapDXIgR0dPY3BjsUPmGe551l_UpJWYocpfvyjvI8yAWehDlSy11g63g5ro_THUlh3lmeBxFlAS1y_vlpzo5PLta_p730oAU2vmYAhbgZmoh6IFlZAZFa-EK_DiTtBmsFY9xGQwEkE01gWWDY6fYVC61ePvl7J1GQd93Unru6T2Qw0eAOFQnK3CxxTvbkZ3HkD1JmOg4XPlEMF429QHJMEhhsu8d1p7SSB5AadMeEFr86l4A==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=8548534773&itemId=24968420625&vendorItemId=3796403849&traceid=V0-153-f00d82137ec53237&requestid=20260911145132761059132553&token=31850C%7CMIXED&pt=0&slot=6",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "7061980357",
+          "name": "비욘드 스페셜 트래블 5종 세트",
+          "price": 10020,
+          "priceFormatted": "10,020원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/4mWR9oz3Xth0SMZz4nZTl1q40sB2s1NZGcxO9xKy5njYZXV1RkqWHa8c2s11jdrVRdrcEtqcp-QvbY7MGflnUmaXTRZqF9ZwAlvtoolbDx3AyTVZwx3P5CANukDyBU2y6AjeikMfoMq6I6e50tJnRe2zjnwjZ5oFzuXgVWa-QT0oI7M7VsV1lE5BLH76FKEGAf_8vb9biDR9xEdNiHSjZebarBT0nwWasQVNxl63D1-X34K3mWjbjY4s8h1Gor8acKf0L_agBKkYPD4ZAN3DP2UZqZL1bbZw5ks4QrQmcNTyVyT4PI4SBeRDgr6fnq2g7LErhywV6vl6pDWByPgFGlkpzi0JWJ3zcL6M9OO2X4ejAFBTr5HdlATMJWRsAH1pzmHNdASSUc4wNLAg2JI5Ue7OKjcXAkvB6hN-nnP1YG5CfTORvZkceqcQ4Qk1M3VMpsrDkJYgwva_ewpKNR9w6pwZh7vTagdMxjZxlDj9Ua4HNNLRm7GfjG4jW9FQOUMmHEIZ9oVrYZvzexHdKk8YUu0LHcV0rfwH994=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=7061980357&itemId=17512224988&vendorItemId=88610298685&traceid=V0-153-e88742a6f28cb113&requestid=20260911145132761059132553&token=31850C%7CMIXED&pt=0&slot=7",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "7246848474",
+          "name": "애경 여행용 휴대용 헬스 세트 2종 샴푸 린스",
+          "price": 6500,
+          "priceFormatted": "6,500원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/9_b2LwlYZtXOPuDW98TxOPNGWeuLSjM3zYMxEoYn_uPYDn7o3lU_dZtGsFd8wLa6v8jYcdFgyxCWFdq-eHD2NxU2tXFt3zCCLEJ4W2ChVOux-Oj3mAELccregbd6NG4nhxOgbCN4aGlpDZjYOovhUb4tiVqevWUdwKIOXqZj9FC1sTlEO79c5yEhcFfXz2tidY7eRSyVefLYeHq9tbNWR9K2IF0qJLnWD7lc6pGQiesoryx7KiFQLyKeqfIvAIcqQecvB2lPUsLzUPVhTzB6WwNUe1bp_c09vG6bYE1QgjfMhWiRy1hJJSPZ7CbBzXFGKuQ-nMUbXQXM35qMZpMw9HRy7wiMV05v_J4WpDwZKR33ulJjTtPczCfvy4KtuJZCGlW9sephivPKPhzsVwby9eJZHd5Y48xsJhviLi6gCMMVnMtqDncau1LEZ4wsAwurjP2Vb5eTP46tDhPz6ZOmf1kq2SDmRG4UhKg-hl3_wnYw_ZsMrUL7A98GJPM5tqUSKOlVi_ZMj7lpaznSU6WGtT-mSLUtg5GnjXBEVykKxKK7YW2R3eLES0o=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=7246848474&itemId=26135206517&vendorItemId=93811633161&traceid=V0-153-a720de0e59bc9600&requestid=20260911145132761059132553&token=31850C%7CMIXED&pt=0&slot=8",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "6109088365",
+          "name": "미니스 여행용 세면도구 세트",
+          "price": 8260,
+          "priceFormatted": "8,260원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/9kccDNcNHOxn4xrE9laFAvbranOFEBQt9bMLPnlgBuSzQJIxKgZHh6H9hyvWbf-QgvqIf56j6ZYJj-kEcIu0nsQT8KXqmIKD8wzt8mqaj-x4D3k73J6rqry0yoyOESQvMDuHSsFak_qh4-HamA1pDeXyHtbLKrUsU2h2THdLvBquoTKR_jLNevc_6KRk-epOjHgGV_NX_LERxo9x-Nk-OCs9XrfEdla6IAJGJtgYUMzBdgvykaBKjsERvapnBb3datqFyEgXO7BEbeFK_6jsjjr_evI8kdTC5o36Y8tQj1eAj40-cmnYO7tdnhrHCzjVZdD4QG6lTvNSW9bmPKbiFgarfyzv8Wkhl0kgQujn58Na5254KK7NF9nj5oshJdApc_Uti8WeV0-rK-enE0VkrheHUO1LIdONAIypxE7i36gIaU-h8mxgBb-7Q1nDEyJKdUHVbiWo4r77ENvcvxWm-OEfSeju8-dm6B6LnewpW5dEaEEbl2Sgwjiu1NQ4BGu8_knNJpocZjcoZk0cWCZsW6DZetXLSEo=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=6109088365&itemId=20847480639&vendorItemId=88341624955&traceid=V0-153-ab7ee8a26e5e3fb7&requestid=20260911145132761059132553&token=31850C%7CMIXED&pt=0&slot=9",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "9135610211",
+          "name": "밀크바오밥 화이트머스크 트래블 키트",
+          "price": 11900,
+          "priceFormatted": "11,900원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/J93_sABxS6NdbhkQJ8NW4XrDuItJjL6dXp-dfkjB-g4aj7qjMAJgzF2LUgIwXhZayqo3LTFAMvJ8fEp6DjeIMpyl0pPx8yaHjgb03cReBHhqFj0w0GwNHmOEECDBgkGfhEEHJuzuqz6G4yG8TIz4dPDd4dQNqYeR4Eoo6_pGWr6em46fAefX8k2-B0zwQ1mFiKqJfyhhgoi0B_ghk_DfO4GWuCOY4fiU5OMrPoiDScISkNUqwLmGS3FvudBFE5kA9z0c9ArkICLDgh81Muid30sBVwSLmVSkA_SSR8mAOqMAUxxjr5qiPpKVptbpbtBI_A_FM-8REzczgH0vVsPJhQzdRGNVDYA239Knlla1k6Ip5vYNHcZ5SrqyKT23DyuE5FdW87hrXiZIzvLbFujeXznXtcpqvGcVmKSH3yA70yQwzYHbNytR1uHN9xMutKXCp8nsiu0uqQy9wqXAWoKzND9IijJHKyYLuqSiq4H92y4ERiMb_l6uWXt22FGgM-6Nejolm-sWHKuAufebnHM7DXnqjm-ozORlQrk=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9135610211&itemId=3487215021&vendorItemId=71473492456&traceid=V0-153-3f70e01700b1e097&requestid=20260911145132761059132553&token=31850C%7CMIXED&pt=0&slot=10",
+          "isRocket": true,
+          "isFreeShipping": false
+        }
+      ]
+    },
+    "packing": {
+      "query": "트래블러스 초이스 압축 파우치",
+      "products": [
+        {
+          "id": "9485452567",
+          "name": "아크디 여행용 압축파우치 7종 세트",
+          "price": 23600,
+          "priceFormatted": "23,600원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/6-P2aLku1t0aTApp64oREzXDagt1CtokvWSeF6NDAVJYLVXNNKTjqYMX8UiKoHWdkOYrZ4w-yxTcPxKyfQ6hjpOpk8W7OZC6YgjcLSgbiTAG7i_9dBG_GYmu2-cdpT8imFuR99OaUXHf8JC7lzvQUIEVB2Ho-pL2avDi2TTzfvsMEFBcFF-xINML6eZVs-eW4t9ahXpyGEc8QjH4j7U1u_HZi2uXYqUTskmgMohFmDAJ7ABlvpzsE4W6YKei9oWJn9uwoEZErw2ueWHY0NVgvLhNFBWPEdr5Riyx2V35Ufc1wEsHPDTqWz20rikz1OZR5d0MGlyOQi45_sJHdJHbW5pnll9ucGXq4rZGKDM0RHnFvUJHMglnCQgiiZCr9bGHfT9DcnwTTnfcuZwt9WR0p4LK7evqbiD6myAOVwhKT4aXw_jn23m2_dvsbs3kps5Ef-kxraMwqdkpJoQJk-r2LlsZAgH12eZ42vgDG5phDZA9hie7CvmfbnN30yvqJre42fNUQELsYFEkBYErImw_EPYETEf5Hgx-eedfSCx60jC33esxatD0a5TXjT7oRZo6r7fnnCifpN4it-1bhqCYkg8n9ltR9LPlaw==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9485452567&itemId=28245857427&vendorItemId=95199330547&traceid=V0-153-6ade8edc0261130f&clickBeacon=db9b0ed0-ada4-11f1-8c98-b9238f58032e%7E3&requestid=20260911145139495161561581&token=31850C%7CMIXED&pt=1&slot=1",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "9485452567",
+          "name": "아크디 여행용 압축파우치 7종 세트",
+          "price": 23600,
+          "priceFormatted": "23,600원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/9fx6aWVgCkFeFekU9Sb46iWg-upsLjeXS5DcgS7BDw45zPIOCk4pR2aYvk5OMhWLNyfZEWpDYecvDE9-VFwF8Nji8cZiU1MWsnPqP9necPfcli-d0PWyP1F7RjPtNQLBVe7aJnTJjM9sskt5994Ki8CIYfpXxjtNXp7QKtP9p31VyD37YvSO-jDHtWacqQixo5zHgjwFB9UumI_6AP120ivtDnFLrCHPs1DDZj_P5N47cTqtOg4p7CN4nDan9LvE-LbEvCDrJpXgdnx5_mCBniMNK6HDA6sF3ksnjN4uPGCp_VWmxGXSXtHJiSkdp6l0kHEF7g1Moc6KXkiACU_10il3nszRlhL6IMbSbJz81rOYqs1_AMVBSeeZuaA8v2hYK_ojIXWe8XA3k6G8fluOFsr_QpTP7IvOJvgjv16mCRQOdOZ7fVJxH0-N6PGkMx_-Ym2LKQf81zBEkDOGaDcKuVqZ-rwvXNetsZFZnFBOHufAuc3dapKRI4fWofcUGfKKinmvlLJfiWjey09qfnJrXOt-uw9pfRseVkia4ijiBvdFpznjaKRGfh7Fml9WSqbMxeE3UKselHZ72PFX1qInpX79y0Zg5Nsy",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9485452567&itemId=28245857426&vendorItemId=95199330549&traceid=V0-153-6ade8edc0261130f&clickBeacon=db9b0ed0-ada4-11f1-a000-8e037d90ba8d%7E3&requestid=20260911145139495161561581&token=31850C%7CMIXED&pt=1&slot=2",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "9511962552",
+          "name": "랜드가우스 여행용 압축파우치 방수 캐리어 짐정리 트래블팩 25L",
+          "price": 52000,
+          "priceFormatted": "52,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/VXgRz8x8sMM4_2-JVbnG_DytuF_2VncQDOiYC2EgVXwIo3PvjynA_rhMa-iCBP2xi9m5akuP7wh6rm2nNjTpyCvtJVng1OVrRtb7y8YRJoxx0a1yqP59LGNg-ZJ-xrZUHzBjg0x5f5zro9Nia1SvAT9OXtganQt77FA6aVB3WD6Kpkq2GZXVNekMxLT58IR05G8hPDFWuxjWB05xO1stMbAKEHX1vZQNZiJvZ7g04n1_7FnApSj-UJu9W-P4-1ijLWwjjTCBNMefQcnyi_67RVR-h2c1DMjcB9Mlo9ibAlm-HAig_bBTcg7F9JaoQCCv_pm21wQMFb2McuuKSRZnESlFyi-GBk4PZUzHRPVdn552mJhxmlzNHCTRDql6Qeluj-OxDRz9r7FNUfvYBOPbVPpYfd8cJffMaqTWFvVcrOT08HZNMRAUKdYThpdwtInaY2Fr5iKXCWc7AmZnRBlKNgmRNUNg3vo0Fbp0YshANGfOfWs8Lv8bYoltqmD5kNf0LjtJU7L6suiSe_Jt079FHzx-61CmCv35UGE1DUByPHl7f06kUvZWhf7mis8fx5EzYB914eaPYWRSkiGjIUT8h1aO2iu0b9Ppzw==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9511962552&itemId=28346103055&vendorItemId=95298282922&traceid=V0-153-c7b4e6b212e2c17e&clickBeacon=db9b0ed0-ada4-11f1-b4f9-9d5fc982df21%7E3&requestid=20260911145139495161561581&token=31850C%7CMIXED&pt=1&slot=3",
+          "isRocket": false,
+          "isFreeShipping": false
+        },
+        {
+          "id": "9511962552",
+          "name": "랜드가우스 여행용 압축파우치 방수 캐리어 짐정리 트래블팩 25L",
+          "price": 46900,
+          "priceFormatted": "46,900원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/-zGeb2RzuNW7vkXL-9cQ1q9vzSOgBJaSKlfLScvobUayKsL6HFDZMvK-SFSf65i5Nn1ughbpn-9tUxiv_ebbQI7jLWzQjxXi5IulBhgBYyq0FPJ4AEvGdBuaqiuAi3lMklIAjGl4hHHSKd20BhQv4oPUN0lJ8cK8UXBRzPfkqZWZWizZAdM4qRea5NlqNJOkb8zM8e9O8t2N26AaNoM5KesZAC5F2TUBht3SNb920yclCICePWTCjODEcHstxA8p2bRKn2czFC-LJu1ao5mTPuRZXo5pDqTL6HzB731Gg1dluBJPXpcSibA9z3s6gEYtt0tJzpNniL59eRre_HTdf4ulP80ysPqfWhChuqcrVuI58_2ax20FdibKeALrrH-4TXVpGAckR__V3wZhlRSXab3i1tiMh-fAVy_Kgm0J44OZChZa1f-AsI9Q2OfPy0W3vRIhjrv6I5hfcs_Ei0bl7DBTGH2cFIRBcCVVC7NBwVgP4E4ZKezfCuKDb38_Rqu5T4E0yYt1dHhHKREDqoevhtMHAym7M6CH7IP2KQavey9FdUSX3rVlVBD1Bb8o-LVS46IRU3BMfShI0vLoFqVxR1HiOZSaTcl7bAY=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9511962552&itemId=28346103053&vendorItemId=95298282923&traceid=V0-153-c7b4e6b212e2c17e&clickBeacon=db9b0ed0-ada4-11f1-8912-c0e05ff20aae%7E3&requestid=20260911145139495161561581&token=31850C%7CMIXED&pt=1&slot=4",
+          "isRocket": false,
+          "isFreeShipping": false
+        },
+        {
+          "id": "9533525474",
+          "name": "여행용 압축 파우치 4종 세트 부피순삭 캐리어 정리 트래블 파우치",
+          "price": 14900,
+          "priceFormatted": "14,900원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/MRyBGdx9ufNquUA9McM4t-JnUF4gNt5lFVEiIQVdEVF2vthSJSft_ECLCmMAasEM4ZoYzIN7XLLqF7C_UEFblqMY07_QDxHY05tuQbY3iCRPTQtg7lbJn-O--pyqncvPsAgUuFCg8lxmeFfHDuipJJAY_1LJ_cT79njf_yJ6svuLgiZxhEqkS0H4guTMSuG4Dsncy1YU-2HqNquG_e8e3x264rWs7RONKpkV93711QO2rzXtB2c25e9frz7g7YcQucqftYlSWq6XZxb85S8aCUmwco1GeN5mniZ_0ACQCtLuf5NgQZZOqxLTWkk7JubAqFGC4zLFz1dLWxLSG5pDhAQvUgrSK6n9CwYmMIKBFbXV_fNe57EiGs09MCAlL8VEFp53ACYj627DSTGZ3KEPttEPM1g3qxcCyfWtAet1eGLzZVajAUfrOWscf6uZBy5R6YVGeqRfBkBd1h4S0F1KbLRlTTkryIMyfGwc87sKOC90rjA6EZvuBcCfVBI8xRixRxuIDRMd5v9PpYFnvwCDuBv57nBvpdRFCR23_enSNci577_aeQFbqV76h_VfCEBnXkgVaD-qxQLgKu_64Hgyj-fvpTVMMAH45D0=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9533525474&itemId=28432680937&vendorItemId=95383543390&traceid=V0-153-226d84e21e5b9c2c&clickBeacon=db9b0ed0-ada4-11f1-a50d-72e327cce871%7E3&requestid=20260911145139495161561581&token=31850C%7CMIXED&pt=1&slot=5",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "8130701492",
+          "name": "깔끔정리 여행용 파우치 8종 1세트",
+          "price": 14900,
+          "priceFormatted": "14,900원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/cPx4r7vAWd4SCGuhcGSBkrerHqne1IkrfG7DkKXK4uIj_VHZbp3mAhboeh2oBAMTVrNKM6b3vTkCjLMY6WneZGprPb8FY39DZHtGv-pmJWka6zLqKl3rivE6yIGGB3md6bmOwLymp28EmlgN0-eYXdFYgrfEsOw20AEf4MKiNyIWQkHlMGP7-ne4uZKwJv4JaJ0DkV0UCnmLH1LTy0UMf57wTFHLJws-2txrIIz1wQ7qvEUJt4Cbe8VoMCWgX5h4hPrEIcEXaYL3zrYhV8WIaG4bI59OVjfZW98pXvtU8Iy_cyG0GKHMwygwhUfe_CM65QO_actSchzs_Dz4ccaMsZA-zkVGkuAPE2yljNJKUuWahoF-Qng28adMjFn6E6EpHt21c-Ld20j6DNSGfBlq5mwotX-IQ4wk9_IxL47O73HoFSyh3sbzF7O8cAFznX2hrc8AeC2nVnzDofc0UULErKSZZHpsUorhuJ4aDeennjKRbW21kDpgj54TqdXSB-St2XaP5YWNx0T15YyyrUk50LAFXxH8zFxMgfwfl3s5goY4tfwoXhVp_k8Zr1Xhkyyi9a-dIneos_tivT8rh6hsikPxt_KI2sW3z4tvY52WM-yNJq-7",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=8130701492&itemId=20461205406&vendorItemId=87540884370&traceid=V0-153-8586e8ccc0cda4e5&requestid=20260911145139495161561581&token=31850C%7CMIXED&pt=0&slot=6",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "8000165409",
+          "name": "글램리즈 여행용 캐리어 정리 파우치 9종 세트",
+          "price": 16920,
+          "priceFormatted": "16,920원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/yIVaYU23zv92hk2KyMZ-wpy1fhlvT0jH5cI9leUfKZWZVUq5KjRdlGSonM5oYlRxdj8pTy_-qfxNUs8-eC6qWEqNUXaoy_w0GlU4aQ5VWoJfX_qLfculyhTZarS932Olz0_JKtx_W80ZPK4pSdAVXSMxDHp_n2bE9YbHDNcbWDYmJ_sTpgXm6-tVR1qjaiDDD8QOWHAGt-4qc-FCxonyCLLQFtnmx2Re9ys4sqEwhyoDnA_bey7nHv_RgrACizZdr_pJ1oryHv51uuzjzlmY0HIt4tivDhaxkhro3V8_qVZ9S6A3wmiNzvWYyaaqMeGRAeJnDRfBEZyBvGIskgjxILhzZZ7fjmr9P6cC-ORungAXGDBjJFL3b3qfH13jfFG9ZQeUP9tWyLLetxp8E1ygcVFFyyTNhYTyRw2fg01YdDiNQIXtj_Vy3GR3lGAgM_c6YsfVWFWfLIRXrGDkF-blyGBBPtkaM3aSD0rEk80bANWno5eKtl8xKNqgI7Ba8-hYXGhii6XuChTJLYh9s2h2_3JIyU3AyPuwAQiTiAklBLLhco_fJuNVqsdwDqNpb6nFkTW4p3_fOc3bCxpP1sKlhIG_Q1o5wts0tiSS3xpJvgZIOpWhxQ==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=8000165409&itemId=22276142540&vendorItemId=89323115206&traceid=V0-153-79300c16f961c9a9&requestid=20260911145139495161561581&token=31850C%7CMIXED&pt=0&slot=7",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "7986694501",
+          "name": "코지스 여행용 파우치 휴대용 8종 세트",
+          "price": 15800,
+          "priceFormatted": "15,800원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/_PF0cufxTMJDEUSx_GHT0MelEYgaQfLHbto1eiqGFY7PONA4vGz5sL9iWnGLG_09aRkOFv3Ag3C46ci-2ExXWNW_Bm-ffgW4SzyzCPfae8knH2KDfPdcRbjBetBBzTyOwtmXAFikDtTaOgnRt3L8ehc3yoF6mNlIzCPyHx8awylIICwHQvhPni-5awXuUaz6UI-6NwdY7Uj-y1iOFevnhIpRwoTb651FveU0nBpJCjLgTs7DFQzbO4AkaSWBsRH1gm3HlUOz_umnLL9Ra_5dvg6TCTRh2R5RLoYilfmsLfne2kDDYn3zjlNTJb-m1oYnylRxIv2XDC1v8e28NYIJ7yYr1Ny8w9dllPcTRlCagaFdZKHrBdRYMmbkfXpbrxQHsnUYAU9exJVv0FoUhgdXaifL0XLdxksavoqWUig2oiwuYP_tx04PzGXcLM-EIhcXGp2V-OxjA5Yp1VUVfuzcs-3Dz6TqjaeXquMp3cTkZ2sMNGPEh6QpeGwAafxyokf-LpJO6PH_OykZ6FuaKG2OxI3St-wVrsP9C47R7lEiUNjK5KtAznc5QV13ugwQeg9y9gxUyRf6Xen3QEeFk0-kN0795rcjhwtB9zI0pxKfY-qpRnFQ",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=7986694501&itemId=22186672794&vendorItemId=89471504127&traceid=V0-153-c9cb52a002d2aaba&requestid=20260911145139495161561581&token=31850C%7CMIXED&pt=0&slot=8",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "8609039908",
+          "name": "나쥬랑 부피순삭 여행용 압축 파우치 4종",
+          "price": 8900,
+          "priceFormatted": "8,900원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/gbAyu_EufX74L0oagVdmUVZ8WA5CUQYhJY4fFK4T0nZNCF56rfabURxVEQs4PZvA5w6da4OYgBtd6O7G5xS27JbcOcu7Lva5bsrLATSRcVGIB55xjre8ZYffpOhpHrmv-ZQTaUvEFvp_r3WaL_2ywaT0HclM2-rDzLaXk1lQloCzB-k4JZ3etLKxLVGfA22Li6YRPPuKFYmDY4ItFCxtWHcyXKv3ARxlZZ6zmUe2KPrE47I-ZnyebECqL3h1Hvdt3izuZYQ4r_BcikNfwwwyeON-fZEIPB0y9QHcmaMMMIPZ__5T9wrqRznvjiL3SAPav-inrOqmBV7byshXztI7IV0MF0H14D3CPRU3xSAL4Sb8qxlxh6xI4okxHXioFPlFL677B7MFIpKcFdZzrOF-Pagn46Rnk1XTOOh5ZUTvpYLq6enD8cGGOGgZn_xbqkn-UhnfB-ikKoJeG-R4TcVI6UNJPuAR1_EEX2RWu56vq3fgiXn9vS1-keyNdd8vFW-oOYlxYV7c51WFL4w1x3nkwKAO5yXcb7thyrMdAe7sWLMdR74kXWAXuNSol7BncZJUVCwdW6mAyrsgLwQIHDfAzbXGT0nAM8xnX8BVhW8RxJher7aTf0JKx1Yv7UiDsqNztAjQQGZ2gSN9TcikIvQmrppHsdtl",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=8609039908&itemId=24968094346&vendorItemId=95644559123&traceid=V0-153-3e5039c5e6ca2866&requestid=20260911145139495161561581&token=31850C%7CMIXED&pt=0&slot=9",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "8885080762",
+          "name": "랑고 올인원 여행용 패턴 파우치 10종 8종 세트",
+          "price": 23710,
+          "priceFormatted": "23,710원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/GCXKSLRJiJ-EvtihGJpkDw7Ul8yzMB6rlfhkuAnjBXRIzMsi9YwfMGxfmCgVciqeIMupa24rzuTB1Px8uhvpK0t65m12onO53FRdBtrr9AP3VifBmH7b10g76PxR71G2H1PdQL1hc5CSmk0cscJdOxnG73Vy8J6ZnA1xITZ8PT4rS7I2GkqYtWJc3iA5J8uromyWPYPyeBlPuUsFd8O4PabIlyNsJMcUfcG-EvV3SrLo1BzBJ1qdm1GE0oXyGNbW_KpknO_H-oHmklX8631pG2nanHQ-g1LHy5hazgb034hAo5s8vxuKB6IGibjSRgfBPCyHYKT5Cls0xxRvO_J-Tz2NMCqzITi0ozl8C_Zb10o9WibpwGrlCIBnc292jEHspyktzHU4z2WRFlV4smMes_GZ5wB7ol0Pzfga0YTmPypKgVwODBkd0v_NiSYJTjb_lYguQzIpSmzOL3NlxcJroQBSkgqfiBtj-tqh_y7wuKk2ltcs9rPGnOMlnF4ypCwYsCu9rCy9q_Oom2UQwi31HdCjGC-GjvNGz_eG1HF7u6R7Kx2A_E0wglO5XAJvKChMGu26x_RdpG9bEOO12gDPwJdbh6cBQWQG4gzBnQasR_o-DMtxXA==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=8885080762&itemId=25935874629&vendorItemId=92919225164&traceid=V0-153-1e60bccdc89c84cd&requestid=20260911145139495161561581&token=31850C%7CMIXED&pt=0&slot=10",
+          "isRocket": true,
+          "isFreeShipping": false
+        }
+      ]
+    },
+    "nespresso": {
+      "query": "네스프레소 버츄오 팝",
+      "products": [
+        {
+          "id": "9176123775",
+          "name": "네스프레소 버츄오 팝 플러스 캡슐머신 코스트코, 블랙, VetuoPOP+",
+          "price": 172900,
+          "priceFormatted": "172,900원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/iGyQb4NawF-NtbveiMqqvhK7a5ajbEr-HncFgN5hy69JNsSpVP57P_wpCz8-GIkmIyNt4-nS5JDBF-JM6filtYS25xoU_6CW8tPw4MAQxOCmE9l0QWXS9JBnr9zpjc2HsxWdtOw4qxJlwwKh36a70q1L20GgAk36e42Vdm25vHMCTgsxXCO5DklK7McRvYEomzdDSBgqvUV1rTptaHDwVbWrsTISkZSKfwm_kRoSuTEsRLrtB8DRyR_IqdwWRV4yyG1Ix201gMfu5vEGjPebG78P3paUEwtwN1OMeJ6ZF4eOI_2cC7i0CYWAUHGMp1sgPkQ-3MtCvQfzFxEwXd9mHrO1MNb-gg0hPMhiHDUfabI2NveQo74LVIvS2jiAirjvszOiF5ADOubOXO_NrCxBJue0pm5T-ef_w7BdcvC_iMsFiEcAXKEOZN_Q-fzGde4RCWXAoYHhB75DCNZ8Eh8geZVt2qJGH3sppiR8kika1YUgowSk-GzYOPXrcQw56IeKYZwAFZHx662dZ6dlaWHDL93fBTCIukJsx9CndBb7Rz8=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9176123775&itemId=27052523865&vendorItemId=95530080340&traceid=V0-153-897abafd890afbb7&clickBeacon=dfa6d310-ada4-11f1-8b0e-58262b01177e%7E3&requestid=20260911145146299319284357&token=31850C%7CMIXED&pt=1&slot=1",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "9192201154",
+          "name": "네스프레소 버츄오 캡슐 에스프레소 3종 (돌체,키아로,스쿠로) 1세트, 10g, 3박스, 10개입",
+          "price": 38890,
+          "priceFormatted": "38,890원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/R5Jhmwvnra2whNYDR7kolokU7lQJQgjblKL3tktMKAyNPkpwCHMCjiRpPpClHLQFJy4dpVRnqGmkehupjktkjyosVEcX_1pLqeV7bAqIMTuORUmH5ghPv7odWU7Msc7JTFTkx-NvbGJXXzmEim86dy3cEEl0gLREs66-_UBEMMjfz0SPuc8rLAD2_lF_9Np_uEjK3hCTSKHU6WhJamDP3-rPwQZcMqFBrOANvVW6ByUKCs7ypmm6cmyDeD_2qLfV7tda7aYsa5uxjnkw2vufUHpeWc28DTJ0715tBJukbPkx7cdG-PLsUtxndvBryPJQE24r0yp4_OSDZYBSUsY-jjzyDlblQIfFkYtWzVJREjbnzjd9h1Rcd_CR1_P2Jd2JKHZiisjIAlwT48tR-FCKQfYujK5N1gVZCl7p9dAeqAfKOS4-EEs4UAKuTcmY1QYS50kQ_1qX8emom4Aa_9SLhgietn7dR6xo07d2lH2F2DUs8ZG2HqeGHXDkS8-folWGGC2LJM-_vlqeedeo4d0x3Hp2I1ysH8jFTx2wah0emlk=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9192201154&itemId=28085983887&vendorItemId=94108405291&traceid=V0-153-dc8d6e5836857445&clickBeacon=dfa6d310-ada4-11f1-a33f-72ca7c763a9f%7E3&requestid=20260911145146299319284357&token=31850C%7CMIXED&pt=1&slot=2",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "7573588742",
+          "name": "네스프레소 버츄오 New신제품 캡슐커피 달콤한 과일향 엘살바도르, 3개, 10개입, 230ml",
+          "price": 45880,
+          "priceFormatted": "45,880원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/JdBKSOMeM09Nm6H5JRtr3OOR4IKUQ22s7Aqle_b24FwFpp8LLGDI6IG6RGrzkIGhcIk7PnhsfwIrY2c9RPv-tJeY58YO9mJqZRBYtH1__5U8IYABxmjtiTHUMoWxjBm9ak47yKgGW8Dq7VApQ92n5YVb47S92NwwaScx4KyvPLX8x9iilDENxpq_GXAKxG1m8zkVf69KVcJrkYf03RraWjfq8FICuzYAsuUGvUoNVL4f6Tv8Mx7w9aC1fJ9tJfT0KtnsCfqIDhHPUpRoRZ2JZ4qd2DhayxHwOHrs53iK9LZpwM9MMnb9QJJkViZTu0RIBUOtTSX0T6jT5sib20Bt_UWH2xkkcF6eFhWW2avXqI0D3HaBZlhntJiQzd2XXFJCjSdnL8IT1ZUwru4oIEQ2SpiKknvsGJWkRMujjScKdKa2AJCL1xX_yYxA2qjJeahfVC4879eqkur7JC7M-aqk4hoGY0thI1QD5qQgZVSqa7yI2BaeLbhF2UzuTwrGGkbV22vXNc6N0BdMX4D3KSWU7IcktypJ9E4LGr_IeCga",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=7573588742&itemId=27180806808&vendorItemId=94148403601&traceid=V0-153-e4ce27068d4b457d&clickBeacon=dfa6d310-ada4-11f1-8985-ea8f5d5720d1%7E3&requestid=20260911145146299319284357&token=31850C%7CMIXED&pt=1&slot=3",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "9236772725",
+          "name": "네스프레소 버츄오 캡슐커피 베스트 머그 셋트, 4박스, 12.5g, 10개입",
+          "price": 54890,
+          "priceFormatted": "54,890원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/rMNfC9u4WpurzUzcrNqbj9527fOYxmfXEZj2bIwOoWevUVU3WdRbMVx9CuebHH3c7BNQwcf-v3hwtMbF0xth736wTYYCTbSdq2asQc-w6FgVBw5QGjp16cyh2YU0amxdWCmU5rphKACB2Tvx8mM1CSde3sPVRAOKtnVfBbYqfVpaajJi71qrt6CCvNHZ_0fPe3OLeXVzcWqvd0tmtIvKQePyBnZvb4tKSV2KtobyUc0-BA_G_WVrusLKmmx49Q7Luoo62FuM2vZHf29F9VS54VHGsdVD0R7Q1biYEQ18Bsp__K-PFF1WAQdZ7DRkaOcXW0h34MIR54uQWHDKaXRiEN4wAjrrlD3Sb1ylZJ9LIbL88swsm8ovczweVR2nwhRD8MztscQYdM4CHkhjenLgmhEXw6yzaMgk-AKaeklWmvORy-WG7Kl6DCTkfVO8nMAypMLEwUG_llY9LIiQotC9Mptahwf4lGz67CNtXhPInI0BbOjiaWbLK4WhjBFRvqbSHJjtIeYrI9o908WQg5pNVBqV9RlglCGyFky4qvcq",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9236772725&itemId=28755796390&vendorItemId=95503742923&traceid=V0-153-1b12d8ec2019df21&clickBeacon=dfa6d310-ada4-11f1-a82e-3579c74948fe%7E3&requestid=20260911145146299319284357&token=31850C%7CMIXED&pt=1&slot=4",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "7143653562",
+          "name": "네스프레소 버츄오 이니지오 캡슐커피, 10g, 10개입, 10박스",
+          "price": 114340,
+          "priceFormatted": "114,340원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/wIO6rbx8rSxGOXY9wKwTEE0hRnDqBAIfAKjbeN3ezUKCi26fTEqoQvy2InfWCzKTo-EvwqgwKjTkMEeB8BGwMaKdCuYmlwNftKE-9VYuhYk4LPvHs2P2-iJ-wasFIr4HQi7dJ73y2lCa0GEch0eguNzo04wEGZkrty8fGnL1MalcYnrGWs7omg-I3lX8PkGNxQGegbLwL5_u-IL706w_ADDr-TbuCxCzxUwN27FhowOdvZyl5zusBC_neFZiFUmRKAwiamy-nKCXzWLRcTdowIpf3WOJIY2H9YsJuPq0iHF5QvQokHDKn5vsut1qXh7NuwfC8MglzSSULTUntWZRiuCFOOT7vzItHqn9hZ8D4l-bWfvltXtb_roebHG6VZwH5PP1EC_vcicyLMA9eHizDEvY8pIuVj2ulZVO2rgmLtIZaCOTslRZ-iUpgA9VMJzKnvZKcVpsmAC-x7ViV7YsKJzQhfaTcI5XYCOX8Cpe0tDi5kUJehH8dARsZpEfs6A8ku4JKa6Bbl5It5lftsmt6fu7FJKyId4tUlLyryk3",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=7143653562&itemId=28144631092&vendorItemId=94147419157&traceid=V0-153-7b19857e09e42b8f&clickBeacon=dfa6d310-ada4-11f1-9fd9-e3985fecf9df%7E3&requestid=20260911145146299319284357&token=31850C%7CMIXED&pt=1&slot=5",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "9708551484",
+          "name": "[공식판매처] 네스프레소  버츄오 팝 GCV2 에스프레소 캡슐커피머신 코코넛 화이트+레몬즙 패키지",
+          "price": 82000,
+          "priceFormatted": "82,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/7MKKuM_JMmGRErJL7JLzfn5CucMRNgiiQm0H8HabQchyvygaTwKA4-OEpmrdX00J0cn8VpZRSoK_kWci85Q_XLtXeY-b5Epu4IAh5DA4Jl7X2M6S5Qg0I5T1yW0zbNaRlBxn14ahVgK1OvR2oTpJQtBvFAgfpyUaPGB4CGk4BR81IdqVEFM5VXL93u4Pza8Rmutd3FPigK6Hfbb1DZfdVc_YF64AzT6nBH4_uSVFnTVEZVHNPGTES_TomNbo_y1KjBB6Y-ZVUseM0KdW9m3vRwwexngGwqYk_OilxUQPYiH8TBONGPyP5wmpKbzMAoESigXNMwdrslZDtYn6CUIYkCVdoGeUtB9GFRu026x8OCgyL0db9nOjPtWmVHOSQf6a_yD-A1PPySYrUFlmPb1bN0e4dgMy2NNxTXb-0wTO-FIC4NgQV3BPtxwd9htzOqU4L-EU7uc9GL-EHSyCo7rBY4q8Xz5_-js4LgL__vOp9szG35JxyxQMmkGUav4qwaapV-QJ_MVDaNHIUn84dKlz0WihNkL0U1DrGhDHedGbJTQoY3owaFuh7fg=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9708551484&itemId=29046405345&vendorItemId=85390118963&traceid=V0-153-23dd9204e7f178f0&requestid=20260911145146299319284357&token=31850C%7CMIXED&pt=0&slot=6",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "9708552968",
+          "name": "[공식판매처] 네스프레소  버츄오 팝 GDV2 에스프레소 캡슐커피머신 블랙+레몬즙 패키지",
+          "price": 89000,
+          "priceFormatted": "89,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/OHgtVDlpVe457x1lOGGDWxY02odB84uogti58VnBnSuA5PdmAcrop-81dfoxHjYsM-VcWikoq19caOpe43f_VbaNOqXm0wo-KuYl0zJNcEtByqxWmXvonLZH-LQejSy9ZDUW46v9E6j08oJ_zpp0uRMb7KJppQdhi_x8zj-jorv8W_-siUqF0xfxuX-Q-HIUFxwgXQTSYma8tIWbxuzuDx8-4l24O-Ptj2qK-Ne8qCmxPvnv01eGzq_oT1q7bkMWazGr9SGoeuIs3J1XumG8yZ0tQmd5J0ZsApuw91i5UM-nVvFXwPIiOzpD9fOlvZkHVldQ1eoLWe4sdL5cq71st5GZtloQzZMOy43jnzdW7JK3wQXmIEdnDara9McXJ3Bir2tWvoDA2Oeeakcgj53PSH9xOn-hG0Tzg-FaRZP_xSTeOO20MNuaEhPW_sK7HHifELMbTdvDCfIwxNNL2WNLWbEOhuEo1yq7ZJrS0gdPg_i9vFXfTaowjzRWXkYsT4dIe5zPo1VLbp3ZcrJbpdq-10WLJzRsxIvbJZtRmrm5nUuuTVAWdmv5-qM=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9708552968&itemId=29046410187&vendorItemId=85390115816&traceid=V0-153-0ff121697fb63b68&requestid=20260911145146299319284357&token=31850C%7CMIXED&pt=0&slot=7",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "9232845062",
+          "name": "네스프레소 버츄오 팝+ 커피머신",
+          "price": 170900,
+          "priceFormatted": "170,900원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/jET7C-Kb4-37vIMhjOz9Nio4n2h1HKCOIYD2Sgclg2F_YGkfbF4MpSRpoS8tjQyX6yJK9-H2a3uimyFMhzKQeUL5lfRfMYWVhas3WkjJ3iyLmJ6gzGl1inlTA-Cw8O1LntIbaHJXETSMM3X__9fjqEylFy0mwF9PI4Wbugl-ierkF0ORrJXEMSW8_6NYjwmJ79CnzgAnQ5q5kZJfq_09SACkp2lqo5aU_cr_mboi5H4QxvlRtrVQ73c7fdwJO6-b8D5c1smqWY7Sg9TC0Iodu7l70H99966ysWaCUNc-k-qkYkVZVzOtpIVuG4rBj6AGWw5WbidTNSTcyt8VUiQJ5aUFEU7DE175dPK90Z7cPdFT9chLd0IDus46Ul0XYGqzibLQ4gOcAYrPsZ4oAALWbNMfPqttWbm0ZevZ7i_akYLjs8M3HdTHMDLfaXGB9xlNnDHfIp7YbGELRrzFYuKEsid0Y80SDecqjGzdHq-nT8UdOye_Sti_hwZ-tCmWjzXzuXWMd8CEWoEpNB7xp7DnCFXG0sodU-nsfFd47E6_mbCQgvyEfKubTNqh",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9232845062&itemId=27293939554&vendorItemId=96013577781&traceid=V0-153-366fa0f64c345480&requestid=20260911145146299319284357&token=31850C%7CMIXED&pt=0&slot=8",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "9232877864",
+          "name": "네스프레소 버츄오 팝 플러스 커피머신",
+          "price": 219000,
+          "priceFormatted": "219,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/09hlPj4d4QHEm_rP0-R2JoE3MMSLVljTXr9IJ_SZqrOnLS7-bIs9FeNzl3S3vCuXwzX47Afec-MrOvuvQ1xrMAZoqojHS-Zw0tKfNvf1UTQnM0iAygobhipk_RP43S9ZMtMV1cmEOAlj6py5TyWqx0vJHXJ8Yikz4tF-8Ut56zjutsDk1IFQ_A_AThdoRAn-nM3-auZJFA95I_rzDmyEai7fPy1RkAi3cHWMT-_4UphnU8JlUR4XnYakBdN-x6Eq7fTvbGqghvfopvA2hIChUd4BZJ_2pXMw0svKnqVmb0ZQccOXD7P4UWqvX4OLF6cS2pkXnh_sWAkCbf3dzJMhH1dkDDfvBAHLy6rSCqrU90EAciye25OY4Jj5EowzC5S1rPWohs3JYADQTpVwF_U31faHSejO55plMwsP-7fJEhd3HQwwhrr-T1rfJMTPJuc2rEbUIZ7oekeuAUl5nA26hE8B6CSDXB7mK-tzgSmXCCwJLDxU_rPZxjyoRuZMc7cBmogU4mutoQpmhtZIWNY6_7tMKhyn99XnBIrB7kDm9KVgw7GTYBi2luw=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9232877864&itemId=27857452133&vendorItemId=94968828067&traceid=V0-153-fd2ed9256dcb37a0&requestid=20260911145146299319284357&token=31850C%7CMIXED&pt=0&slot=9",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "9232877864",
+          "name": "네스프레소 버츄오 팝 플러스 커피머신",
+          "price": 157500,
+          "priceFormatted": "157,500원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/TJ96vMdt7dwPTEDmTJ-huoDkCwQSADFWm-xBuVOg_Zc_E3Z2KXy7ezAL13Lbq2AQL2but8SJhhaFXbW3xxLJCv6K2z3HEXLYI9PB1QRa6eJ_MH5_KyVVh5x5YThuvN9pGBb-_GruG71LkTn3hLOyZXp9Zoza4j-_ajJnmBDqVVY0cPJNtidBwwB-lj2Pgt2jhdeOANSJndHYnM0W1W50VeZON6s2BDM55IZiZnHVDanlcTFVdC7AXeZ9BORez7EU5bkea8Q2rLyeR1QTsgdOvGXCyUOXwnoCkhbqFijlarYT_Kg_lZkR6STx0yTw3znRDKOIgRxCZUDaCfA4Y56TtcJJN3n723KMIOnVs3__0-OBP44bmNXnMIODH0gcYrSr182Bir5WKPOUIw5Wv6hMAtcK2WwyCEtGTmxe-X9pMWT4bGzdOwmWgbHi16sqVAzsx9GXZAAHD11Iy-kYlOPzN_KShQwHGP3rqEE-Adg65yorNYgEm_Auc9vU0TF-gJidN5M3deII3cN-ZxMTtwJq1z2cJeI7d35RqruBdUUFP6oCvoucrqRKB07y",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9232877864&itemId=27856558644&vendorItemId=95851436042&traceid=V0-153-fd2ed9256dcb37a0&requestid=20260911145146299319284357&token=31850C%7CMIXED&pt=0&slot=10",
+          "isRocket": false,
+          "isFreeShipping": true
+        }
+      ]
+    },
+    "marshall": {
+      "query": "마샬 엠버튼 2",
+      "products": [
+        {
+          "id": "8764230988",
+          "name": "마샬 엠버튼2 블랙 화이트 Marshall Emberton II 블루투스 스피커, Cream 크림, 1개",
+          "price": 239000,
+          "priceFormatted": "239,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/_MkTo6iklS19fC92_MiKpOL0hqlBBsTl60NgH0gEf2Qj6-H0R7ZZMxvPJWm5VoQKUcETolBsMQpXYrFYj7XP-IrtA0x0mWkisGZLyvt-Zl-buAEKvzT3EQn9isMf3VV3lFgEjaGYOd6dhOhkM76ToYqqjE7GEDnt02GVgeboXA8nV54PmbuGN_4SR6fdB2ren49lWSPPXpyE5kgJ6NQFhe5fTUQLY8XBNgQisPnKP8tChbp-kcDL-4FeXk4OT2HwhFMmO_dbuSWax9V_miHwNBuOz-CBZM0V33Ra5jIMXM0FekJMphy8jJjGc5MsGKsyttg1BiI5hy0CaorpFVgw0fDhrkK6Y-2CUW-dFnGRQ2SCCNABxOpF7yiGJPwltT3d-WNEQfMwAOUcT4y6o_ls2iV7mhBKTY5PWmNHlWq7J6X5A0VEWx-7a-iPdsH1Gob-AEPYOuo7CGBMjb4Q51-_GcIM-L5KA4v7broRmvF5F0EYn3-aWyi5BYl5CVZ5lWGU3oa8T3TDYAdb2YU4fH8_NdyLMSQh9D2OEVxVKqwU",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=8764230988&itemId=25486746804&vendorItemId=95677583584&traceid=V0-153-f7d67752278a3dee&clickBeacon=e3acf200-ada4-11f1-bd24-02fb3c61aa5e%7E3&requestid=20260911145153023211410907&token=31850C%7CMIXED&pt=1&slot=1",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "8955406650",
+          "name": "브리츠 플러스 블루투스 스피커, BZ-GBUTTON, 베이지",
+          "price": 117750,
+          "priceFormatted": "117,750원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/LjgX8SMZMwTUWrDoLmkokzlAxh8rnIpWGtMGfux1hdTQFeftt-hGXjXgI5CPpw3DkUFjuIUtlj9188mEJ5SPBNk4NvF0E7JYAFcvVJ13sxtYtRsLYNJJm2ZOAuLdx6YLTrsJ_SqwBhI9OFan2Qordcke3Pv5AkB7Yg5BT0Rcdr-vL68FYENDQxD0iaPsy5b83Y1qCS64N6pTzPBhQMNyQoZaH07E1GtrJV6B6eadc6OQGXxaW0NGZgAZCiMmSHhcYDb9YLXTWmsJnh8oub6fcUQ-o5L6t0isks3jkY6vm7cwdE4c_BtJ_8CLscXJUHpqy39ReY5Roz-VaYaNz53n7ppDtO8tZef_-ghU5zY_TWmz9xTnsjU4_gp1rADCz2B22fzFvr2ubsXrguwcftuFwDccwTiGiumpPYG-gMku7olDH0S0V1frf-4XkNk4teJq2kykcnqE7hSc508SQzZF8FUJFy8bXBUBkFt3-_CS3nWZgd17qklbp_v_SaLcM8uWOX0nDXuYxKU9r6iU8iZt",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=8955406650&itemId=26199245228&vendorItemId=93178493533&traceid=V0-153-5ddaed727200f8bd&clickBeacon=e3acf200-ada4-11f1-a259-757adfcc71d9%7E3&requestid=20260911145153023211410907&token=31850C%7CMIXED&pt=1&slot=2",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "8955406650",
+          "name": "브리츠 플러스 블루투스 스피커, BZ-GBUTTON, 브라운",
+          "price": 117750,
+          "priceFormatted": "117,750원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/KgUTcaOf21BZoNnCKlNNJdIKQc3CW1POTclEYs0o_UXU6Z6uMYtHA0KR_p7Cf_fmxfPRiYJe3Ak3wZM6nRq3meFA5U1BWX1hCkadUJYlKKb1Xd8SROXdBO7Hw1CZw0vSnG1n6adGCFm7cNKTiuReQgUQ6vxT5BpGxfM-3rSKwuN9fVf4b55V3-eh8pOWQcL8KMIWSqotKIRqCsOdQVOKQ0rpS-PNvS5nRifsr0efTA7iIqj4I89F7i1NAExnjQJEViqnCFSrr_sImowcfk2KhqhIJqvPK_Ou68M_se47kEJeNycQHw62zTk0sLALUs1t-P8zL_p5O-GVGNWwd7Of4VYDH5gRs9CT13g4L_NbNY4fwSwKpKBSK0iP4_7uT4ZyOfPF61swURNKXO3oUAh6SI8gPUBMaqTM5d8V73q6cQrlXXSqNVh46A4L8qUFHBBQSagQinSYZ1vOZfyg_sOTM3s8jgjVBnFZxXFmH96ziWNdTX9CyidyOh-h_63fyaIUtQKX2gNQp0qxnNSbOZg=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=8955406650&itemId=27583715953&vendorItemId=94547365948&traceid=V0-153-5ddaed727200f8bd&clickBeacon=e3acf200-ada4-11f1-8139-9131cad7e0e0%7E3&requestid=20260911145153023211410907&token=31850C%7CMIXED&pt=1&slot=3",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "8631405680",
+          "name": "브리츠 엔틱 스테레오 무선 블루투스 스피커, BZ-TX11, 화이트",
+          "price": 73030,
+          "priceFormatted": "73,030원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/uCYwagYWGSO6eZm_uGTFBVZBY8EAjR8Jcoz56jsCj60eA8eVrhHfUNm7LOH5_3IQ-pa7MSkkKqjxT-s_ySntlU5iCre7oHtbDsAgcihhUtUO7FxiPohzvZ8d5h8bz9yZUYGjgGwUyW7gAbfpIOqSfksSHyIVjRTN-vl5DQvf_BOPFaIUhoI0O5PV9XX_tMm1hxTeWiXsFepm1jqUiFqQebU8L-rbDQM4wcelagWLhzaWBaN8iCdouz_YB7dF68Gd8OFW3PysmMtmXVdCZQ5VPHSooPwVGJpkJmSeCBehZxMsGP3kuyiugCXbf0bynU4fyNvk6PZfAC5K_5jalQJ57Zzv6bxhU6ZQg7Cn98iNkS31bOZBOCSYP0_A2_C8aTgqEbU__oi3zSb8jPmRl7dg0sHdAvm3cjT0BgTjn3IY0QmnWnWICKmck9sRwu6qjN129EBdVKi4wq0gM0P3YuD-PMhbj9dM5evxcOEL9NmX1nmvh_PUi9JvoSg2KbnhgMu0hQnUgMVpEs0l1kfMSZI=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=8631405680&itemId=25041134251&vendorItemId=92220234006&traceid=V0-153-8dd69de670a748f7&clickBeacon=e3acf200-ada4-11f1-9cef-533a69c93e60%7E3&requestid=20260911145153023211410907&token=31850C%7CMIXED&pt=1&slot=4",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "8764230988",
+          "name": "마샬 엠버튼2 블랙 화이트 Marshall Emberton II 블루투스 스피커",
+          "price": 205000,
+          "priceFormatted": "205,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/883D21k2U1RLMJrO86yf_myy2-aadXXvk3_RgUaOGlTQh1IO8etwZq_peaUoyjIhyeHhirj8fZ3IOWuj2EQsEERWDwyNvNx_ujioZaELg75asOcYVr9ozg42ghUozw4fo5NBk-5FQca8j0WFIr4ftYTYFOw8wiY6XgR4xmgUwsuhXlmEtUaxifpsH-Wd0ux065-f_WzQ6K4Ix9AQrE1aone2ueju8SIL6GiWX-PzcqBMWjCGDRiPWXVUT7mgNp6DhuaOCm5CPbYLjIZe53Jxng0yoT_gaUexnuBHpxdXNx6ktianxdsm3Fy8DFDpcK4Qwq9JGevuQi-E3exbVm2jlbARsnEkwPnFkcenTilhFcVnG-ULBD7-K0BLN1-0_tbAy_rZQKvog1HFn3tCQa1ShkKe2sMKF3yLCp_bztWMERQdXW5b4deFf-ysiMD3QppVbakWrs3A9dVfGsfOYgR-_tum96Wtq3jAlJUhv8soRiXveNaOY13XZrl5mWcHK-TRBIYOFfnOnrjBzrEX3rfPD1OMto0ErypdDlG3EzIsYEwQzwvYW1FD",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=8764230988&itemId=25486746804&vendorItemId=93383518168&traceid=V0-153-f7d67752278a3dee&requestid=20260911145153023211410907&token=31850C%7CMIXED&pt=0&slot=5",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "8764230988",
+          "name": "마샬 엠버튼2 블랙 화이트 Marshall Emberton II 블루투스 스피커",
+          "price": 205000,
+          "priceFormatted": "205,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/53DsbeyJUr0PvjoV56tdlzD4OyFG0najJXaMe45ISlM7_NR8RfvwnkvrON54hfqG_4MT9DsV--2fgXhoE6KPVotpQYqPb66ata4n_WBYcYIB9UkmcPLvb65BxCnxQQ7l2MjLONcSOegz6AIzmyzTR4UN2w2eo7q6Dj8Lrd53M-_ny7_GpjEV5LM472Y5brSQ6B4mkBSs9f05JfA_2_w17Qhjtsiav6xYV0qtiQtTeNDDRBwClDb3Ljnoxc-Z-pAZ4Vhh6O0NqS-SFHul22O084hzH_I118o9Vw_rOI0Iw1Mf3dlcSL1o_WsU341X0F6LGMIQjpURiMQF35rphn9kO1K2bmaBHdfgj5_yeDgxvX_QujO10CHs6aYipkGDDC9Rpj85cLOoPsoLKo-DUAi1iigNbANN3eyeIsw06-K5TpiL-qOBbqEJ7kJD17QXAb6SWDTW0lq37tVtznFCVEWrTZU9Rh1oX1XMU5DCRRgqjIWeHSe-Ar5wplFl1wYhofz9eS4LnouRQLRkMYkW45cGmhyiCDGqFZVOUlJRIccXR47fZmmET5TH6nPceIdfBCAEkBlHaDhD_Fm-pXKD2AOUAuXmkhyJgtNZmkhJgQ==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=8764230988&itemId=25486746802&vendorItemId=93383518182&traceid=V0-153-f7d67752278a3dee&requestid=20260911145153023211410907&token=31850C%7CMIXED&pt=0&slot=6",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "9225565449",
+          "name": "마샬 엠버튼3 블루투스 스피커",
+          "price": 273770,
+          "priceFormatted": "273,770원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/ToK-63gBaoVVGey-Tj-xxBAOySqbKdeAJ0YsufqoOXfF718VNk3DVHlWiKDr4r-qXhhyjCEjbbzf493KuSaHfxk5vLWiigx1OLTSmNwDs6nxUJmicaB41AJK35BiF4njL55hTRkRPtSsfearh5eJ71mNQs3i7uhcmfjAPMv9ijomjh7m7LncouHl--gbU-A-97W1RqVt8GpfkKE8YSGerUNdWTx6hFkO9RD1H3KrBMkTiXTB9Cbct4bEM5_hzKd3yuHYTktBdxHKiNV1M80xNihr_-VIdvmYiUCDjwKvAUsowClSztNF-owp1gijbNDZqsD4a4Xpu6eFeb-Ukw4Km2lwGoVP9VsdvWD4CrbojqKeCKHOv9K9oGCcvXJ03eBnoSH7ggfToQaHaDF2nzJvfQDH9qTr8o_Uoxs-5NWQcl6hTIdIclbXmIV76QYqgEwBZl9Q3VgPEHm2mCoLz5NcN4szGdPM5Obsqn4xmVK9VXaXgJNFu_nfGBQ-YeOF6B_QJz0ozauBF_yS9yQsIYwivqbfW-yobrlXjRUHDMwuWOoqlVXAYgOL0OM=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9225565449&itemId=27752791663&vendorItemId=95975875910&traceid=V0-153-88f3440ef9f1cd40&requestid=20260911145153023211410907&token=31850C%7CMIXED&pt=0&slot=7",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "9225565449",
+          "name": "마샬 엠버튼3 블루투스 스피커",
+          "price": 274550,
+          "priceFormatted": "274,550원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/qYg9FBwJivJ9bg8YqVYUBDnNl-fiq6ZlmnXlWHdxHORah6qDkpG7p_fDynyneTi6KWQMAs3NzG_JruFUAPdaw6VHB9T8Ouq7bUjSFVqA84FfWh-krOA3B02i1ZISAWmI0498drO-IeDlDRYHBrpVgNg8eDxh1x3JocStbqlu9Jk4jhciSW_iXVZKzis8o8iqCFkUNXIL59708YNZLIz5-g_Ubbk2KTrr6elqoADXVk_nCWe-Gp27WAZxdvXCSMxRAClWQ3x3JNZQe1rQpuCS0At-_mkcqaoSF23A1ZydWncveNiNvB0E8WWCVe7I1nIufgA-7DA7icT2G9J1HV8GIrGdm-gf6YWFxh4M2KKT6ULLoh0fA6oRP2zyvRUnS9jT1XmvuhG02jTSg-x8bDjPsoaI-n2AplqUqpRphhcj4mENC244K1Ct7ilKh4igk-chwvxTXIsm6RShuXlfecatT_dK-AKFQG1zlCARphizUwx5WdsbTiwBCc0kli9hk1G8qy9gRXxk9ldFcc86DuC_mfLKJ84L0ymv854=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9225565449&itemId=27752791664&vendorItemId=94713676857&traceid=V0-153-88f3440ef9f1cd40&requestid=20260911145153023211410907&token=31850C%7CMIXED&pt=0&slot=8",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "8985973408",
+          "name": "마샬 엠버튼2 블랙 화이트 Marshall Emberton II 블루투스 스피커",
+          "price": 246000,
+          "priceFormatted": "246,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/am125F1cftw5mutzapFEBWKBrOTQJzqFua-uDtcZ9SboeTBno5345NjSe8hKqfpcxBcQ8cYIcaJleurO262YQcaoN9PR_3RHxF0LZjR2N7xyPCYL6YrC-FmWr7vsiL-BHXuHYr8xf3VpO5YKy2eo6v6v9St13vCtoVRwI0fbvzJpeQql2o2AdqbiyMopxQXffyq4jhUeTDo61aexCqMS7WJFsRKTvKFuLmxjzdz8-Ia8DwblLKor0UQQcuKMdJIFwwervjzmvDHqaVlPQRwT88PezhU0fmXURqvOrb34lipLYdbaLPSoaSbApdZWRc0qxpwwriBrUw7joX7n3rJGgQEB0xgDyvm2feAtYNJr481ZlQy0diKYu22NwqiMWH8ToIhd60sSpVuHFzPOxhshz8_6V01_KPOAIruZ1GCLEypi9n24aJOpT5yH13S0xHtbynwBYrBVeCS2sRMhxkAePpo-rGby-hF8KqrmSvX0KkkupnXe0A97HwUBWNMbYSNqDji8IUMBrwuLYg0NHMqRxBVJnQeVa5QVUhsr8v2k_db80Od2GcPIiFd2LipBzP9hva6_Uvf3M9e3dKe7CimWbQraDP10OjVji6Er",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=8985973408&itemId=26316810597&vendorItemId=93771066194&traceid=V0-153-d916bf1fe4ba996c&requestid=20260911145153023211410907&token=31850C%7CMIXED&pt=0&slot=9",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "8678739511",
+          "name": "엠버튼, 엠버튼2  C-TYPE 충전케이블(호환용)",
+          "price": 10900,
+          "priceFormatted": "10,900원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/S2hCfKB8qTvCgTCZS6j1a7WWB9wyEgpwVJET303rgqHWO0Ad1dE7mZFKvvFF9HihZSeZMl8DegbIXL1l9-SLtKxlIMbqDGyIHX_aWp8csFHjyBteJjOGVwkFY4IE9szmNBkQKFQTfzY8Y5p7b7BfT4wPsbKeAl_YEot69sdol6kCFewunci3fWs6VN0zdxILgnKePzahzxFtkX1Vf0p9Ag458SdZxFwOXPjUWoaM6PPIdCpU9kw9r3-ZbAWc9v2h-JCHM1A8BXeRdkEsrfahdgS6xTG8GQIUMgMqfimeQxhWSTj7Ht6Zbwz90N_HarGj2PhS9xGwf8zV-Gpa1TBv8l7c_9acxe-1eVwKhtrhOPwDpxtAtqkgBoJIGKjIEYDfrZQlMjIfMyM32lUL0zEcji73bHBArzQqEnSBl5czPVa18I7AILPa-Ok0b4g49DQFxAZAKmKZ3WBSzgwDwyB0YSrP3pOre3IKeYv2zzeHPFPyn4hqvq9Rby7Cz-nVcFrz5pxL8NwCcfjbV97w1okESZ0l9HQATd0w6CBlHX-wUl6JIDCN9lSZONcs29k=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=8678739511&itemId=25167610752&vendorItemId=86114192645&traceid=V0-153-740216785652d753&requestid=20260911145153023211410907&token=31850C%7CMIXED&pt=0&slot=10",
+          "isRocket": false,
+          "isFreeShipping": true
+        }
+      ]
+    },
+    "orthomol": {
+      "query": "오쏘몰 이뮨 30일",
+      "products": [
+        {
+          "id": "7437344570",
+          "name": "오쏘몰 이뮨, 30정, 1개",
+          "price": 97540,
+          "priceFormatted": "97,540원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/J7xh_RoY_s-p8RFMJ0Fg3GQdBHVzc7y5T8XcuwqbQ4CcDTefdblm6_0lK0pB_QRSaTlTY2tcPdxG3AIreL8JT4i3Ex2b7RaNp4cCRHZPUOoLsmILK5crkmP3GB-lPVdQQCu23Gye-_KZP8AJN4Q0v5ka2k9E4QmzIFjedIFy_-rchZbV_6Ijw5D_WSxDl1F4XlAue6Jtkl0ffptKumblwRkG1v6xsnQh7MEpTxkQ6fcA-HFTEua3mQUlUnjhTlgN92M9KVw9poUIKKW7G45GaKt6XaXsbnvzTzIfX9cBpwa-Anyn0lxbGXUQpnkCUVB2orXpOZjlXOUrw8xI85ZYLttp0ebqeEP3YTLJhH4yLA3A9zc9MUoR77twtFqsJnz1hdXdmmNgDps09nawG4MHCP24Puar-F0HWrwSKjL2PKwwhqFpnSwl2VMoOWp3JlxnQ9MCAdjAUaLes0cXBexuE0HGaI2bBAsA5RkQ_4qjPE5yk1kmGJse2g3rZQFOFM5_VADWBBiBSyZENn1bNYM_JH3zJtqB2EpgR63rv2gNTA==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=7437344570&itemId=7877577488&vendorItemId=95810191859&traceid=V0-153-10183e309add1c2f&clickBeacon=e7a618a0-ada4-11f1-bf52-bad9f0f42c26%7E3&requestid=20260911145159720076631420&token=31850C%7CMIXED&pt=1&slot=1",
+          "isRocket": false,
+          "isFreeShipping": false
+        },
+        {
+          "id": "7437344570",
+          "name": "1+1 오쏘뮬 이뮨 30일분 마시는 멀티비타민 오쏠몰이뮨 2박스, 30정, 2개",
+          "price": 190950,
+          "priceFormatted": "190,950원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/IsMr3Ri8Jzr3_-H_IvsyzhzX_IQ8nfh25B6kZibbNATvo2QlpY_WoXQn_g4oH6D__-WgszDlqcRf1o7n8klzQBUZLA6EdcMLF_QL9geNsazuGw9XehCf9JrcOtpB69FPH-SJKZT8SeErK5jmzD7WiXS9BcuiTVlicMrGc132xkqbrr4PRoVnH5zin72Y5O-LHAWh7ulUX0XtcgwWzXJ0ngA3lP7WQuoC_PLDNkoZKd7GPPQlgDy3o8HHIOnOe3H0vNE7z7z_w1qSfI4KQ9KqZMkW7TlIMb2-ZuF4Byy7R6z9idO4ihE_NsUKufVvkEvxq7-W5Ie9h8UTG7-Uxowv7LL-jJTZKIqOe5lKh6rfXBoUX2Z7hWg5KAXWmWL4Yl9tewoXkbLAqVZ-fryDxpfdd7cxzOBq0paQHv1fRr4rMCCEyQwrgYP9TB0F_Eg3v3nXFaTm0fn1_VPJAUGkVJDl9txSettA3RwU7X9cezwghu7RGBrNj8-UtiWvz3ML_cXcK8wiIST2T9ZlAHEALrYCc7l1c3lCSAbT_EbAm2CD1Ws=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=7437344570&itemId=17375238092&vendorItemId=95826662997&traceid=V0-153-10183e309add1c2f&clickBeacon=e7a618a0-ada4-11f1-9b8a-5d847609a4b1%7E3&requestid=20260911145159720076631420&token=31850C%7CMIXED&pt=1&slot=2",
+          "isRocket": false,
+          "isFreeShipping": false
+        },
+        {
+          "id": "8026311320",
+          "name": "옵티젠 이뮨 멀티비타민 & 미네랄, 30회분, 1개",
+          "price": 85000,
+          "priceFormatted": "85,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/810YN4Anm4-mo_Qn8-H1FjtaMf6GccuhN7wDIapOV8t-Xy_Fw1M6EbvkuSKQH1v3tTIBEreItnPf_N4cFJ5v30qsCXyuAa0QEX8P1ody-GGRZ8ueN9cpm8qL2OErhv36mapvwqe2DqwnUp7XKiEw1wITvEkRWEoGtMnzFBG_X3j8UW0us4GeG7Sepjes6dWH23OesgN1TfcWiXcM1Xzv9uUmMQcoawZtlZ2kIsJ1QYJXxAHgLrxH5M-x6XZeUXoWDlcoGpuADs0J-OnRdeJs9CYq2aVzcwjimlijJ_4CDr8Wmz_1G6DsU6LiEYUl8_ftQpWCjh_gsCNQcV27hSDUF7EY_RUzkIzrhOhXl3aenVuUA53F7ZikkzfQRpLo7CaY0rdDc7Dg9p2eSc6unlkX9AsJ3sU3DG7hB1_gFq80vjoOvSNLMpgzA2vlCKIyK8NAjxMtJVSAznbHNZ4g00oTPEWMmytdM_N6U8nhE0QJhRfeVVb7kBgGVnk9hzNF0jxZ4SIywZN961GUMfiFjt2uhg==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=8026311320&itemId=22735496554&vendorItemId=95143337076&traceid=V0-153-a0a8d182106d75a2&clickBeacon=e7a618a0-ada4-11f1-aa9b-272641fb1bb0%7E3&requestid=20260911145159720076631420&token=31850C%7CMIXED&pt=1&slot=3",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "6973425263",
+          "name": "오쏘몰 이뮨 분말 파우더 과립 비타민 1박스 30일",
+          "price": 131560,
+          "priceFormatted": "131,560원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/0i6VzyQd4poM8opo0hj-FiqiG0vyQTqIamwwakyhEBH84XINaVyqvwCPdYdsYvyy-uzcocTn-HgPj6_iuEgCeaTl6OXXE2ShYt5MnzsxiQ5nJOqAYdhlJsydiIWtq-rZZ9szhWhSqW21DDmPcgJtnqJvFA3Ew5TguoRfzmEgsyKvnfEKcrUrK-Gl8AlJSNfBEcqVtc9NJraZtiiT98ZvyBivtfrhUcpASGv5uofT2sP1XVCofw94sfl08LtPImIXYmQUBJWdU7C9J-1pA67dbctY_ycREgTRWtI3rlaytWOZ0m-vpypuJ-ZY1UiMrADMaFU-js9ezffBJWWOF6Y9HERJF1_UMC-iwf5A7vVTsxIFPNqHRdYEOzCm7pYrY6VDk3_c_aNiCbgDOZcATaIPVXYpk0ZuMhASnfYGTHy6e_tCD_xRwGTc0audXE7gaoa2S0Ae4dSdVa8yNbJuYjf12po6-GgEXuMeevdPNKHLEiRYs64jxmHrHzP6YDo-vETBfisXKeMFqKItNRnwyn5hdDOuUo6D3HqTeL5hiOO70c1mnWI37UymLUZ3ew==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=6973425263&itemId=20360846079&vendorItemId=87442594835&traceid=V0-153-e3d7d06855de439e&requestid=20260911145159720076631420&token=31850C%7CMIXED&pt=0&slot=4",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "8205021216",
+          "name": "뉴트리포유 듀얼 이뮨 멀티 비타민 미네랄, 30회분, 1개",
+          "price": 52900,
+          "priceFormatted": "52,900원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/pGWOO2w2J_3LckBIpBmRG0iFwnMkfaikkaFkPDAJDxAH9PLTxadFwzasw0cjpauH1FB2NdOvgbnC8LiVrcqEbUvTtUwfUcm-WSheY-NdhW-vLZbGwPTA7p8WCbjzKNJViAZ-dp7MeDjCX-rbmjZRHzIoGl7FR7dOeyY4flt7LF90Jo4uDZr1AxluWtOVbxXuhPok4vNTLmwcrA1I5mbZRwQx9-E08m9bQqq-hgLazrd_GNGrh685jqX6WlKrgDquND4IVMX2SvpNcxTR-I-2h0D-vuG0aYmj97zioEyC_LqTtD-PJimtWpzHt1xCxXclTD6r6icKzxwxLWY4O50TjboZWSjBcihNHXiLR_85RCM52FZAcuP-NcgJ32biLe4PBlZd9RHgX14bAv8c-kQYEJARdzfVFg1XyoYb8g-cA2k862scvqaxLqe2uIYRjhs3Kn0j4hrW3rR4n2iFcCLwy226J1egOqVyAuQ2ugSPLmifeFacYl4YHZeGHCMj2RQfKji8dpr6fCRrqZmFISo=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=8205021216&itemId=23532442760&vendorItemId=90788386304&traceid=V0-153-70746f682c296f69&clickBeacon=e7a63fb0-ada4-11f1-b7b0-61072c11db94%7E3&requestid=20260911145159720076631420&token=31850C%7CMIXED&pt=1&slot=5",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "8423517236",
+          "name": "오쏘몰 이뮨 멀티비타민 액상형 + 타블렛 + ITS NEATS 7칸 약통",
+          "price": 80500,
+          "priceFormatted": "80,500원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/FoG7SxweAm7D-piyFqkajwuTHddNI0q_4RV3S4aRTSgVFQr0VPFmuvrjOxhMgsGzTbxP6TH8Vr7fWQKylu2G8u_a3Oa8IyMVbTLtT9fsDjMVs3Jg18w-2bmF7T3556aK4pENw-6wYOPpZImTCQ3wjDB0zVziWaSqHVkxN7_FrgS6ZCARC95s1zDYyKPJDeqa6EmOFAdaQ4FmtFlY2FayGkmSzlWi3DFWQe0NSR-UV07qP5oVZJ9UlLGvvh4gg6sC6svwGbFwLHaoHcFpXDTu6ScBXp7dFM0Hk-rk5Q390LSwqZ6TSwV1EJ1UVpyBznZAaPNiLHBTOeK1ozXrU-JLNLdnKnCjWv--3c_NrrdS3cXmfquIVUJ6-DcLqsmI9f0K9tkqbrMaW_F6505NRiENn9XFUvvybVXLegFnOOh3bpWndgp0gHJ9HE1rzYJ5RIimyIA7gOHeil8gPYau82ORtdMXipTZBJ1qIymP_9dahBg61eTOgr62qxXbNiubP555LoDtnNKKm6BducVjKwRopVoEznfdP6FhSa78YP4VOqW0WaLJbuhStnFy-Q==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=8423517236&itemId=24366929750&vendorItemId=91382194228&traceid=V0-153-e227a6ed321ebb1b&requestid=20260911145159720076631420&token=31850C%7CMIXED&pt=0&slot=6",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "6795956130",
+          "name": "영양제 30일 비타민 오쏘몰 이뮨 영양제",
+          "price": 115130,
+          "priceFormatted": "115,130원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/aKxWHlHdUHUN9zTIaG_5Z1RWuO6lryzJSCOsNA5leB1rwpt1SDOwYfCg3lKxSYzam1w79AUhoa7hf8ehm4NBewdkYjSHwhjdUof0IZgijOWNHuv9ax1iRLFQvHkLvgx_TNZP8ZxuTn7ycMRXb2ZwPpThhzrOwQemov4qrp9KwvTDPJ3fSCcphN9l_9xlsU8M_xCOa4jK1eMTYd6Vc65qgaEpX-_otuOHtYVGQAn7SDnRY3w0MKHhTuCHnZrtBULK2W3ncbpz8Cjq6p1_DtVBkMX3hUyqAy6diT3qi_MVG70udQ95P0Rni8eEzGJ-dBklOy0Xv072S8Y7vY4uprRyOidOn5wI7vy11P-kWXt2t1YCTtc3UH1pFw9XkKEU1qUIut990Rne-YO4TlhHVsaFm-_ER8fGzybFTbBNE0Muu4xJPVMT8hN0NYeTK-W0dXRwTt6kDpUAJ-p0dooj5ba3gRTqXQK9u9yXPo3XM1sQLemHoQRfT4IkEFaYCFavqb69jgW_Kq8xK4mnygCz5CUwg_2sQdHlWY-wq7XMfyr9sl13KGka8og8fJoB",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=6795956130&itemId=26373730082&vendorItemId=93382139168&traceid=V0-153-3094917786e25be0&requestid=20260911145159720076631420&token=31850C%7CMIXED&pt=0&slot=7",
+          "isRocket": false,
+          "isFreeShipping": false
+        },
+        {
+          "id": "6795956130",
+          "name": "오쏘뮬이뮨 오쏠몰 30일",
+          "price": 151050,
+          "priceFormatted": "151,050원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/nqVyEvy87REAjDjVnnvfgVwDGGue_w4zbUu2Dfmvkcof5UBkGl8EbT7XucKHR7f1X6VOCD2X07WQES6cEXr-9fGuG-GYIDCQKJ3vKeAD53XjOCmf1AOWMmb-5GvNTE0mCuK6OkqypyevDJw_IMnYCMJ4JnJU_X7jOu7wU9GRI6ORfzsDjrm-DM2lReBV2F0RFndrqMCzJxB-l42VrvpBc7eeG8wHNjkNqwgpkdPFUtXqliOxA1BQOBS1kXecK4UACp9DJZEO1utxFVhtFFQVSWXB0geMDqIv4lM2xHz_NhCpRJSv2jelty9BLD_yPIXFTSs0G31PR8AY_WIkeVZlHXxvZ3_nPRLyl0Gh2px5Q5-GjiT0ksuZk81TvX7-vogmG-RSBoicGJej1526b4wsmXMoO0OmRLQNEtcG3Txfwpixwhh0iuMFfAa93VAjnVsMZhLSoVXbBDjtlbB_87ak-fTQ-SKb_0tNN2RRYem8j9z_ztXgYjDJ8yGu7P_WvZmXl-yvAuFFr3Y403VrHQLnlMSOjzwK2pl3csODGmJsZll4Brelzrp0v6M=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=6795956130&itemId=23807688928&vendorItemId=90831519198&traceid=V0-153-3094917786e25be0&requestid=20260911145159720076631420&token=31850C%7CMIXED&pt=0&slot=8",
+          "isRocket": false,
+          "isFreeShipping": false
+        },
+        {
+          "id": "6795956130",
+          "name": "오쏘몰 이뮨 멀티비타민&미네랄",
+          "price": 32500,
+          "priceFormatted": "32,500원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/wO9wRF9qbusyQzfJwGlBONhwye8mceDqSYuP3at-PLMWJ6DHZNFT76OjwlcotT26thyNs6cxCUW5pKGoDjbT7K9FQPxvf8tdb9t0IDxd9uuZj74Es8nBkamNrioJraYalnukp2ehstT75pxakfDNLyC8YC72le_Kx7GJZOIXpNal-wc2FfSMB5dMTIWjEU-wAk_w-XWM8levwft8YJaeJI2nQLc3Ib_kfZBS7sXHZZGAjaC76n-mGU1_MMK3F17MW7LRJa9Z963M2lSM4GAbkwbNBNMJYIDUNi8GuBezV1qj-IKUOGTs1LMZ8o_U6QJ44ctwSlYMZx7e9Hf2z0mZ1RGBkCR8T4l1pqCyn7XLra0vgNuTIQtyQ4soIHWN7e_wJcL_fqAlcQ0E5KwtmS4GhzkH5DCCVUlZjgM7UWRvFOZ6qvUC9UU5yepTf5R6I9FUzC-A4qrDo-mqucGG0aU1AxXRy8b7nOz-bzzOUy0uKYQxwGi5tz1yW5v1FU9WQLoO_4t2RIOXHFbrW84Lv80JeHrY4obHWy2ki5k0v_jODnSbxlNaoZhHesw=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=6795956130&itemId=26739730432&vendorItemId=95967982338&traceid=V0-153-3094917786e25be0&requestid=20260911145159720076631420&token=31850C%7CMIXED&pt=0&slot=9",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "8329000552",
+          "name": "오쏘몰 이뮨 30일 2개 2박스 드링크+정제 orthomol",
+          "price": 406300,
+          "priceFormatted": "406,300원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/W5_Wb-tkSEErfqkRW-bbX2cM8sZXXiDmd0kf4SZn9PC1dadQVIn4OeWklkOLfBt_zrKOrB7UZ-vg1qB01_Xx70NvXthX_2wmr_0pL6VPY575LyeBRKX6sugRqLG0OOotjvOXrQcYRBQNnyAgXavxS09nQtW5zVDUY6NuMm-urqJaxGMmomhC3GNJARZ8yv_L_zgftKIkJACDPzovgN7cSpSIOeAdVKoIfziALBPlPHUL5kUxNoQcuKfu0jAI5eB12aBswAghhaOuShbBn75gUmwgfKdo4LPubhcN9vQswH8Scf4tOfVPTbOQ-zsb20dz73UPSTjXF2tpMWCMQwbu3wj5_4TEzRP8BV99GF16hqxlxNja3oKEv2c2Wj2qoGNOUsvum8N0L7iDZcF5VPNFV4hnr3krakDB5rI_9tZGsdFyRKmTo-qEUxznkJ_4ZKmo9AnvmxXAkabi4sKliaZ4CvQA6rvHo6fkmaKv9coP4P-EWWz55p2DlhtVN7ksA1OvxhI3G7hifsbHkPSx8adfjRalv-js-cEaY1tgwm9rjOdHaf7LlpxUWCqTyQ==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=8329000552&itemId=25311041449&vendorItemId=94657999327&traceid=V0-153-3ea6d6e76d676d22&requestid=20260911145159720076631420&token=31850C%7CMIXED&pt=0&slot=10",
+          "isRocket": false,
+          "isFreeShipping": false
+        }
+      ]
+    },
+    "diptyque": {
+      "query": "딥티크 베이 캔들 190g",
+      "products": [
+        {
+          "id": "8672812431",
+          "name": "에인디 아르볼 우드 캔들워머 소이캔들 200g 세트, 도손, 블랙우드",
+          "price": 35000,
+          "priceFormatted": "35,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/QiaA5abPMih1ZaPpQiaYagRamzt4nVHET9vJ6kDFUgAVlRpmiCQ1YvJqdlpvSuNbshKpFcd03IpYUMuCxIzCtt28gm5hWAlqLlwb4Bb4SqOFUPqH0U3lSORLkWTv0wSKo6uc_m1L8HM64VS155Cg1AcPPlAXHGQMYmzWfv6iaqE1UU3jqSYfVatRKa_XNkECKqWS1vF5ppdiHVqpYtHZ5yX8DP7RBfB-Ww-Nkcz9QmfAwffBYX7YcCL5e8OsWKiuoNRnFch0KBNzeIHRQAIK7oFfuimIOd_Opu93qMrzYXe_gWbGXoVhXVty2DOLO4XNnCbUZ0qXWT2dWEBC4RTp66ccGr3Jpp54en5kcfWPTVvPtvxbEECcg0tYAPEV3FexumdYh3eOWcYM4zNDhNpjHAR5eoubi2LoGGCklp23fRld2VNYG2XElMYhcb3CW2Xn39-oKtYsZ83wcnDcX_Kf-iX--ackoDzdpqyeu5E9BYkkxnZtYA-xro6zNjKFu0gpl1D38trfSA==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=8672812431&itemId=24636719571&vendorItemId=91647646109&traceid=V0-153-634b711ca8d5ec10&clickBeacon=ebac5ea0-ada4-11f1-9c23-7dce4e9a186e%7E3&requestid=20260911145206457211415215&token=31850C%7CMIXED&pt=1&slot=1",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "7842714802",
+          "name": "캔들백화점 시그니처 우드심지 대용량 캔들 향초 특별한 그라데이션, 블랑쉬 Type, 660g, 1개",
+          "price": 18600,
+          "priceFormatted": "18,600원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/7pSLnRMbCJESJio77q7ZNmDpRxl7vUcDzJclyN3wsvdHLen6ioDB4ON37YhEWeWoNR62jEATEqpfybnUJ430YO9opi3ux1yWYlg_VhAgzpTD883ZU51XPLRPS6YXaTB1E0_zoUJ7fTAfCkFZsHCW4P5cf25xBB4O2jN8G6Ui-T1vg92DcX6J256oWHp_P741E5qnmzuwN-tzXOSWSRn92lY4sXjqeHmnBvOjHqtiRFDPSKf_hN0PKMCowYKYTMDtIruDUFu_GiJ_nReyhSLBs1QwILSK2HzIBrtsxTUrcxJBOjhAeRVso4nWpIL0igYRATu_9PLaQS5omNsjcFjPQwvuw2YboCY7e0B0FV0gkaNSapQ7rHve4ZOdMw3ujcJQEH4odOcciL3Y5p3dtCnBuoPkNTtvVAB2WOPlqm1P8MD2I3WG9b11M0rKCUTm8uCYPI5NLFC9Rm4IIJ5rrgrem72Z2bVOrigzE6_l-g4GxnfWtzL3bLp56RjzZOalNTNVYtLqWooAIhTK8Q0EESB9f7k0T3cYdWyFhpTfy9x9HK0=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=7842714802&itemId=21354267476&vendorItemId=91853212751&traceid=V0-153-a27e99e70cc585be&clickBeacon=ebac5ea0-ada4-11f1-8d45-741b3df62b43%7E3&requestid=20260911145206457211415215&token=31850C%7CMIXED&pt=1&slot=2",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "9561123274",
+          "name": "티슬 소이 캔들 향초 양초, 140g, 1개, 몽파리",
+          "price": 9900,
+          "priceFormatted": "9,900원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/1KNnoc8VCQCS78ks1BI5bC6dFeN_R8FSL55lOqV-DLq9UAE0VsOlY3bht4jDsgaT8JwQpdWoYYRNOaABCn1BRwSUW2EtiWR4g6IuB1x0YS8fUY70-7iO310ypNxdave6ZM_gfY2QftZ_mPaErppY1yu3t-mprLKFa9QNyb9H6YMYq5SYukqH2Yc0UD-hDB76NDpS6M0wAvf3-c0G0l2xw-CjM0z3aX7jCAxiFcRfVZERLUvNmIozkrN4EHz-t93K4SnMJBS361hvQNcBdml1s0KOKrMAssLAnt43svMH3llLAsr31Gabx-QELVXvmsiENN_HLzWDrUiXa-OqSbATgMytizYTWZg63W-vicv9xCvqMRAMjwW8mfPUv0uRGsHyv9lqoY5zfMfpR7xwMiPoLJoLSPylerTnDzhcxqGmKSKonTGAyTlnfyMCToQRJcTNFkKB8LvD4GCUDvwvln6q_7GSYpuUBqIQRzlg07dFZU-_k06LsgS0QzI3v-c6qi3-_UKrgjvWLTg_clNmQQxtzvGfR-rpEOZYMY01NHXM_w==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9561123274&itemId=28532190565&vendorItemId=94968374574&traceid=V0-153-8ef169f1908911a5&clickBeacon=ebac5ea0-ada4-11f1-80a2-f5c1993a4c62%7E3&requestid=20260911145206457211415215&token=31850C%7CMIXED&pt=1&slot=3",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "8672916383",
+          "name": "에인디 아르볼 캔들워머 + 소이캔들 120g 세트, 다우니 에이프릴, 블랙우드",
+          "price": 28650,
+          "priceFormatted": "28,650원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/jjLNze3AhI0hhETQjp0Gqxz20vpKtvi-w1Og9RAJ1NwoMDpVpCQfQ_5LSx3MfHWkOqDCkEYqCXnZfgSVWefakkVMrMBJ-m1seD3uRdsZ2e7NZXyz8ZlE7EJZHyh0jbYlzJ5JpQtadFlfZgGvdQo5hD81IrfPRO3ynDyizs53olq4cN0kHMCbe51B0JeeVmXYJ_O4Od5OWZ_LzSvGTiJ5XJvNEO0nKeVeRAspfoOny4OMGS5U9JDxtjSEeL_sECEN4cxHzAEmUAaxqP6bwutjjQXxz1Objrck2lT8x9kee-oRwJcqZs6D3lA5jT-fPvTRYF1bsgVuYOvUjMznSQ470i5GSoPd8P7-OXsleHyaLdFVWjev4kh7qiborufhs0SokUkZMYqFwiWYK_9Ir18Q1O7mEoa5LYY6vMM025ipdpfM59PVr2wOuXtxRPgMvmNHoFEhXUQX6_KWkJ7X1onS0cF6JWy4ibu8f5p2dxU8Yx7XecOynpC4SD-SlUqzWtNE1cPGZgSoJw==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=8672916383&itemId=24612798036&vendorItemId=91624070598&traceid=V0-153-8286cd13ce1ae737&clickBeacon=ebac5ea0-ada4-11f1-95be-4e08e897e95e%7E3&requestid=20260911145206457211415215&token=31850C%7CMIXED&pt=1&slot=4",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "9505128344",
+          "name": "[정품] 딥티크 캔들 베이 190G 딥디크 향초 국내배송 빠른배송",
+          "price": 73800,
+          "priceFormatted": "73,800원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/--7VZ4k8Anxf7o56-7346evEyk30ixOOFnPzIc0CaRpy6_F4fMC99K26M5muJuJseKc9EHwuRqL_qGaOrWS9UgoGOPYyXFOKwkAhGRsk65j5lFffr0Sj5JzloYTxTm4LZjCZVBLbyRLPMp58Zjl2gSORXlxorPBXb7qzjYwvXg4S5HvaG_Yka8tZIP7RelCgKvZP4IJU3B8Bv1HtjkBkxo2T_nk5Dx3UdPUj4S-imsVtpBa-UVQ2c-yTodW3JqiMLc9hTJMY3kIfxkYPp8Fjb129yQN_XRiPBdcJkeYg0cBnjFCRFXLFx6hOLyZyzGVcBWTPdqz8gTGQgxw2d7zmORDhZVODfpDqxOP93UuBl4dCdG-drPBv5OrxN9EKxVi3ngZFneFy-NbciPdQc4GR90B99N-o9w65iLcloIGsvxzgFPeCs7FQ2Xhwr9Gsw3E5Ma6BaAR8TRZA6eR-rbC-mObWkgZ0-myuSyt0OBbcdTmEoHjRlrZ1svYTIJHq8PuccHoLjZSEqLNWUaeYbJoOjJ3HjCjPG7vJRv71KN3RAh6EoemnXvB3VyU=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9505128344&itemId=28320968313&vendorItemId=95273539064&traceid=V0-153-e066610d36aa1572&requestid=20260911145206457211415215&token=31850C%7CMIXED&pt=0&slot=5",
+          "isRocket": false,
+          "isFreeShipping": true
+        }
+      ]
+    },
+    "nonfiction-duo": {
+      "query": "논픽션 핸드크림 립밤 세트",
+      "products": [
+        {
+          "id": "9488251549",
+          "name": "솔리튜드 핸드크림 버번 나잇, 1개, 50ml",
+          "price": 22590,
+          "priceFormatted": "22,590원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/HNorMl1tOO196beMHFCW6t88aKaDNIedVZCGG4_zQ210NXHf2xx_CoRuz4yf5W2Th0mHwrHL1E_bXCkj4FILyB1AV9fG_IWJ0YWheYkcjs2bDAgi-r6sHfrZEWt0-1dU0_PH72zzeOru80pqHHWu1IhSxK_7BtDZXmtcU8svXVxH24Q3CRLy7V6hhjQ-Y618RXUJkUxiRlDXYFQ3Da1df4cHIoi3DtXdzcgDwpGvg0LLhb8P4b27iGVTIU7p-BFUBcVhGEjusXIFxBMBSzFhEMbE1hA-1ItmtOZXAV9aGxwwgg7oRxhZYTPeQjSjDjrcqG_8dc2R3yKMaVvSQwmBg93lXW_jO3d2vzw0t_8r4ybEDQNuVNgx2Hf7u9dlMtQwoCJdnypTN9rcDiFcX_hwfuu8zC64127KGVcOLjktsb7EJa2icXQwq6AgoloPCk4uj7A7ggd6HevUncPVPC-7AMFvbrgcZJMc5IzEki8NY5iu_MwBNMjLrxxgqIxqQG-vjlHjSTHPYIDgQy7J2wkLPkf0nH_ozJPy8NM1G53Qp-Uoz7Cqm_vlZf9kZ2IIGP25gnctXM2EFPZSnCbOMY068U0=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9488251549&itemId=28639222402&vendorItemId=95336324164&traceid=V0-153-65f8e24a2e7e6813&clickBeacon=efa8b990-ada4-11f1-8522-c0aef8ddfbb5%7E3&requestid=20260911145213151180117234&token=31850C%7CMIXED&pt=1&slot=1",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "8833221425",
+          "name": "솔리튜드 핸드크림 네롤리 드 그라스, 1개, 50ml",
+          "price": 20020,
+          "priceFormatted": "20,020원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/9m92AF8iJa0vCfSL9vAqktwelFIvuUv2_Jg3qW__NhsHDGaSwqOv7oQ2KUhfldoH9jDuoLAaUb43Fl3e1dOLuecwpZMQb7NtLAMdbbWfMVz_WCQF6o1XLV5jm9xb-5TKUVF-q8UMz5-QvTwhFawCvxFLYa23Mul4ZBCrfDQ_Dv0ZXu2u2rn5n-ycR2rEe1hdBVvg_5j1PFhhJdyKdkojJIgOxtxLH1a2ehijbZyLB6IJJrBQoR2YgDlHILp-ES0BQw8dG8ZGu9BbYVQcZxp15AvFdMoOmieWroq224gsMRRVWABMp_Pt-ODc08YAEm15F1Xwp1O__prpVx7JG2YGOoKyaLwJ8UmLfo0fjje0yebRXUNUzNAEqFHtVzqWYMl44ZC3ZLVYsLTm6D2gyfDdPma_Z1vfFmuLxOZa7Ofo4ZS0vbARddaHfXwiCqZj640OSg3Doom-ODP1W95mPg-s_UD_SmueEyo6winH1gYxUdQ8YbxCi39666RHzJD3JqW08RXjxUDSIq5w5wz3Y5cuv5fVV6vztl0qGhXz6g==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=8833221425&itemId=25866812453&vendorItemId=95336226314&traceid=V0-153-b16ffd224b8d6435&clickBeacon=efa8b990-ada4-11f1-8280-9ca6e225b2ad%7E3&requestid=20260911145213151180117234&token=31850C%7CMIXED&pt=1&slot=2",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "7458205562",
+          "name": "깨끗한피부 핸드크림 5종세트 보습 미백 탄력 케어 선물세트, 150g, 3개",
+          "price": 24900,
+          "priceFormatted": "24,900원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/qKOTB3-7GbK9x8X5qKBkeL_MTljMmHNL6hBe7p8KZDbBTBPXFmCWjCDlvB5zX-UMnujjKsJblzAxG7NbnEEVBQLLF1nqm7lHAmuBs5RK4DjCyrLSEZKAwUvtGV66y51YckbELJVZp4rzYzvh3-7Ot_UCCTMNha8IWZ9eoHBk8L3XwgR27EJDoqthZJfDNR97eUo7Yd4XyLJbs3TzhROvkNdi7mHUeCWAzOC_03HoRa0YeuGTFpk1Tb9GODXGZlQItgHIlkklSLnJqRwgfUrzCNXRo9iNc0L4z6ANNA6erdCWg4tCb15JOYmPJGlBN50aUBnKhTvrbhvaG3aNEpgU-HuOO1KRQ0WGEijYlt829wqFMOHuf_abEZz3qOUR7OZfIpqEinQhKEQCZNGxs0NPm0hxXj2kOtp1E39tGKKckV1cZD9tTHac8NfJMg3iGGJnSwZRsiHFfUWvyOkI8o7aG4gBJzEiWCFqqyukpA_MrrZMdePnRsVw2cNV_c5o8Z-vsJZhukluqGps6BYMmgBvP3-_GLqEah7SAoZTLJ_D",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=7458205562&itemId=24809982183&vendorItemId=91817544054&traceid=V0-153-d1a1ad13d7ee8369&clickBeacon=efa8b990-ada4-11f1-b074-4031f3ebc63e%7E3&requestid=20260911145213151180117234&token=31850C%7CMIXED&pt=1&slot=3",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "8551078174",
+          "name": "샤인30 어벤투스 핸드밤, 6개, 70ml",
+          "price": 28370,
+          "priceFormatted": "28,370원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/MwtuphW3uflvOiF2M1njXsIZdusVo1Bhrh4d1XKScLP2vURVAH2GrFlMBIfNpaMm6xI89OeybWe9bzc4vbvaq6YkeSMds3Nh9Bd2VK7oHnlVCvKs3J6HsPJUCFrwJANz7SZT9M6fvQQe9u0SP5dA2n6nBnvyqvjglZvZkkAR2J6i2ed5SicLaXkrtWNg2JsPWYMqLTTUY7plhGPnWZuPAn6L9pHmSIxLrk6ThaCi-7ajQ5FsZPVX2ckfilPn5yn6UwWsKA0KXIEfuh2tBy55Dr0I7SVswn01eJalTGXdd8HzVrx5tnqCGTaaOuuknI_2Zc_9OY6HGTtbnqcu37wtjDhJB-Uo9vXQcSq9vdJFlx7oG93viQffZBjbjoup7ilxleO3u_WtGwu8WicpsbrnSVLF-rOiFDWJNZ3icfFrbW1QVys1QxpEctg9FfebBxz-JLayyX3YWb1kLbZlmZZUffScQkzlCNt57VihnXlDepMVZtDwiJRdM3rKOeden0_zttEZoJlfw-1COav3HSvD1ZfGvYjl0baFFXiXXVg=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=8551078174&itemId=27284684123&vendorItemId=94251330520&traceid=V0-153-9b66f951e8537e8e&clickBeacon=efa8b990-ada4-11f1-a046-087b5fa423b6%7E3&requestid=20260911145213151180117234&token=31850C%7CMIXED&pt=1&slot=4",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "8536479522",
+          "name": "취 핸드크림 오디향, 50ml, 3개",
+          "price": 39000,
+          "priceFormatted": "39,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/sHn8NTfSJKqIxHdwsMSKinRAwL-O2XB9jSzkbfJRmDN7x5vQmPZs0NMVKMB65_mbNpj7jrsRbmVNxMvMGl4fZkVJ0JoG5tTY24bPQusMfnydCeYn_-HHJ8hEcfulBY3Mk7_9nXW7zDDzyDm1wvDNjgioY78Zsr8cmOteOt5T3X8wFI5z6teKyUgCosBrFV3naeQrUFqOynmBaXCJ_psIyN7yfC1OpzyZWYmOGfbnAGQwbZ8vB7KD04giF552V9RkpOtxKGwV_tpMw6rLLg7BvvXDG3cLhE5UHhrUBKcIfkXVVf4T_qlzhyaKUYjiVwoUOo4f9T68txyQoOQR9pJHM0zHshx5ibpqdwIfhmkXeB2wW2wgaR-Jy97tlBhh_PGWW5gU5mvQfm0Ywg_F1k8LC9iQQB8Rf8UxQEmm1MuexWtkk_9hPEH3XVhZRQXHh3XtvlGiarAS8t6TkZKXw5bUw75JBjjvEYpVAV55O2czxuBJx04j_5rguGkEq1oxOfWE2NIvDNYKPhhcZcSg6Dwktn0=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=8536479522&itemId=26756032010&vendorItemId=93726992431&traceid=V0-153-9ab853b78196db00&clickBeacon=efa8b990-ada4-11f1-b25d-5857275fb63b%7E3&requestid=20260911145213151180117234&token=31850C%7CMIXED&pt=1&slot=5",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "9469719365",
+          "name": "논픽션 상탈크림 핸드크림 앤 비건 립밤 듀오 50ml + 3.5g",
+          "price": 41000,
+          "priceFormatted": "41,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/-ThXZaUOgG5ytPgf-Ue4eLqMP_2ADvOFnFnHcT3ONPWAVSynwgTI0aZSoUJFRaBngwg6mUscd_5Yln1iO5JtjrD4yb5IIHfr4D3JDBEsgdPJ_JS0GpgPxAcFcWGzBMT30ADm2LB7FYLcZ5-zFdkJmyATYKZXQQ65JwoXyvCa-UQKg8SryT7pz9s6U87Suc9i3xJmxMpDCZOb-CftDKn58yK8dpr0idz5IiA5Lxxgk3mqbdXT4BoQE-dbZ6ElwGSDczEpYHlWZTdmTnf8WuqZ9CYnSgcgrPukLwyGg0qJkZKAKXJPy8f-FFR2iCszIhGioVIFHjsEGAqav43ybG2dl0K0_T7v1TMlOSerrZqCfnI-LiYPNvzIC7hWu43szhAlU0VkLQDq0qfJ7NHZiuB5o-jrmvDhI62-ivtB7vAjMImNc1Cl_4slUEx3WJOtv2aNyU8cl-hn2pAp3E4ZJhPznIYHWTqV9uBixJLg6mS0Dn1aTTdIBwVR0CCteUykvdsTMqDn1O8NO9U-NP1WUEbj1nVWd-jY3thY7i0=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9469719365&itemId=28695461007&vendorItemId=95636653135&traceid=V0-153-d7c7e41ddea026df&requestid=20260911145213151180117234&token=31850C%7CMIXED&pt=0&slot=6",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "7925519905",
+          "name": "논픽션 젠틀나잇 핸드크림 30mL+비건 립밤[정품배송] NONFICTION 선물포장 선물용",
+          "price": 38000,
+          "priceFormatted": "38,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/wJzXzwy_oa8TnxjTwAdczSS8mYiT978Ja8UbASYxPRgavkpNxzL1ygxAnR4OAuTDZqqCxF2gog9VOr0Yp6VqZv6Jp5uLJ7HVS331Orkvad5LZ6NTNNsy7UmosQNJu11_c5YlL2CwzuFJYyehsofrf79OyrtA8x3rBnZCIruVzLqpcXXlnNENoaGgTzSunrve_-vdbDBAOTsKu2HL-7GQYLJKvOSLGll8UZEZAwYdzhqz8VuaJTiNnBUbD8Z3BhVJYJxCgHa5BDqhl_qQHHSq7fv-AdL6Qv-uV2Zc7pR6X-tZXpNlUXRzkXNAHGFp_kwdXP19Qfw_ywe_mdFvMFN2aLurAX2WOuIBJVHVeiSKu4bsQnL3ZNbBdTm-P13hfqDHDl-qHBhEVztwbLHs-3Gqm41OqAwCDbWz7jNTkDWYJ8PULhVkK5bM5KqV6Npo03qgxxI8ogT_WOkt7ihC6nBaFEMe1Se3dzSJ2HiJgVYDeuWf8jMCeGCByDIydJgRfgkWNt_m5yRd1uhT2tmJGkL4zAWx7iDQxiQmJHSjMC5Sz3Rxm8rs_OL1_Dk=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=7925519905&itemId=27359312076&vendorItemId=94325375852&traceid=V0-153-33941e1625a7b6a8&requestid=20260911145213151180117234&token=31850C%7CMIXED&pt=0&slot=7",
+          "isRocket": false,
+          "isFreeShipping": false
+        },
+        {
+          "id": "8833969572",
+          "name": "논픽션 젠틀나잇 핸드크림 + 립밤 듀오",
+          "price": 41000,
+          "priceFormatted": "41,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/UWlB7-IQuxF0IxLZUWxpCQ8PQrYtIzOJY8nagpZiQqSdvwjknPkQQmUVF7k-oJ7vEi5Xb-lDBIY0oO6N1F78rsAmMy5Hx0khq-Wj-DdpLOEEAFIYDgdtbREIIQvPTGwPLeawS04sSbkBYqnCzshtKvxCc5ekrIVUIRFY_uv-uXYjRJAqviFnecEDoUUxLBKJwauwnJci5UTlsVSGDZ4RiEC8kyCetlWH_pTF5_Eghh1qNu6IrHy3R2dAtdaeeSbiCDZafETnNI_c3lhAD1Qv0_nrgYE_sIiQCzifX11DmDkdFL28KELkD26J8jTth63C5-_clnY8LL47EkG7seDmP-DbIqD7r6k6aFB19sDO13ISAVBJLCAvye2u5DGd40oKsITgm-i24QXOpPTRp1HKPms80R2TBXRA8LsuaLMgZ2eBgCco8TNEPbZ0X37zWEqReycPShWCdFFRKk9E42Q0RmMYHYPd7ylLih9a_Zkj1rzk3r3TqbX3DCGn-1Gu2fxbWJFeYDGbzVSAvWKwTKiOJPydG4XLsRt8Kw==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=8833969572&itemId=26386044418&vendorItemId=93362451283&traceid=V0-153-b72d281e895e56f1&requestid=20260911145213151180117234&token=31850C%7CMIXED&pt=0&slot=8",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "9207911065",
+          "name": "[논픽션] 젠틀 나잇 핸드크림(50ml) 앤 립밤(3.5g) 듀오 세트 + 쇼핑백 크리스마스 연말 연시 선물 기프트 집들이",
+          "price": 54000,
+          "priceFormatted": "54,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/nHOXzq0VdTWueoT_nG0zqlBKmtTswr-zzRDoE6KjCyTcn9lazBOnWH4yiT13qDGqge78v9B5cUwXgkCTdJ2BAJgxhh8bO9p3KI1Ke2HA2M8QF0Awt9z4Z9D87C_Xy2avBOmf4-t5oJa882i5zUP5CY3eFoun_Lb-_lwjDP-0DSzXJ0sY6opgIInrGCNJgY_43cXJ-xC8HwYrBUxUfzRhNkAXCZIO9eGMkndaz0CIm60Hck50dFVm7592pbbG3A4dsxjDQ-eUpnKtJmkdMe_vrNUn1VuE8FkBlhWLJt40ZUCcVWdIyCfrWgFP8_IJ_LQV5jnBUZ-F7zUZ2uTaaaAM2BGclCrqA4X72eBzGGktOFG9Sw91Z-BRhoivpShqzQ8k8-gJzP-0VZgldkGw1CBZoOE-I2HNFH08yTHtRQiLTB8r8KLDfdQO3oEPXu_0KWTIZ-5xEIgz6u4d41C1Fcy3xFvrS2pjGYouoa4aN6LITNKecA9uv43Dj033knc8YC52BfrAAFcU3Rtnxzk_F5DDyRu1MsNps_qsbxNI2CCa4h6BTvjsIw3PJwI=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9207911065&itemId=27195819570&vendorItemId=94163282220&traceid=V0-153-2b6b3dfd2d1eff73&requestid=20260911145213151180117234&token=31850C%7CMIXED&pt=0&slot=9",
+          "isRocket": false,
+          "isFreeShipping": false
+        },
+        {
+          "id": "9225056138",
+          "name": "논픽션 핸드크림 앤 립밤 듀오 세트",
+          "price": 52000,
+          "priceFormatted": "52,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/EmytbBDJ2DBrlK22Eg6AwN_b_NQah5XmVudmaMGWOAQ0tOzfCJIbv1iYwTUBmeu5WmtyEXL5BTyQ7qGKgMzI6VBpkp1amaDcDGuYEU8s7ohGrWD9l09e-yLD2v0XLNi8Ja6Qx8wODD7F446c11e7zI0R8OpQAvdgd7pyai0RuZpa02KZ34c1owvqXjQKKBPp-IUsAimVLgsS7hguQG22bBF4P4jK9-2fXgsCSTfZUliTPsYAUnC0NRV-OTYKM7H3BiYBwViSbuNbkkuH7gnFnT5nNQQNhZGqZzP5wMKuvIiqvXxpHFoJNHpKc-6T3BLJllSJsMOjGA-TGZvXYCU3eJq1g8RGaZBd4mONbvHVwa64ItvVi8p8WrWehaQ2C8Xk1xkb_jjUnk_xsOd03QIqdUFLq4H_wTmm5ZnkpvBgXPmMmr9meBGdIz128sqKqqXcF9MJXXWL0ZO1RFXUb_R_QQmNYoAfVtKEvtkkbgKqrffgu-t4ypuJQ8--sP1-Oqk--TxNhe1yeYrffGxwWICl-LPLngF9N09Dly5-w3xcwW_PcDvLKAQEePWYoQ==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=sunmool&pageKey=9225056138&itemId=27249663134&vendorItemId=94255178024&traceid=V0-153-fb3b3a842344699b&requestid=20260911145213151180117234&token=31850C%7CMIXED&pt=0&slot=10",
+          "isRocket": false,
+          "isFreeShipping": false
+        }
+      ]
+    }
+  }
+}

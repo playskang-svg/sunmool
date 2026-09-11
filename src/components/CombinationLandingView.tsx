@@ -182,7 +182,7 @@ export const CombinationLandingView: React.FC<CombinationLandingViewProps> = ({
               </h2>
             </div>
             <span className="text-xs text-stone-500 hidden sm:inline">
-              최저가 실시간 비교 가능
+              판매처 가격 확인
             </span>
           </div>
 

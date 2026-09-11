@@ -18,6 +18,7 @@ import {
 } from 'lucide-react';
 import { Article } from '../types';
 import { ProductAffiliateCard } from './ProductAffiliateCard';
+import { AFFILIATE_DISCLOSURE } from '../data/affiliate/catalog';
 
 interface ArticleDetailViewProps {
   article: Article;
@@ -91,7 +92,7 @@ export const ArticleDetailView: React.FC<ArticleDetailViewProps> = ({
           제휴 고지
         </span>
         <p className="leading-relaxed">
-          본 페이지에 포함된 링크를 통해 구매가 이루어질 경우, 제휴마케팅 활동의 일환으로 사이트 운영을 위한 일정액의 수수료가 발생할 수 있습니다. (구매자에게 추가 비용은 전혀 발생하지 않습니다.)
+          {article.products.some(product => product.affiliateLinks.some(link => link.platform === '쿠팡')) ? AFFILIATE_DISCLOSURE : '제휴 링크를 통해 구매하면 일정액의 수수료를 받을 수 있습니다.'}
         </p>
       </div>
 
@@ -247,11 +248,11 @@ export const ArticleDetailView: React.FC<ArticleDetailViewProps> = ({
               <div className="flex items-center gap-2">
                 <ShoppingBag className="h-5 w-5 text-amber-800" />
                 <h3 className="text-xl md:text-2xl font-black text-stone-900">
-                  추천 상품 상세 큐레이션 & 최저가 링크
+                  추천 상품과 판매처 링크
                 </h3>
               </div>
               <p className="text-xs md:text-sm text-stone-600 mt-1">
-                실제 구매자 평점 및 가격대 분석을 거친 추천 아이템입니다.
+                상품명과 옵션을 확인해 연결한 판매처입니다. 가격과 구성은 구매 전에 다시 확인하세요.
               </p>
             </div>
             <span className="hidden sm:inline text-xs font-bold text-amber-900 bg-amber-100 px-3 py-1 rounded-full">

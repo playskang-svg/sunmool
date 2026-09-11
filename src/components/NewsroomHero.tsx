@@ -73,7 +73,7 @@ export const NewsroomHero: React.FC<NewsroomHeroProps> = ({
                 </span>
                 {featuredArticle.products.length > 0 && (
                   <span className="bg-amber-600 text-white px-2.5 py-1 rounded text-xs font-bold">
-                    검증 아이템 {featuredArticle.products.length}선 수록
+                    연결 상품 {featuredArticle.products.length}선 수록
                   </span>
                 )}
               </div>

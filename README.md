@@ -40,8 +40,37 @@ Cloudflare DNS는 프록시를 끈 DNS only로 연결합니다.
 배포 대상은 `firebase.json`의 `hosting.site`로 고정되어 있어
 기존 `tipspedia-kr` 메인 사이트의 콘텐츠를 덮어쓰지 않습니다.
 
+## 제휴 링크 운영
+
+`linkmgr`의 쿠팡 API 클라이언트로 후보를 수집한 뒤 상품명·모델·구성을 검토합니다.
+API 검색 결과의 다른 브랜드 상품을 자동으로 연결하지 않습니다.
+
+- 중앙 원본: `~/dev/A-factory/affiliate-links.json`의 `sunmool-*` 키
+- 전체 후보 및 조회 근거: `data/affiliate-candidates.json`
+- 포스팅·카드 연결표와 보류 사유: `data/affiliate-placements.json`
+- 브라우저에 제공하는 공개 데이터: `src/data/affiliate/catalog.json`
+
+후보를 새로 수집하려면 `npm run affiliate:collect`를 실행합니다. 이 명령은
+로컬 `linkmgr`를 사용하며 자동으로 연결표를 바꾸지 않습니다.
+
+```sh
+npm run affiliate:sync
+npm run affiliate:verify
+npm run lint
+npm run build
+```
+
+`affiliate:sync`는 검토 후 활성화한 중앙 링크만 허용된 공개 필드로 내보냅니다.
+API 키·시크릿은 이 파일에 포함하지 않습니다. CI는 커밋된 공개 스냅샷을 빌드하므로
+브라우저나 GitHub 배포 환경에 쿠팡 키가 필요하지 않습니다.
+조회 후 24시간이 지난 가격은 숫자 대신 판매처 확인 안내를 표시합니다.
+리뷰·할인율·정품 보증은 API에서 확인되지 않아 표시하지 않습니다.
+
+브랜드커넥트와 링크프라이스도 중앙 원본에 승인된 상품 링크를 추가하고 연결표에
+키를 등록하면 같은 방식으로 출력됩니다. 현재는 Chrome 확장 연결이 없어
+두 계정의 캠페인과 상품 링크를 수집하지 못했습니다.
+
 ## 현재 앱 범위
 
-현재 원본은 정적 프런트엔드입니다. 기사 편집은 React 메모리 상태에만
-반영되며 새로고침하면 초기화됩니다. 상품 데이터에는 `example-*` 예시 링크가
-포함되어 있습니다. Firebase Hosting 연결은 CMS나 실제 제휴 API 연동을 추가하지 않습니다.
+기사 편집은 React 메모리 상태에만 반영되며 새로고침하면 초기화됩니다.
+포스팅 제휴 링크는 Git으로 관리되는 공개 스냅샷에 저장됩니다.

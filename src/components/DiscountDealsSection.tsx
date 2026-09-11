@@ -1,21 +1,22 @@
 import React, { useState, useMemo, useRef } from 'react';
-import { 
-  Percent, 
-  Flame, 
-  Sparkles, 
-  ArrowRight, 
-  TrendingDown, 
-  Check, 
-  Clock, 
-  ExternalLink, 
-  Star, 
-  ChevronLeft, 
-  ChevronRight, 
-  Tag, 
-  BookOpen, 
-  Zap 
+import {
+  Percent,
+  Flame,
+  Sparkles,
+  ArrowRight,
+  TrendingDown,
+  Check,
+  Clock,
+  ExternalLink,
+  Star,
+  ChevronLeft,
+  ChevronRight,
+  Tag,
+  BookOpen,
+  Zap
 } from 'lucide-react';
 import { DISCOUNT_DEALS, DiscountDealItem } from '../data/discountDeals';
+import { AFFILIATE_DISCLOSURE, priceIsFresh } from '../data/affiliate/catalog';
 
 interface DiscountDealsSectionProps {
   onSelectArticleSlug?: (slug: string) => void;
@@ -83,8 +84,8 @@ export const DiscountDealsSection: React.FC<DiscountDealsSectionProps> = ({
   };
 
   return (
-    <section 
-      id="discount-deals-section" 
+    <section
+      id="discount-deals-section"
       className="mb-12 rounded-2xl bg-gradient-to-b from-stone-900 via-stone-900 to-stone-950 p-5 md:p-8 text-white shadow-xl border border-stone-800"
     >
       {/* Header with Editorial Badge & Live Time Indicator */}
@@ -93,22 +94,22 @@ export const DiscountDealsSection: React.FC<DiscountDealsSectionProps> = ({
           <div className="flex flex-wrap items-center gap-2 mb-2.5">
             <span className="inline-flex items-center gap-1 rounded-full bg-rose-500/20 border border-rose-500/40 px-2.5 py-1 text-xs font-bold text-rose-300">
               <Flame className="h-3.5 w-3.5 text-rose-400 animate-pulse" />
-              <span>실시간 특가 큐레이션</span>
+              <span>선물 상품 큐레이션</span>
             </span>
             <span className="inline-flex items-center gap-1 rounded-full bg-amber-500/15 border border-amber-500/30 px-2.5 py-1 text-[11px] font-medium text-amber-300">
               <Clock className="h-3 w-3" />
-              <span>최대 44% 할인 중</span>
+              <span>구매 전 가격 확인</span>
             </span>
             <span className="text-xs text-stone-400 font-mono hidden sm:inline">
-              파트너사 가격 실시간 추적
+              판매처 조회 정보
             </span>
           </div>
 
           <h2 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-white tracking-tight font-editorial">
-            지금 할인율이 높은 선물 BEST
+            선물로 살펴볼 상품
           </h2>
           <p className="mt-1.5 text-xs sm:text-sm text-stone-300 max-w-2xl leading-relaxed">
-            에디터가 매일 아침 쿠팡·네이버·면세점 가격 변동을 확인하여, <span className="text-amber-300 font-semibold">25%~44% 이상 큰 폭으로 할인 중인 검증된 선물 아이템</span>만 모았습니다.
+            포스팅과 관련된 상품의 판매처를 연결했습니다. <span className="text-amber-300 font-semibold">가격·재고·배송 조건은 구매 전에 판매처에서 확인하세요.</span>
           </p>
 
           {/* Top Affiliate Disclosure Notice */}
@@ -117,7 +118,7 @@ export const DiscountDealsSection: React.FC<DiscountDealsSectionProps> = ({
               제휴 고지
             </span>
             <p className="leading-relaxed text-[11px] sm:text-xs text-stone-300">
-              본 코너의 상품 링크를 통해 구매 시 제휴마케팅 수수료가 발생할 수 있으며, 이는 서비스 운영에 활용됩니다. (구매자 부담 금액은 동일합니다.)
+              {AFFILIATE_DISCLOSURE}
             </p>
           </div>
         </div>
@@ -175,17 +176,6 @@ export const DiscountDealsSection: React.FC<DiscountDealsSectionProps> = ({
               전체 할인
             </button>
             <button
-              onClick={() => setDiscountFilter('super35')}
-              className={`px-2.5 py-1 text-[11px] font-bold rounded-md transition-colors cursor-pointer flex items-center gap-1 ${
-                discountFilter === 'super35'
-                  ? 'bg-rose-600/90 text-white'
-                  : 'text-rose-300 hover:text-rose-200'
-              }`}
-            >
-              <Zap className="h-3 w-3" />
-              <span>35%+ 초특가</span>
-            </button>
-            <button
               onClick={() => setDiscountFilter('under50k')}
               className={`px-2.5 py-1 text-[11px] font-bold rounded-md transition-colors cursor-pointer ${
                 discountFilter === 'under50k'
@@ -203,15 +193,15 @@ export const DiscountDealsSection: React.FC<DiscountDealsSectionProps> = ({
             onChange={(e) => setSortBy(e.target.value as SortOrder)}
             className="bg-stone-800 text-stone-200 text-xs font-semibold px-2.5 py-1.5 rounded-lg border border-stone-700/70 focus:outline-hidden focus:border-amber-400 cursor-pointer shrink-0"
           >
-            <option value="discount">⚡ 할인율 높은순</option>
+            <option value="discount">기본순</option>
             <option value="priceAsc">💰 가격 낮은순</option>
-            <option value="rating">⭐ 리뷰 만족도순</option>
+
           </select>
         </div>
       </div>
 
       {/* Product Cards Container (Responsive Grid with Horizontal Scrolling on Mobile) */}
-      <div 
+      <div
         ref={scrollContainerRef}
         className="mt-6 flex lg:grid lg:grid-cols-3 xl:grid-cols-4 gap-4 overflow-x-auto pb-4 lg:pb-0 scroll-smooth snap-x snap-mandatory"
       >
@@ -236,10 +226,10 @@ export const DiscountDealsSection: React.FC<DiscountDealsSectionProps> = ({
                   />
                   {/* High Visibility Discount Rate Pill */}
                   <div className="absolute top-2.5 left-2.5 flex flex-col gap-1 z-10">
-                    <span className="inline-flex items-center gap-1 rounded-md bg-rose-600 px-2.5 py-1 text-xs sm:text-sm font-black text-white shadow-md">
+                    {deal.discountRate > 0 && <span className="inline-flex items-center gap-1 rounded-md bg-rose-600 px-2.5 py-1 text-xs sm:text-sm font-black text-white shadow-md">
                       <TrendingDown className="h-3.5 w-3.5" />
                       <span>{deal.discountRate}% OFF</span>
-                    </span>
+                    </span>}
                     <span className="inline-block rounded-md bg-black/75 backdrop-blur-xs px-2 py-0.5 text-[10px] font-bold text-amber-300 border border-amber-400/30">
                       {deal.dealBadge}
                     </span>
@@ -272,7 +262,7 @@ export const DiscountDealsSection: React.FC<DiscountDealsSectionProps> = ({
                     </p>
 
                     {/* Rating & Review Count */}
-                    <div className="mt-2 flex items-center gap-1.5 text-xs text-stone-300">
+                    {deal.rating > 0 && deal.reviewCount > 0 && <div className="mt-2 flex items-center gap-1.5 text-xs text-stone-300">
                       <div className="flex items-center text-amber-400">
                         <Star className="h-3 w-3 fill-amber-400 text-amber-400" />
                         <span className="ml-1 font-bold">{deal.rating}</span>
@@ -281,40 +271,41 @@ export const DiscountDealsSection: React.FC<DiscountDealsSectionProps> = ({
                       <span className="text-[11px] text-stone-400">
                         리뷰 {deal.reviewCount.toLocaleString()}개
                       </span>
-                    </div>
+                    </div>}
                   </div>
 
                   {/* Price Section with High Contrast Legibility */}
                   <div className="mt-4 pt-3 border-t border-stone-700/70">
-                    <div className="flex items-baseline justify-between">
+                    {deal.savedAmount > 0 && <div className="flex items-baseline justify-between">
                       <span className="text-xs text-stone-400 line-through">
                         {deal.originalPrice.toLocaleString()}원
                       </span>
                       <span className="text-[11px] font-bold text-rose-400">
                         -{deal.savedAmount.toLocaleString()}원 할인
                       </span>
-                    </div>
+                    </div>}
 
                     <div className="mt-0.5 flex items-baseline justify-between">
                       <div className="flex items-baseline gap-1">
                         <span className="text-lg sm:text-xl font-extrabold text-white tracking-tight">
-                          {deal.discountPrice.toLocaleString()}
+                          {priceIsFresh(deal.checkedAt) ? deal.discountPrice.toLocaleString() : '판매처 확인'}
                         </span>
-                        <span className="text-xs font-semibold text-stone-300">원</span>
+                        {priceIsFresh(deal.checkedAt) && <span className="text-xs font-semibold text-stone-300">원</span>}
                       </div>
-                      <span className="text-[10px] text-stone-400">실시간 최저가</span>
+                      <span className="text-[10px] text-stone-400">조회 가격</span>
                     </div>
 
+                    <p className="mt-2 text-[10px] text-stone-400">{deal.checkedAt && `확인: ${new Date(deal.checkedAt).toLocaleDateString('ko-KR')}`}</p>
                     {/* Action Buttons */}
                     <div className="mt-3 flex items-center gap-1.5">
                       {/* Primary Buy / Affiliate Link */}
                       <a
                         href={deal.affiliateLinks[0]?.url || '#'}
                         target="_blank"
-                        rel="noopener noreferrer"
+                        rel="noopener noreferrer sponsored"
                         className="flex-1 inline-flex items-center justify-center gap-1.5 rounded-lg bg-rose-600 hover:bg-rose-500 py-2 px-3 text-xs font-bold text-white transition-all shadow-sm active:scale-95 cursor-pointer"
                       >
-                        <span>최저가 확인</span>
+                        <span>판매처 확인</span>
                         <ExternalLink className="h-3 w-3" />
                       </a>
 

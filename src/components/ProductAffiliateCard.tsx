@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { ExternalLink, Star, CheckCircle, Tag, ShoppingBag, ShieldCheck } from 'lucide-react';
 import { ProductItem } from '../types';
+import { priceIsFresh } from '../data/affiliate/catalog';
 
 interface ProductAffiliateCardProps {
   product: ProductItem;
@@ -48,11 +49,11 @@ export const ProductAffiliateCard: React.FC<ProductAffiliateCardProps> = ({ prod
             <Tag className="h-3 w-3" />
             {product.highlightTag}
           </span>
-          <div className="flex items-center text-xs font-bold text-amber-600">
+          {product.rating > 0 && product.reviewCount > 0 && <div className="flex items-center text-xs font-bold text-amber-600">
             <Star className="h-3.5 w-3.5 fill-amber-400 text-amber-400 mr-0.5" />
             <span>{product.rating}</span>
             <span className="text-stone-400 font-normal ml-1">({product.reviewCount.toLocaleString()}개 리뷰)</span>
-          </div>
+          </div>}
         </div>
       </div>
 
@@ -99,11 +100,11 @@ export const ProductAffiliateCard: React.FC<ProductAffiliateCardProps> = ({ prod
           <div className="mt-5 pt-4 border-t border-stone-100">
             <div className="flex flex-wrap items-baseline justify-between gap-2 mb-3">
               <div>
-                <span className="text-xs text-stone-400 block">선물저널 큐레이션 최저가</span>
+                <span className="text-xs text-stone-400 block">판매처 조회 가격</span>
                 <div className="flex items-baseline gap-2">
                   <span className="text-2xl font-black text-stone-900 tracking-tight">
-                    {product.price.toLocaleString()}
-                    <span className="text-base font-medium ml-0.5">원</span>
+                    {priceIsFresh(product.checkedAt) ? product.price.toLocaleString() : '판매처에서 확인'}
+                    {priceIsFresh(product.checkedAt) && <span className="text-base font-medium ml-0.5">원</span>}
                   </span>
                   {product.originalPrice && product.originalPrice > product.price && (
                     <span className="text-sm text-stone-400 line-through">
@@ -115,16 +116,17 @@ export const ProductAffiliateCard: React.FC<ProductAffiliateCardProps> = ({ prod
 
               <div className="flex items-center gap-1.5 text-xs text-stone-500 bg-stone-50 px-2.5 py-1 rounded">
                 <ShieldCheck className="h-3.5 w-3.5 text-stone-600" />
-                <span>정품 인증 보증</span>
+                <span>구성·배송 조건 확인</span>
               </div>
             </div>
 
+            <p className="mb-3 text-xs text-stone-500">{product.checkedAt && `확인: ${new Date(product.checkedAt).toLocaleString('ko-KR')}. `}가격과 재고는 변경될 수 있으며 최종 가격·옵션은 판매처에서 확인하세요.</p>
             {/* Affiliate Buttons (Coupang, Naver, Kakao) */}
             <div className="flex flex-wrap gap-2">
               {product.affiliateLinks.map((link, idx) => {
                 const isCoupang = link.platform === '쿠팡';
                 const isKakao = link.platform === '카카오선물하기';
-                const isNaver = link.platform === '네이버';
+                const isNaver = link.platform === '네이버' || link.platform === '브랜드커넥트';
 
                 let btnStyle = "bg-stone-900 text-white hover:bg-stone-800";
                 if (isCoupang) {

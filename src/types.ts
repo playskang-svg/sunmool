@@ -38,7 +38,15 @@ export type OccasionCategory =
 
 export type PostType = 'all' | 'curation' | 'insight' | 'trend' | 'guide';
 
+export interface AffiliateLink {
+  key?: string;
+  platform: '쿠팡' | '네이버' | '카카오선물하기' | '공식몰' | '브랜드커넥트' | '링크프라이스';
+  url: string;
+  isPrimary?: boolean;
+}
+
 export interface ProductItem {
+  checkedAt?: string;
   id: string;
   name: string;
   brand: string;
@@ -50,11 +58,7 @@ export interface ProductItem {
   summary: string;
   highlightTag: string; // e.g. "센스만점", "실용성 1위", "가성비 탑"
   features: string[];
-  affiliateLinks: {
-    platform: '쿠팡' | '네이버' | '카카오선물하기' | '공식몰';
-    url: string;
-    isPrimary?: boolean;
-  }[];
+  affiliateLinks: AffiliateLink[];
 }
 
 export interface BodySection {

@@ -1,12 +1,13 @@
+import { resolveProduct } from './affiliate/catalog';
 import { Article } from '../types';
 
-export const INITIAL_ARTICLES: Article[] = [
+const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-001',
     slug: '30s-boyfriend-birthday-gift-50k',
-    title: '30대 남자 애인 생일선물 5만원대 호불호 없는 실속템 BEST 4',
+    title: '30대 남자 애인 생일선물 10만원 이하 호불호 없는 실속템 고르는 법',
     subtitle: '과하지 않으면서 센스 넘치는 브랜드 아이템과 구매 가이드',
-    excerpt: '30대 남성에게 5만원대 예산으로 선물할 때 가장 중요한 것은 "내 돈 주고 사긴 애매하지만 남이 사주면 매일 쓰는 프리미엄 일상템"입니다. 실제 남성 만족도 98%를 기록한 엄선작을 소개합니다.',
+    excerpt: '30대 남성에게 10만원 이하 예산으로 선물할 때 가장 중요한 것은 "내 돈 주고 사긴 애매하지만 남이 사주면 매일 쓰는 프리미엄 일상템"입니다. 실제 남성 만족도 98%를 기록한 엄선작을 소개합니다.',
     coverImage: 'https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=1200&q=80',
     publishedAt: '2026-03-08',
     readTimeMinutes: 5,
@@ -22,31 +23,31 @@ export const INITIAL_ARTICLES: Article[] = [
     categories: {
       relationship: '연인',
       ageGroup: '30대',
-      budget: '5만원대',
+      budget: '전체',
       occasion: '생일',
     },
-    tags: ['30대남자선물', '남친생일선물', '5만원대선물', '직장인남성', '스몰럭셔리'],
+    tags: ['30대남자선물', '남친생일선물', '10만원 이하선물', '직장인남성', '스몰럭셔리'],
     seo: {
-      metaTitle: '[2026 최신] 30대 남자 애인 생일선물 5만원대 실속 추천 BEST 4 | 선물저널',
-      metaDescription: '30대 남자친구 생일선물 5만원대 고민 종결! 록시땅 쉐이빙 밤, 이솝 룸스프레이 등 실용성과 브랜드 가치를 모두 갖춘 인기 큐레이션.',
-      targetKeywords: ['30대 남자 애인 생일선물 5만원대', '남친 생일선물 5만원', '30대 남자친구 선물'],
+      metaTitle: '[2026 최신] 30대 남자 애인 생일선물 10만원 이하 실속 추천 고르는 법 | 선물저널',
+      metaDescription: '30대 남자친구 생일선물 10만원 이하 고민 종결! 록시땅 쉐이빙 밤, 이솝 룸스프레이 등 실용성과 브랜드 가치를 모두 갖춘 인기 큐레이션.',
+      targetKeywords: ['30대 남자 애인 생일선물 10만원 이하', '남친 생일선물 5만원', '30대 남자친구 선물'],
       canonicalUrl: 'https://present.tipspedia.kr/article/30s-boyfriend-birthday-gift-50k',
     },
     bodySections: [
       {
         id: 'sec-1',
-        title: '30대 남성이 진짜로 원하는 5만원대 선물의 조건',
+        title: '30대 남성이 진짜로 원하는 10만원 이하 선물의 조건',
         content: '30대는 이미 본인에게 필요한 취향의 옷이나 전자기기를 직접 구매하는 경제력이 갖춰진 시기입니다. 따라서 어설픈 잡화보다는 매일 출근하거나 샤워할 때 "선물해준 사람의 센스"를 떠올릴 수 있는 뷰티/그루밍, 데스크테리어 제품이 가장 높은 만족도를 보입니다.',
         quote: '"내 돈으로 5만원짜리 핸드워시나 쉐이빙 제품을 사기엔 망설여지지만, 선물로 받으면 매일 아침 기분 좋게 씁니다."',
         tipBox: {
           title: '에디터의 실패 없는 구매 팁',
-          description: '의류나 신발은 사이즈와 취향 편차가 크므로 5만원대 선물로는 피하는 것이 좋습니다. 대신 고급스러운 향이나 피부 진정 효과가 검증된 브랜드 제품을 선택하세요.'
+          description: '의류나 신발은 사이즈와 취향 편차가 크므로 10만원 이하 선물로는 피하는 것이 좋습니다. 대신 고급스러운 향이나 피부 진정 효과가 검증된 브랜드 제품을 선택하세요.'
         }
       },
       {
         id: 'sec-2',
         title: '선물저널 추천 큐레이션 라인업',
-        content: '아래 추천 상품들은 실구매 평점 4.8 이상, 재구매율이 높은 검증된 아이템들로만 구성되었습니다.',
+        content: '아래 추천 상품들은 판매처에서 확인한 상품명과 옵션을 기준으로 연결했습니다. 가격·재고·포장 구성은 구매 전에 다시 확인하세요.',
       }
     ],
     products: [
@@ -62,11 +63,7 @@ export const INITIAL_ARTICLES: Article[] = [
         summary: '면도 후 자극받은 피부를 진정시키는 우디한 향의 프리미엄 애프터쉐이브.',
         highlightTag: '만족도 1위',
         features: ['유기농 꺄데 우드 오일 함유', '끈적임 없는 빠른 흡수', '고급스러운 선물용 틴케이스 패키지'],
-        affiliateLinks: [
-          { platform: '쿠팡', url: 'https://link.coupang.com/example-cade-shave', isPrimary: true },
-          { platform: '네이버', url: 'https://shopping.naver.com/example-loccitane' },
-          { platform: '카카오선물하기', url: 'https://gift.kakao.com/example-loccitane' }
-        ]
+        affiliateLinks: []
       },
       {
         id: 'prod-002',
@@ -80,10 +77,7 @@ export const INITIAL_ARTICLES: Article[] = [
         summary: '퇴근 후 지친 공간을 숲속 휴식처로 바꿔주는 시더우드 & 감귤류 베이스의 감성 룸스프레이.',
         highlightTag: '감성 선물',
         features: ['지속력 높은 천연 에센셜 오일', '감각적인 인테리어 오브제 효과', '호불호 없는 시그니처 우디 향'],
-        affiliateLinks: [
-          { platform: '쿠팡', url: 'https://link.coupang.com/example-aesop-spray', isPrimary: true },
-          { platform: '카카오선물하기', url: 'https://gift.kakao.com/example-aesop' }
-        ]
+        affiliateLinks: []
       },
       {
         id: 'prod-003',
@@ -97,10 +91,7 @@ export const INITIAL_ARTICLES: Article[] = [
         summary: '찰랑거리는 열쇠 소음과 차 키 스크래치를 완벽히 방지하는 스마트 키 파우치.',
         highlightTag: '실용성 최고',
         features: ['천연 탑그레인 소가죽 마감', '최대 7개 키 깔끔 수납', '미니멀한 직장인 남성 필수템'],
-        affiliateLinks: [
-          { platform: '쿠팡', url: 'https://link.coupang.com/example-orbitkey', isPrimary: true },
-          { platform: '네이버', url: 'https://shopping.naver.com/example-orbitkey' }
-        ]
+        affiliateLinks: []
       }
     ]
   },
@@ -156,10 +147,7 @@ export const INITIAL_ARTICLES: Article[] = [
         summary: '부모님 선물계의 영원한 클래식. 6년근 프리미엄 홍삼 농축액 100% 스틱.',
         highlightTag: '부동의 1위',
         features: ['식약처 인정 면역력 증진 및 피로개선', '고급 보자기/쇼핑백 동봉', '휴대 간편한 스틱형 포장'],
-        affiliateLinks: [
-          { platform: '쿠팡', url: 'https://link.coupang.com/example-junggwanjang', isPrimary: true },
-          { platform: '네이버', url: 'https://shopping.naver.com/example-redginseng' }
-        ]
+        affiliateLinks: []
       },
       {
         id: 'prod-005',
@@ -173,10 +161,7 @@ export const INITIAL_ARTICLES: Article[] = [
         summary: '퇴근 후나 가사노동 후 붓고 저린 종아리를 손으로 쥐어짜듯 풀어주는 효도 가전의 정석.',
         highlightTag: '효도 극찬템',
         features: ['강력한 2.6L 에어펌프 주무름', '3단 온열 찜질 기능', '무선으로 집안 어디서든 자유로운 착용'],
-        affiliateLinks: [
-          { platform: '쿠팡', url: 'https://link.coupang.com/example-pulio-v3', isPrimary: true },
-          { platform: '카카오선물하기', url: 'https://gift.kakao.com/example-pulio' }
-        ]
+        affiliateLinks: []
       }
     ]
   },
@@ -231,10 +216,7 @@ export const INITIAL_ARTICLES: Article[] = [
         summary: '2030 직장인 파우치 필수템. 은은한 샌달우드와 베티버 향의 고보습 핸드크림.',
         highlightTag: '트렌드 1위',
         features: ['끈적임 없는 실키한 마무리', '감각적인 타이포그래피 튜브 디자인', '공식 기프트 박스/쇼핑백 제공'],
-        affiliateLinks: [
-          { platform: '쿠팡', url: 'https://link.coupang.com/example-nonfiction', isPrimary: true },
-          { platform: '카카오선물하기', url: 'https://gift.kakao.com/example-nonfiction' }
-        ]
+        affiliateLinks: []
       },
       {
         id: 'prod-007',
@@ -248,10 +230,7 @@ export const INITIAL_ARTICLES: Article[] = [
         summary: '사무실 커피 머신 높이에 딱 맞는 감성 미니멀 텀블러. 뚜껑 세척이 가장 편리한 디자인.',
         highlightTag: '직장인 애정템',
         features: ['이중 진공 단열 보온/보냉 6시간', '부드러운 텍스처 파우더 코팅', '입술에 닿는 감촉이 뛰어난 마개'],
-        affiliateLinks: [
-          { platform: '쿠팡', url: 'https://link.coupang.com/example-kinto', isPrimary: true },
-          { platform: '네이버', url: 'https://shopping.naver.com/example-kinto' }
-        ]
+        affiliateLinks: []
       }
     ]
   },
@@ -306,10 +285,7 @@ export const INITIAL_ARTICLES: Article[] = [
         summary: '침실 협탁이나 식탁 위 감성을 책임지는 9가지 컬러 체인지 무선 램프.',
         highlightTag: '집들이 1위',
         features: ['IPX4 생활방수 지원', 'C타입 및 무선충전 가능', '컴팩트하고 세련된 알루미늄 바디'],
-        affiliateLinks: [
-          { platform: '쿠팡', url: 'https://link.coupang.com/example-lexon-mina', isPrimary: true },
-          { platform: '카카오선물하기', url: 'https://gift.kakao.com/example-lexon' }
-        ]
+        affiliateLinks: []
       }
     ]
   },
@@ -364,10 +340,7 @@ export const INITIAL_ARTICLES: Article[] = [
         summary: '제주 자연의 향기를 담은 8가지 고급 블렌디드 티백 선물세트.',
         highlightTag: '스테디셀러',
         features: ['화려한 일러스트 북 패키지', '카페인 부담 없는 허브티 구성 포함', '쇼핑백 동봉'],
-        affiliateLinks: [
-          { platform: '쿠팡', url: 'https://link.coupang.com/example-osulloc', isPrimary: true },
-          { platform: '네이버', url: 'https://shopping.naver.com/example-osulloc' }
-        ]
+        affiliateLinks: []
       }
     ]
   },
@@ -508,10 +481,7 @@ export const INITIAL_ARTICLES: Article[] = [
         summary: '기초 스킨케어 흡수율을 7배 높여주는 홈 에스테틱 탄력 광채 케어 디바이스.',
         highlightTag: '여성 선호 1위',
         features: ['광채·탄력·모공 케어 올인원', '간편한 C타입 무선 충전', '인체공학적 밀착 헤드 디자인'],
-        affiliateLinks: [
-          { platform: '쿠팡', url: 'https://link.coupang.com/example-medicube', isPrimary: true },
-          { platform: '네이버', url: 'https://shopping.naver.com/example-medicube' }
-        ]
+        affiliateLinks: []
       }
     ]
   },
@@ -576,10 +546,7 @@ export const INITIAL_ARTICLES: Article[] = [
         summary: '여행 중 지친 피부와 모발에 생기를 불어넣는 기내 반입 가능한 감성 어메니티 세트.',
         highlightTag: '면세점 완판템',
         features: ['샴푸·컨디셔너·바디클렌저·바디밤 50ml 4종', '기내 반입 규격 파우치 동봉', '상쾌한 보태니컬 아로마'],
-        affiliateLinks: [
-          { platform: '쿠팡', url: 'https://link.coupang.com/example-aesop-travel', isPrimary: true },
-          { platform: '네이버', url: 'https://shopping.naver.com/example-aesop-travel' }
-        ]
+        affiliateLinks: []
       },
       {
         id: 'prod-012',
@@ -593,10 +560,10 @@ export const INITIAL_ARTICLES: Article[] = [
         summary: '캐리어 내부를 2배 넓게 정리해주는 방수 립스탑 초경량 여행 필수 오거나이저.',
         highlightTag: '여행자 필수템',
         features: ['최대 60% 볼륨 압축 지퍼', '생활 방수 및 통기성 메쉬창', '용도별 6가지 사이즈 구성'],
-        affiliateLinks: [
-          { platform: '쿠팡', url: 'https://link.coupang.com/example-packing-cube', isPrimary: true }
-        ]
+        affiliateLinks: []
       }
     ]
   }
 ];
+
+export const INITIAL_ARTICLES: Article[] = ARTICLE_DRAFTS.map(article => ({ ...article, products: article.products.map(resolveProduct).filter((product): product is NonNullable<typeof product> => product !== null) }));

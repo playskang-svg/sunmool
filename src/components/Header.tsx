@@ -242,7 +242,7 @@ export const Header: React.FC<HeaderProps> = ({
             <Flame className="h-3.5 w-3.5 text-rose-600" />
             <span>할인 특가</span>
             <span className="rounded-full bg-rose-600 text-white px-1.5 py-0.2 text-[10px] font-black shadow-xs">
-              ~44%
+              상품 보기
             </span>
           </button>
 
@@ -335,7 +335,7 @@ export const Header: React.FC<HeaderProps> = ({
                 <span>🔥 실시간 할인 특가 선물 코너</span>
               </div>
               <span className="rounded bg-rose-600 text-white text-[10px] px-1.5 py-0.5 font-bold">
-                최대 44%
+                상품 보기
               </span>
             </button>
           </div>

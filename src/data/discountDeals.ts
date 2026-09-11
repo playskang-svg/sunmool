@@ -1,4 +1,7 @@
+import type { AffiliateLink } from '../types';
+import { resolveDeal } from './affiliate/catalog';
 export interface DiscountDealItem {
+  checkedAt?: string;
   id: string;
   name: string;
   brand: string;
@@ -14,14 +17,10 @@ export interface DiscountDealItem {
   deliveryBadge: string; // e.g. '로켓익일도착', '무료배송'
   recommendFor: string; // e.g. '2030 연인·친구 생일', '부모님 명절 효도'
   articleSlug?: string;
-  affiliateLinks: {
-    platform: '쿠팡' | '네이버' | '카카오선물하기' | '공식몰';
-    url: string;
-    isPrimary?: boolean;
-  }[];
+  affiliateLinks: AffiliateLink[];
 }
 
-export const DISCOUNT_DEALS: DiscountDealItem[] = [
+const DEAL_DRAFTS: DiscountDealItem[] = [
   {
     id: 'deal-001',
     name: '트래블러스 초이스 모듈형 초경량 압축 여행 파우치 6종 세트',
@@ -38,10 +37,7 @@ export const DISCOUNT_DEALS: DiscountDealItem[] = [
     deliveryBadge: '무료배송',
     recommendFor: '국내·해외 여행 준비 및 출장 선물',
     articleSlug: 'travel-gift-recommendations-guide',
-    affiliateLinks: [
-      { platform: '쿠팡', url: 'https://link.coupang.com/example-packing-cube', isPrimary: true },
-      { platform: '네이버', url: 'https://shopping.naver.com/example-packing-cube' }
-    ]
+    affiliateLinks: []
   },
   {
     id: 'deal-002',
@@ -59,10 +55,7 @@ export const DISCOUNT_DEALS: DiscountDealItem[] = [
     deliveryBadge: '로켓익일도착',
     recommendFor: '신혼부부 집들이 & 취향 저격 승진선물',
     articleSlug: '40s-spouse-wedding-anniversary-gift-100k',
-    affiliateLinks: [
-      { platform: '쿠팡', url: 'https://link.coupang.com/example-nespresso-pop', isPrimary: true },
-      { platform: '네이버', url: 'https://shopping.naver.com/example-nespresso-pop' }
-    ]
+    affiliateLinks: []
   },
   {
     id: 'deal-003',
@@ -80,10 +73,7 @@ export const DISCOUNT_DEALS: DiscountDealItem[] = [
     deliveryBadge: '선물포장무료',
     recommendFor: '직장동료 이직·입사 축하 및 가벼운 감사선물',
     articleSlug: '20s-colleague-career-gift-under-30k',
-    affiliateLinks: [
-      { platform: '쿠팡', url: 'https://link.coupang.com/example-kinto-set', isPrimary: true },
-      { platform: '카카오선물하기', url: 'https://gift.kakao.com/example-kinto-set' }
-    ]
+    affiliateLinks: []
   },
   {
     id: 'deal-004',
@@ -101,10 +91,7 @@ export const DISCOUNT_DEALS: DiscountDealItem[] = [
     deliveryBadge: '무료배송',
     recommendFor: '연인 생일 및 음악·인테리어 애호가 집들이',
     articleSlug: '40s-spouse-wedding-anniversary-gift-100k',
-    affiliateLinks: [
-      { platform: '쿠팡', url: 'https://link.coupang.com/example-marshall-emberton', isPrimary: true },
-      { platform: '네이버', url: 'https://shopping.naver.com/example-marshall-emberton' }
-    ]
+    affiliateLinks: []
   },
   {
     id: 'deal-005',
@@ -122,10 +109,7 @@ export const DISCOUNT_DEALS: DiscountDealItem[] = [
     deliveryBadge: '로켓익일도착',
     recommendFor: '부모님 환갑·명절 효도 및 서서 일하는 직장인',
     articleSlug: '50s-parents-holiday-gift-over-100k',
-    affiliateLinks: [
-      { platform: '쿠팡', url: 'https://link.coupang.com/example-pulio-v3', isPrimary: true },
-      { platform: '카카오선물하기', url: 'https://gift.kakao.com/example-pulio' }
-    ]
+    affiliateLinks: []
   },
   {
     id: 'deal-006',
@@ -143,10 +127,7 @@ export const DISCOUNT_DEALS: DiscountDealItem[] = [
     deliveryBadge: '무료배송',
     recommendFor: '체력 보충이 필요한 시험·야근 지인 및 부모님',
     articleSlug: '50s-parents-holiday-gift-over-100k',
-    affiliateLinks: [
-      { platform: '쿠팡', url: 'https://link.coupang.com/example-orthomol', isPrimary: true },
-      { platform: '카카오선물하기', url: 'https://gift.kakao.com/example-orthomol' }
-    ]
+    affiliateLinks: []
   },
   {
     id: 'deal-007',
@@ -164,10 +145,7 @@ export const DISCOUNT_DEALS: DiscountDealItem[] = [
     deliveryBadge: '선물포장무료',
     recommendFor: '2030 여성 생일 & 신혼부부 고급 집들이',
     articleSlug: '30s-lover-birthday-gift-50k',
-    affiliateLinks: [
-      { platform: '쿠팡', url: 'https://link.coupang.com/example-diptyque-candle', isPrimary: true },
-      { platform: '네이버', url: 'https://shopping.naver.com/example-diptyque-candle' }
-    ]
+    affiliateLinks: []
   },
   {
     id: 'deal-008',
@@ -185,10 +163,7 @@ export const DISCOUNT_DEALS: DiscountDealItem[] = [
     deliveryBadge: '로켓익일도착',
     recommendFor: '여행을 앞둔 친구 & 실패 없는 스몰 럭셔리',
     articleSlug: 'travel-gift-recommendations-guide',
-    affiliateLinks: [
-      { platform: '쿠팡', url: 'https://link.coupang.com/example-aesop-travel', isPrimary: true },
-      { platform: '카카오선물하기', url: 'https://gift.kakao.com/example-aesop-travel' }
-    ]
+    affiliateLinks: []
   },
   {
     id: 'deal-009',
@@ -206,9 +181,8 @@ export const DISCOUNT_DEALS: DiscountDealItem[] = [
     deliveryBadge: '전용쇼핑백동봉',
     recommendFor: '2030 직장동료 생일 & 친구 가벼운 기념선물',
     articleSlug: '20s-colleague-career-gift-under-30k',
-    affiliateLinks: [
-      { platform: '쿠팡', url: 'https://link.coupang.com/example-nonfiction-duo', isPrimary: true },
-      { platform: '카카오선물하기', url: 'https://gift.kakao.com/example-nonfiction-duo' }
-    ]
+    affiliateLinks: []
   }
 ];
+
+export const DISCOUNT_DEALS: DiscountDealItem[] = DEAL_DRAFTS.map(resolveDeal).filter((deal): deal is DiscountDealItem => deal !== null);

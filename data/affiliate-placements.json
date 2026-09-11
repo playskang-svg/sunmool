@@ -1,0 +1,63 @@
+{
+  "site": "present.tipspedia.kr",
+  "placements": {
+    "prod-002": [
+      "sunmool-coupang-aesop-room"
+    ],
+    "prod-004": [
+      "sunmool-coupang-redginseng"
+    ],
+    "prod-005": [
+      "sunmool-coupang-pulio"
+    ],
+    "prod-006": [
+      "sunmool-coupang-nonfiction"
+    ],
+    "prod-008": [
+      "sunmool-coupang-lexon"
+    ],
+    "prod-010": [
+      "sunmool-coupang-medicube"
+    ],
+    "prod-011": [
+      "sunmool-coupang-aesop-travel"
+    ],
+    "deal-002": [
+      "sunmool-coupang-nespresso"
+    ],
+    "deal-003": [
+      "sunmool-coupang-kinto"
+    ],
+    "deal-004": [
+      "sunmool-coupang-marshall"
+    ],
+    "deal-005": [
+      "sunmool-coupang-pulio"
+    ],
+    "deal-006": [
+      "sunmool-coupang-orthomol"
+    ],
+    "deal-007": [
+      "sunmool-coupang-diptyque"
+    ],
+    "deal-008": [
+      "sunmool-coupang-aesop-travel"
+    ],
+    "deal-009": [
+      "sunmool-coupang-nonfiction-duo"
+    ]
+  },
+  "pending": {
+    "prod-001": "정확한 록시땅 꺄데 쉐이빙 세트 미확인",
+    "prod-003": "정확한 오비키 레더 키 오거나이저 미확인",
+    "prod-007": "일치 모델 조회가격 49460원으로 기사 예산 3만원 초과",
+    "prod-009": "원본 구성·가격 불일치 및 선생님 선물 법적 조건 검토 필요",
+    "prod-012": "트래블러스 초이스 파우치 6종 미확인",
+    "deal-001": "트래블러스 초이스 파우치 6종 미확인"
+  },
+  "providers": {
+    "coupang": "API 수집 및 검토 완료",
+    "brandconnect": "Chrome 확장 연결 대기; 계정 내 캠페인 미조회",
+    "linkprice": "Chrome 확장 연결 대기; 기존 원본의 20개 링크는 수리 서비스로 선물 포스팅에 부적합"
+  }
+}

@@ -26,6 +26,7 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run lint
+      - run: npm run affiliate:verify
       - run: npm run build
       - name: Write deployment revision
         run: printf '%s\n' "$GITHUB_SHA" > dist/version.txt

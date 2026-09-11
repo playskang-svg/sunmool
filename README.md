@@ -26,6 +26,9 @@ npm run build
 `.github/workflows/firebase-hosting.yml`이 PR에서 타입 검사와 빌드를 실행하고,
 `main` 반영 시 Firebase Hosting에 `dist/`를 배포합니다.
 배포 후 `version.txt`가 해당 Git 커밋과 일치하는지 확인합니다.
+별도 `verify-domain` 작업이 `present.tipspedia.kr`의 유효한 HTTPS 인증서와
+배포 커밋까지 확인해야 전체 워크플로가 성공합니다. 최초 인증서 발급 중에는
+최대 30분간 재확인하며, 시간 내 완료되지 않으면 실패로 표시합니다.
 수동 실행은 GitHub Actions의 Run workflow에서 main을 선택합니다.
 
 배포 전용 서비스계정은 GitHub Actions의

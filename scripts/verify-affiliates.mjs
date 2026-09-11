@@ -12,6 +12,18 @@ try {
  execFileSync(resolve('node_modules/.bin/esbuild'),[entry,'--bundle','--platform=node','--format=cjs',`--outfile=${output}`],{stdio:'pipe'});
  const {INITIAL_ARTICLES,DISCOUNT_DEALS,priceIsFresh,resolveProduct,ProductAffiliateCard,createElement,renderToStaticMarkup}=createRequire(import.meta.url)(output);
  const catalog=JSON.parse(readFileSync('src/data/affiliate/catalog.json','utf8'));
+ const apiEvidence=['data/affiliate-candidates.json','data/affiliate-candidates-followup.json'].flatMap(file =>
+  Object.values(JSON.parse(readFileSync(file,'utf8')).queries).flatMap(query => query.products || [])
+ );
+ for(const entry of Object.values(catalog.entries)){
+  if(entry.network !== 'coupang') continue;
+  const evidence=apiEvidence.find(product => product.url === entry.url);
+  assert(evidence,`Missing exact API-issued URL evidence: ${entry.key}`);
+  for(const field of ['id','name','price','imageUrl']) assert.equal(entry.product[field],evidence[field],`Product mismatch: ${entry.key}/${field}`);
+  const url=new URL(entry.url);
+  assert.equal(url.searchParams.get('pageKey'),entry.product.id);
+  assert.equal(url.searchParams.get('subid'),'sunmool');
+ }
  const config=JSON.parse(readFileSync('data/affiliate-placements.json','utf8'));
  const products=INITIAL_ARTICLES.flatMap(a=>a.products),placements=[...products,...DISCOUNT_DEALS];
  assert.equal(placements.length,Object.keys(config.placements).length);

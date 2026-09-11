@@ -1,0 +1,57 @@
+name: Deploy to Firebase Hosting
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: firebase-present-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run build
+      - name: Write deployment revision
+        run: printf '%s\n' "$GITHUB_SHA" > dist/version.txt
+      - name: Check deployment credential
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        env:
+          FIREBASE_SA: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_TIPSPEDIA_KR }}
+        run: test -n "$FIREBASE_SA"
+      - name: Deploy live Hosting site
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_TIPSPEDIA_KR }}
+          channelId: live
+          projectId: tipspedia-kr
+          firebaseToolsVersion: 15.29.0
+      - name: Verify deployed revision
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        run: |
+          for attempt in 1 2 3 4 5 6; do
+            revision=$(curl --fail --silent --show-error "https://tipspedia-present.web.app/version.txt?run=$GITHUB_RUN_ID")
+            if [ "$revision" = "$GITHUB_SHA" ]; then
+              curl --fail --silent --show-error https://tipspedia-present.web.app/ | grep -q 'https://present.tipspedia.kr'
+              exit 0
+            fi
+            sleep 10
+          done
+          echo 'Live revision does not match this commit.'
+          exit 1

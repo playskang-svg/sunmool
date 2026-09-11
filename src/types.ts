@@ -1,0 +1,114 @@
+export type RelationshipCategory = 
+  | '전체'
+  | '연인'
+  | '배우자'
+  | '부모님'
+  | '자녀'
+  | '친구'
+  | '직장동료'
+  | '선생님';
+
+export type AgeGroupCategory = 
+  | '전체'
+  | '10대'
+  | '20대'
+  | '30대'
+  | '40대'
+  | '50대'
+  | '60대 이상';
+
+export type BudgetCategory = 
+  | '전체'
+  | '3만원 이하'
+  | '5만원대'
+  | '10만원대'
+  | '10만원 이상';
+
+export type OccasionCategory = 
+  | '전체'
+  | '생일'
+  | '기념일'
+  | '명절'
+  | '입학·졸업'
+  | '승진·이직'
+  | '집들이'
+  | '스승의날'
+  | '크리스마스'
+  | '일상·응원';
+
+export type PostType = 'all' | 'curation' | 'insight' | 'trend' | 'guide';
+
+export interface ProductItem {
+  id: string;
+  name: string;
+  brand: string;
+  price: number;
+  originalPrice?: number;
+  rating: number;
+  reviewCount: number;
+  imageUrl: string;
+  summary: string;
+  highlightTag: string; // e.g. "센스만점", "실용성 1위", "가성비 탑"
+  features: string[];
+  affiliateLinks: {
+    platform: '쿠팡' | '네이버' | '카카오선물하기' | '공식몰';
+    url: string;
+    isPrimary?: boolean;
+  }[];
+}
+
+export interface BodySection {
+  id: string;
+  title?: string;
+  content: string;
+  quote?: string;
+  tipBox?: {
+    title: string;
+    description: string;
+  };
+  productIndex?: number; // link to products array
+}
+
+export interface Article {
+  id: string;
+  slug: string;
+  title: string;
+  subtitle: string;
+  excerpt: string;
+  coverImage: string;
+  publishedAt: string;
+  readTimeMinutes: number;
+  viewCount: number;
+  isFeatured?: boolean;
+  isEditorPick?: boolean;
+  postType: 'curation' | 'insight' | 'trend' | 'guide';
+  author: {
+    name: string;
+    role: string;
+    avatar: string;
+  };
+  categories: {
+    relationship?: RelationshipCategory;
+    ageGroup?: AgeGroupCategory;
+    budget?: BudgetCategory;
+    occasion?: OccasionCategory;
+  };
+  tags: string[];
+  products: ProductItem[];
+  bodySections: BodySection[];
+  seo: {
+    metaTitle: string;
+    metaDescription: string;
+    targetKeywords: string[];
+    canonicalUrl: string;
+  };
+}
+
+export interface FilterState {
+  relationship: RelationshipCategory;
+  ageGroup: AgeGroupCategory;
+  budget: BudgetCategory;
+  occasion: OccasionCategory;
+  postType: PostType;
+  searchQuery: string;
+}

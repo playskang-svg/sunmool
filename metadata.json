@@ -1,0 +1,6 @@
+{
+  "name": "선물저널 | Gift Journal",
+  "description": "tipspedia의 선물 추천 큐레이션 매거진 — 관계별·연령별·예산별·상황별 맞춤 선물 가이드 및 트렌드 인사이트",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

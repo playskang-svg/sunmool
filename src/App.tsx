@@ -1,0 +1,586 @@
+import React, { useState, useMemo, useEffect } from 'react';
+import { 
+  Sparkles, 
+  Search, 
+  Compass, 
+  Layers, 
+  TrendingUp, 
+  Filter, 
+  ArrowRight, 
+  RotateCcw,
+  BookOpen,
+  ShoppingBag,
+  HeartHandshake,
+  CheckCircle2,
+  Calendar,
+  Eye,
+  SlidersHorizontal,
+  ChevronRight,
+  Gift,
+  Plane
+} from 'lucide-react';
+import { 
+  Article, 
+  FilterState, 
+  RelationshipCategory, 
+  AgeGroupCategory, 
+  BudgetCategory, 
+  OccasionCategory,
+  PostType
+} from './types';
+import { INITIAL_ARTICLES } from './data/articles';
+import { POPULAR_COMBINATIONS, PresetCombination } from './data/popularCombinations';
+import { generateCombinationSeo } from './data/categories';
+import { Header } from './components/Header';
+import { NewsroomHero } from './components/NewsroomHero';
+import { SmartGiftFinder } from './components/SmartGiftFinder';
+import { CombinationLandingView } from './components/CombinationLandingView';
+import { CategoryFilterBar } from './components/CategoryFilterBar';
+import { DiscountDealsSection } from './components/DiscountDealsSection';
+import { ArticleCard } from './components/ArticleCard';
+import { ArticleDetailView } from './components/ArticleDetailView';
+import { CombinationGeneratorModal } from './components/CombinationGeneratorModal';
+import { SeoInspectorModal } from './components/SeoInspectorModal';
+import { NewArticleEditorModal } from './components/NewArticleEditorModal';
+import { Footer } from './components/Footer';
+
+const INITIAL_FILTER: FilterState = {
+  relationship: '전체',
+  ageGroup: '전체',
+  budget: '전체',
+  occasion: '전체',
+  postType: 'all',
+  searchQuery: '',
+};
+
+interface ActiveCombination {
+  relationship: RelationshipCategory;
+  ageGroup: AgeGroupCategory;
+  budget: BudgetCategory;
+  occasion: OccasionCategory;
+}
+
+export default function App() {
+  const [articles, setArticles] = useState<Article[]>(INITIAL_ARTICLES);
+  const [filter, setFilter] = useState<FilterState>(INITIAL_FILTER);
+  const [selectedArticle, setSelectedArticle] = useState<Article | null>(null);
+  const [activeCombination, setActiveCombination] = useState<ActiveCombination | null>(null);
+
+  // Modals
+  const [isGeneratorOpen, setIsGeneratorOpen] = useState(false);
+  const [isSeoInspectorOpen, setIsSeoInspectorOpen] = useState(false);
+  const [isEditorOpen, setIsEditorOpen] = useState(false);
+
+  // Pagination / Load more
+  const [visibleCount, setVisibleCount] = useState(6);
+
+  // Dynamic SEO title sync in DOM
+  useEffect(() => {
+    if (selectedArticle) {
+      document.title = selectedArticle.seo.metaTitle;
+    } else if (activeCombination) {
+      const seo = generateCombinationSeo(
+        activeCombination.relationship,
+        activeCombination.ageGroup,
+        activeCombination.budget,
+        activeCombination.occasion
+      );
+      document.title = seo.metaTitle;
+    } else if (
+      filter.relationship !== '전체' ||
+      filter.ageGroup !== '전체' ||
+      filter.budget !== '전체' ||
+      filter.occasion !== '전체'
+    ) {
+      const seo = generateCombinationSeo(
+        filter.relationship,
+        filter.ageGroup,
+        filter.budget,
+        filter.occasion
+      );
+      document.title = seo.metaTitle;
+    } else {
+      document.title = '선물저널 | Gift Journal - 센스 있는 선물 추천 큐레이션';
+    }
+  }, [selectedArticle, activeCombination, filter]);
+
+  // Lead and Side articles for Newsroom Hero
+  const featuredArticle = useMemo(() => {
+    return articles.find((a) => a.isFeatured) || articles[0];
+  }, [articles]);
+
+  const sideArticles = useMemo(() => {
+    return articles
+      .filter((a) => a.id !== featuredArticle.id)
+      .slice(0, 3);
+  }, [articles, featuredArticle]);
+
+  // Filtered Articles calculation for generic feed
+  const filteredArticles = useMemo(() => {
+    return articles.filter((art) => {
+      // 1. PostType
+      if (filter.postType !== 'all' && art.postType !== filter.postType) {
+        return false;
+      }
+      // 2. Relationship
+      if (filter.relationship !== '전체' && art.categories.relationship !== filter.relationship) {
+        return false;
+      }
+      // 3. Age
+      if (filter.ageGroup !== '전체' && art.categories.ageGroup !== filter.ageGroup) {
+        return false;
+      }
+      // 4. Budget
+      if (filter.budget !== '전체' && art.categories.budget !== filter.budget) {
+        return false;
+      }
+      // 5. Occasion
+      if (filter.occasion !== '전체' && art.categories.occasion !== filter.occasion) {
+        return false;
+      }
+      // 6. Search query
+      if (filter.searchQuery.trim()) {
+        const query = filter.searchQuery.toLowerCase().trim();
+        const matchesTitle = art.title.toLowerCase().includes(query);
+        const matchesExcerpt = art.excerpt.toLowerCase().includes(query);
+        const matchesTags = art.tags.some((t) => t.toLowerCase().includes(query));
+        const matchesProducts = art.products.some(
+          (p) => p.name.toLowerCase().includes(query) || p.brand.toLowerCase().includes(query)
+        );
+        if (!matchesTitle && !matchesExcerpt && !matchesTags && !matchesProducts) {
+          return false;
+        }
+      }
+      return true;
+    });
+  }, [articles, filter]);
+
+  // Matching articles for the Active Dedicated Combination Landing View
+  const combinationMatchedArticles = useMemo(() => {
+    if (!activeCombination) return [];
+    return articles.filter((art) => {
+      const matchRel = activeCombination.relationship === '전체' || art.categories.relationship === activeCombination.relationship;
+      const matchAge = activeCombination.ageGroup === '전체' || art.categories.ageGroup === activeCombination.ageGroup;
+      const matchBudget = activeCombination.budget === '전체' || art.categories.budget === activeCombination.budget;
+      const matchOcc = activeCombination.occasion === '전체' || art.categories.occasion === activeCombination.occasion;
+      return matchRel && matchAge && matchBudget && matchOcc;
+    });
+  }, [articles, activeCombination]);
+
+  // Navigation handlers
+  const handleNavigateHome = () => {
+    setSelectedArticle(null);
+    setActiveCombination(null);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  const handleSelectCategory = (axis: 'relationship' | 'age' | 'budget' | 'occasion' | 'insight', value: string) => {
+    setSelectedArticle(null);
+    setActiveCombination(null);
+    if (axis === 'insight') {
+      setFilter({
+        ...INITIAL_FILTER,
+        postType: 'trend',
+      });
+    } else if (axis === 'relationship') {
+      setFilter({
+        ...INITIAL_FILTER,
+        relationship: value as RelationshipCategory,
+      });
+    } else if (axis === 'age') {
+      setFilter({
+        ...INITIAL_FILTER,
+        ageGroup: value as AgeGroupCategory,
+      });
+    } else if (axis === 'budget') {
+      setFilter({
+        ...INITIAL_FILTER,
+        budget: value as BudgetCategory,
+      });
+    } else if (axis === 'occasion') {
+      setFilter({
+        ...INITIAL_FILTER,
+        occasion: value as OccasionCategory,
+      });
+    }
+    window.scrollTo({ top: 320, behavior: 'smooth' });
+  };
+
+  // Launch Dedicated Combination Hub View
+  const handleApplyCombination = (
+    rel: RelationshipCategory,
+    age: AgeGroupCategory,
+    budget: BudgetCategory,
+    occ: OccasionCategory
+  ) => {
+    setSelectedArticle(null);
+    setActiveCombination({
+      relationship: rel,
+      ageGroup: age,
+      budget: budget,
+      occasion: occ,
+    });
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  const handleApplyPreset = (preset: PresetCombination) => {
+    if (preset.articleSlug) {
+      const match = articles.find((a) => a.slug === preset.articleSlug);
+      if (match) {
+        setSelectedArticle(match);
+        setActiveCombination(null);
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        return;
+      }
+    }
+    handleApplyCombination(
+      preset.query.relationship,
+      preset.query.ageGroup,
+      preset.query.budget,
+      preset.query.occasion
+    );
+  };
+
+  const handleChangeCombinationBudget = (newBudget: BudgetCategory) => {
+    if (activeCombination) {
+      setActiveCombination({
+        ...activeCombination,
+        budget: newBudget,
+      });
+    }
+  };
+
+  const handleArticleClick = (art: Article) => {
+    setSelectedArticle(art);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  const handleAddNewArticle = (newArt: Article) => {
+    setArticles((prev) => [newArt, ...prev]);
+    setSelectedArticle(newArt);
+  };
+
+  // Open travel gifts curation directly
+  const handleOpenTravelGifts = () => {
+    const travelArticle = articles.find(
+      (a) => a.slug === 'travel-gift-recommendations-guide' || a.tags.includes('여행선물')
+    );
+    if (travelArticle) {
+      setSelectedArticle(travelArticle);
+      setActiveCombination(null);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    } else {
+      setFilter({
+        ...INITIAL_FILTER,
+        searchQuery: '여행선물',
+      });
+      setSelectedArticle(null);
+      setActiveCombination(null);
+      window.scrollTo({ top: 320, behavior: 'smooth' });
+    }
+  };
+
+  // Open discount deals section smoothly
+  const handleOpenDiscountDeals = () => {
+    if (selectedArticle || activeCombination) {
+      setSelectedArticle(null);
+      setActiveCombination(null);
+    }
+    setTimeout(() => {
+      const el = document.getElementById('discount-deals-section');
+      if (el) {
+        el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }, 60);
+  };
+
+  // Handle click on deal article link
+  const handleSelectDealArticleSlug = (slug: string) => {
+    const target = articles.find((a) => a.slug === slug);
+    if (target) {
+      handleArticleClick(target);
+    }
+  };
+
+  // Related articles for the detail page
+  const relatedArticles = useMemo(() => {
+    if (!selectedArticle) return [];
+    return articles
+      .filter((a) => a.id !== selectedArticle.id)
+      .slice(0, 3);
+  }, [articles, selectedArticle]);
+
+  // Active filter combination label for inline feed
+  const activeCombinationLabel = useMemo(() => {
+    const parts: string[] = [];
+    if (filter.ageGroup !== '전체') parts.push(filter.ageGroup);
+    if (filter.relationship !== '전체') parts.push(filter.relationship);
+    if (filter.budget !== '전체') parts.push(filter.budget);
+    if (filter.occasion !== '전체') parts.push(filter.occasion);
+    return parts.join(' · ');
+  }, [filter]);
+
+  return (
+    <div className="min-h-screen flex flex-col bg-[#FAF9F6]">
+      {/* Global Header */}
+      <Header
+        onNavigateHome={handleNavigateHome}
+        onSelectCategory={handleSelectCategory}
+        onOpenGenerator={() => setIsGeneratorOpen(true)}
+        onOpenTravelGifts={handleOpenTravelGifts}
+        onOpenDiscountDeals={handleOpenDiscountDeals}
+        onOpenSeoInspector={() => setIsSeoInspectorOpen(true)}
+        onOpenEditor={() => setIsEditorOpen(true)}
+      />
+
+      {/* Main Content Area */}
+      <main className="flex-1 max-w-7xl mx-auto px-4 md:px-8 py-6 md:py-8 w-full">
+        {selectedArticle ? (
+          /* View 1: Single In-Depth Article View */
+          <ArticleDetailView
+            article={selectedArticle}
+            onBack={handleNavigateHome}
+            onSelectRelated={handleArticleClick}
+            relatedArticles={relatedArticles}
+            onOpenSeoInspector={() => setIsSeoInspectorOpen(true)}
+          />
+        ) : activeCombination ? (
+          /* View 2: Dedicated Combination Landing Page (e.g. 30대 연인 생일선물 5만원대) */
+          <CombinationLandingView
+            relationship={activeCombination.relationship}
+            ageGroup={activeCombination.ageGroup}
+            budget={activeCombination.budget}
+            occasion={activeCombination.occasion}
+            matchedArticles={combinationMatchedArticles}
+            onBack={handleNavigateHome}
+            onSelectArticle={handleArticleClick}
+            onChangeBudget={handleChangeCombinationBudget}
+            onOpenFinder={() => setIsGeneratorOpen(true)}
+          />
+        ) : (
+          /* View 3: Newsroom Home & Discovery Magazine Feed */
+          <div>
+            {/* Magazine Newsroom Hero Section (shown when default home feed) */}
+            {filter.relationship === '전체' &&
+              filter.ageGroup === '전체' &&
+              filter.budget === '전체' &&
+              filter.occasion === '전체' &&
+              filter.postType === 'all' &&
+              filter.searchQuery.trim() === '' && (
+                <NewsroomHero
+                  featuredArticle={featuredArticle}
+                  sideArticles={sideArticles}
+                  onSelectArticle={handleArticleClick}
+                  onOpenGenerator={() => setIsGeneratorOpen(true)}
+                />
+              )}
+
+            {/* Smart Gift Finder (Natural Interactive Sentence Picker) */}
+            <SmartGiftFinder
+              onSearch={handleApplyCombination}
+              onSelectPreset={handleApplyPreset}
+            />
+
+            {/* Popular Curated Theme Badges Strip */}
+            <section className="mb-8">
+              <div className="flex items-center justify-between mb-3">
+                <div className="flex items-center gap-2">
+                  <TrendingUp className="h-4 w-4 text-amber-800" />
+                  <h3 className="text-sm font-extrabold text-stone-900 tracking-tight">
+                    지금 가장 인기 있는 선물 테마 BEST 6
+                  </h3>
+                </div>
+                <button
+                  onClick={() => setIsGeneratorOpen(true)}
+                  className="text-xs font-bold text-amber-900 hover:underline flex items-center gap-1 cursor-pointer"
+                >
+                  <span>직접 조건 맞추기</span>
+                  <ChevronRight className="h-3 w-3" />
+                </button>
+              </div>
+
+              <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5">
+                {POPULAR_COMBINATIONS.map((combo) => (
+                  <button
+                    key={combo.id}
+                    onClick={() => handleApplyPreset(combo)}
+                    className="group text-left p-3 rounded-xl border border-stone-200/90 bg-white hover:border-amber-700/60 hover:shadow-xs transition-all flex flex-col justify-between cursor-pointer"
+                  >
+                    <div>
+                      <span className="inline-block text-[10px] font-bold text-amber-900 bg-amber-50 px-1.5 py-0.5 rounded border border-amber-200/50 mb-1.5">
+                        {combo.badge}
+                      </span>
+                      <h4 className="text-xs font-bold text-stone-900 group-hover:text-amber-900 transition-colors line-clamp-2 leading-snug">
+                        {combo.title}
+                      </h4>
+                    </div>
+                    <span className="mt-2 text-[10px] text-stone-500 block">
+                      {combo.searchVolumeHint}
+                    </span>
+                  </button>
+                ))}
+              </div>
+            </section>
+
+            {/* Curated High Discount Gift Deals Corner (Interactive & Responsive) */}
+            <DiscountDealsSection 
+              onSelectArticleSlug={handleSelectDealArticleSlug}
+              onOpenFinder={() => setIsGeneratorOpen(true)}
+            />
+
+            {/* Interactive Multi-Axis Filter Bar */}
+            <CategoryFilterBar
+              filter={filter}
+              onFilterChange={setFilter}
+              onReset={() => setFilter(INITIAL_FILTER)}
+              totalCount={filteredArticles.length}
+              onOpenSeoInspector={() => setIsSeoInspectorOpen(true)}
+            />
+
+            {/* Active Combination Notice Header (if filtered inline) */}
+            {activeCombinationLabel && (
+              <div className="mb-6 flex flex-wrap items-center justify-between gap-3 p-4 rounded-xl bg-amber-50 border border-amber-200">
+                <div className="flex items-center gap-2">
+                  <span className="text-xs font-bold text-amber-900 uppercase">
+                    선택된 조건:
+                  </span>
+                  <span className="text-sm font-extrabold text-stone-900">
+                    "{activeCombinationLabel}"
+                  </span>
+                  <span className="text-xs text-stone-600">
+                    ({filteredArticles.length}건 검색됨)
+                  </span>
+                </div>
+
+                <div className="flex items-center gap-2">
+                  <button
+                    onClick={() => handleApplyCombination(filter.relationship, filter.ageGroup, filter.budget, filter.occasion)}
+                    className="text-xs font-bold text-amber-900 hover:underline flex items-center gap-1 cursor-pointer"
+                  >
+                    <Sparkles className="h-3.5 w-3.5" />
+                    <span>이 조합 전용 가이드로 보기</span>
+                  </button>
+                  <button
+                    onClick={() => setFilter(INITIAL_FILTER)}
+                    className="text-xs text-stone-600 hover:text-stone-900 flex items-center gap-1 ml-2 cursor-pointer"
+                  >
+                    <RotateCcw className="h-3 w-3" />
+                    <span>필터 해제</span>
+                  </button>
+                </div>
+              </div>
+            )}
+
+            {/* Articles Grid */}
+            {filteredArticles.length > 0 ? (
+              <div>
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                  {filteredArticles.slice(0, visibleCount).map((article) => (
+                    <ArticleCard
+                      key={article.id}
+                      article={article}
+                      onSelect={handleArticleClick}
+                    />
+                  ))}
+                </div>
+
+                {/* Load More Pagination */}
+                {visibleCount < filteredArticles.length && (
+                  <div className="mt-10 text-center">
+                    <button
+                      onClick={() => setVisibleCount((prev) => prev + 6)}
+                      className="inline-flex items-center gap-2 px-6 py-3 rounded-xl border border-stone-300 bg-white text-xs md:text-sm font-bold text-stone-800 hover:bg-stone-50 hover:border-stone-400 transition-all shadow-xs active:scale-95 cursor-pointer"
+                    >
+                      <span>더 많은 선물 아티클 불러오기</span>
+                      <span className="text-stone-600 font-normal">
+                        ({visibleCount} / {filteredArticles.length})
+                      </span>
+                    </button>
+                  </div>
+                )}
+              </div>
+            ) : (
+              /* Empty State with reset */
+              <div className="my-16 text-center rounded-2xl border border-dashed border-stone-300 bg-white p-12">
+                <div className="mx-auto w-12 h-12 rounded-full bg-stone-100 flex items-center justify-center text-stone-400 mb-3">
+                  <Search className="h-6 w-6" />
+                </div>
+                <h4 className="text-base font-bold text-stone-900">
+                  선택하신 조건에 해당하는 아티클이 없습니다
+                </h4>
+                <p className="mt-1 text-xs text-stone-600 max-w-md mx-auto">
+                  필터 조건을 변경하거나 맞춤 선물 파인더를 통해 추천 선물을 확인해보세요.
+                </p>
+                <div className="mt-5 flex items-center justify-center gap-3">
+                  <button
+                    onClick={() => setFilter(INITIAL_FILTER)}
+                    className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-stone-900 text-white text-xs font-bold hover:bg-stone-800 transition-colors cursor-pointer"
+                  >
+                    <RotateCcw className="h-3.5 w-3.5" />
+                    <span>필터 초기화</span>
+                  </button>
+                  <button
+                    onClick={() => setIsGeneratorOpen(true)}
+                    className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg border border-amber-300 bg-amber-50 text-amber-900 text-xs font-bold hover:bg-amber-100 transition-colors cursor-pointer"
+                  >
+                    <Gift className="h-3.5 w-3.5 text-amber-700" />
+                    <span>선물 파인더 열기</span>
+                  </button>
+                </div>
+              </div>
+            )}
+          </div>
+        )}
+      </main>
+
+      {/* Footer */}
+      <Footer
+        onSelectCategory={handleSelectCategory}
+        onOpenSeoInspector={() => setIsSeoInspectorOpen(true)}
+      />
+
+      {/* Floating Action Buttons: Quick Gift Finder & Travel Gifts */}
+      <div className="fixed bottom-6 right-4 sm:right-6 z-30 flex flex-col items-end gap-2.5">
+        <button
+          onClick={handleOpenTravelGifts}
+          className="group flex items-center gap-2 rounded-full bg-amber-800 hover:bg-amber-900 px-4 py-2.5 text-xs md:text-sm font-bold text-white shadow-lg transition-all active:scale-95 cursor-pointer border border-amber-700 backdrop-blur-sm"
+          title="여행선물 바로가기"
+        >
+          <Plane className="h-3.5 w-3.5 text-amber-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 transition-transform" />
+          <span>여행선물 바로가기</span>
+        </button>
+
+        <button
+          onClick={() => setIsGeneratorOpen(true)}
+          className="group flex items-center gap-2.5 rounded-full bg-stone-950 px-5 py-3 text-xs md:text-sm font-bold text-white shadow-xl hover:bg-amber-950 transition-all active:scale-95 cursor-pointer border border-stone-800"
+          title="맞춤선물 찾기 파인더"
+        >
+          <Compass className="h-4 w-4 text-amber-400 group-hover:scale-110 transition-transform" />
+          <span>맞춤선물 찾기</span>
+        </button>
+      </div>
+
+      {/* Modals */}
+      <CombinationGeneratorModal
+        isOpen={isGeneratorOpen}
+        onClose={() => setIsGeneratorOpen(false)}
+        onApplyCombination={handleApplyCombination}
+        onOpenArticle={handleArticleClick}
+        allArticles={articles}
+      />
+
+      <SeoInspectorModal
+        isOpen={isSeoInspectorOpen}
+        onClose={() => setIsSeoInspectorOpen(false)}
+        currentArticle={selectedArticle}
+        currentFilter={filter}
+      />
+
+      <NewArticleEditorModal
+        isOpen={isEditorOpen}
+        onClose={() => setIsEditorOpen(false)}
+        onAddArticle={handleAddNewArticle}
+      />
+    </div>
+  );
+}

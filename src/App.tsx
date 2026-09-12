@@ -45,6 +45,7 @@ import { NewArticleEditorModal } from './components/NewArticleEditorModal';
 import { Footer } from './components/Footer';
 import { HomeSearchPanel } from './components/HomeSearchPanel';
 import { scoreArticle } from './utils/articleSearch';
+import { HOME_META, articleFromLocation, articlePath, setHeadMeta } from './utils/headMeta';
 
 const INITIAL_FILTER: FilterState = {
   relationship: '전체',
@@ -65,7 +66,8 @@ interface ActiveCombination {
 export default function App() {
   const [articles, setArticles] = useState<Article[]>(INITIAL_ARTICLES);
   const [filter, setFilter] = useState<FilterState>(INITIAL_FILTER);
-  const [selectedArticle, setSelectedArticle] = useState<Article | null>(null);
+  // /article/<slug>로 바로 들어오면 첫 화면부터 그 글을 보여준다 (검색엔진이 이 주소로 들어온다).
+  const [selectedArticle, setSelectedArticle] = useState<Article | null>(() => articleFromLocation(INITIAL_ARTICLES));
   const [activeCombination, setActiveCombination] = useState<ActiveCombination | null>(null);
 
   // Modals
@@ -76,10 +78,15 @@ export default function App() {
   // Pagination / Load more
   const [visibleCount, setVisibleCount] = useState(6);
 
-  // Dynamic SEO title sync in DOM
+  // Dynamic SEO head sync in DOM — 조합·필터 화면은 별도 주소가 없으므로 canonical은 홈으로 둔다.
   useEffect(() => {
     if (selectedArticle) {
-      document.title = selectedArticle.seo.metaTitle;
+      setHeadMeta({
+        title: selectedArticle.seo.metaTitle,
+        description: selectedArticle.seo.metaDescription,
+        url: selectedArticle.seo.canonicalUrl,
+        type: 'article',
+      });
     } else if (activeCombination) {
       const seo = generateCombinationSeo(
         activeCombination.relationship,
@@ -87,7 +94,7 @@ export default function App() {
         activeCombination.budget,
         activeCombination.occasion
       );
-      document.title = seo.metaTitle;
+      setHeadMeta({ title: seo.metaTitle, description: seo.metaDescription, url: HOME_META.url, type: 'website' });
     } else if (
       filter.relationship !== '전체' ||
       filter.ageGroup !== '전체' ||
@@ -100,11 +107,28 @@ export default function App() {
         filter.budget,
         filter.occasion
       );
-      document.title = seo.metaTitle;
+      setHeadMeta({ title: seo.metaTitle, description: seo.metaDescription, url: HOME_META.url, type: 'website' });
     } else {
-      document.title = '선물저널 | Gift Journal - 센스 있는 선물 추천 큐레이션';
+      setHeadMeta({ ...HOME_META, type: 'website' });
     }
   }, [selectedArticle, activeCombination, filter]);
+
+  // 보고 있는 글을 주소창에 반영한다. 뒤로가기로 돌아온 경우엔 이미 같은 주소라 다시 쌓지 않는다.
+  useEffect(() => {
+    const target = selectedArticle ? articlePath(selectedArticle.slug) : '/';
+    if (window.location.pathname !== target) {
+      window.history.pushState(null, '', target);
+    }
+  }, [selectedArticle]);
+
+  useEffect(() => {
+    const onPopState = () => {
+      setActiveCombination(null);
+      setSelectedArticle(articleFromLocation(articles));
+    };
+    window.addEventListener('popstate', onPopState);
+    return () => window.removeEventListener('popstate', onPopState);
+  }, [articles]);
 
   // Lead and Side articles for Newsroom Hero
   const featuredArticle = useMemo(() => {
@@ -376,6 +400,7 @@ export default function App() {
             article={selectedArticle}
             onBack={handleNavigateHome}
             onSelectRelated={handleArticleClick}
+            onSelectSlug={handleSelectDealArticleSlug}
             relatedArticles={relatedArticles}
             onOpenSeoInspector={() => setIsSeoInspectorOpen(true)}
           />

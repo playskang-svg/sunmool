@@ -14,7 +14,8 @@ import {
   ChevronRight,
   Printer,
   ShieldCheck,
-  ShoppingBag
+  ShoppingBag,
+  ArrowRight
 } from 'lucide-react';
 import { Article } from '../types';
 import { ProductAffiliateCard } from './ProductAffiliateCard';
@@ -24,14 +25,25 @@ interface ArticleDetailViewProps {
   article: Article;
   onBack: () => void;
   onSelectRelated: (article: Article) => void;
+  onSelectSlug: (slug: string) => void;
   relatedArticles: Article[];
   onOpenSeoInspector: () => void;
 }
+
+// 새 탭 열기(⌘/Ctrl·가운데 클릭)는 브라우저에 맡기고, 일반 클릭만 앱 안에서 넘긴다.
+const isPlainClick = (e: React.MouseEvent) => e.button === 0 && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey;
+
+const cardLabel = (a: Article) =>
+  [a.categories.occasion, a.categories.relationship, a.categories.budget]
+    .filter((v) => v && v !== '전체')
+    .slice(0, 2)
+    .join(' · ');
 
 export const ArticleDetailView: React.FC<ArticleDetailViewProps> = ({
   article,
   onBack,
   onSelectRelated,
+  onSelectSlug,
   relatedArticles,
   onOpenSeoInspector,
 }) => {
@@ -176,12 +188,14 @@ export const ArticleDetailView: React.FC<ArticleDetailViewProps> = ({
             </div>
           </div>
 
-          <div className="flex items-center gap-3">
-            <span className="flex items-center gap-1 text-stone-600 font-medium">
-              <Eye className="h-3.5 w-3.5" />
-              조회 {article.viewCount.toLocaleString()}회
-            </span>
-          </div>
+          {article.viewCount > 0 && (
+            <div className="flex items-center gap-3">
+              <span className="flex items-center gap-1 text-stone-600 font-medium">
+                <Eye className="h-3.5 w-3.5" />
+                조회 {article.viewCount.toLocaleString()}회
+              </span>
+            </div>
+          )}
         </div>
       </header>
 
@@ -230,10 +244,31 @@ export const ArticleDetailView: React.FC<ArticleDetailViewProps> = ({
                   <Sparkles className="h-4 w-4 text-amber-700" />
                   <span>{sec.tipBox.title}</span>
                 </div>
-                <p className="text-amber-900 leading-relaxed">
+                <p className="whitespace-pre-line text-amber-900 leading-relaxed">
                   {sec.tipBox.description}
                 </p>
               </div>
+            )}
+
+            {sec.links && sec.links.length > 0 && (
+              <ul className="space-y-2">
+                {sec.links.map((link) => (
+                  <li key={link.slug}>
+                    <a
+                      href={`/article/${link.slug}`}
+                      onClick={(e) => {
+                        if (!isPlainClick(e)) return;
+                        e.preventDefault();
+                        onSelectSlug(link.slug);
+                      }}
+                      className="inline-flex items-center gap-1.5 text-sm font-bold text-amber-900 underline decoration-amber-300 underline-offset-4 hover:decoration-amber-700"
+                    >
+                      <ArrowRight className="h-3.5 w-3.5 shrink-0" />
+                      <span>{link.label}</span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
             )}
           </div>
         ))}
@@ -317,11 +352,16 @@ export const ArticleDetailView: React.FC<ArticleDetailViewProps> = ({
             <span className="text-xs text-stone-600 font-normal">선물저널 추천</span>
           </h3>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            {relatedArticles.slice(0, 2).map((rel) => (
-              <div
+          <div className="grid grid-cols-1 gap-3">
+            {relatedArticles.slice(0, 3).map((rel) => (
+              <a
                 key={rel.id}
-                onClick={() => onSelectRelated(rel)}
+                href={`/article/${rel.slug}`}
+                onClick={(e) => {
+                  if (!isPlainClick(e)) return;
+                  e.preventDefault();
+                  onSelectRelated(rel);
+                }}
                 className="group flex gap-4 p-4 rounded-xl border border-stone-200 bg-white hover:border-amber-700/40 transition-all cursor-pointer shadow-xs hover:shadow-sm"
               >
                 <div className="w-20 h-20 shrink-0 rounded-lg overflow-hidden bg-stone-100">
@@ -333,17 +373,21 @@ export const ArticleDetailView: React.FC<ArticleDetailViewProps> = ({
                   />
                 </div>
                 <div className="flex-1 min-w-0">
-                  <div className="text-[11px] font-bold text-amber-800 mb-1">
-                    {rel.categories.relationship} · {rel.categories.budget}
-                  </div>
+                  {cardLabel(rel) && (
+                    <div className="text-[11px] font-bold text-amber-800 mb-1">
+                      {cardLabel(rel)}
+                    </div>
+                  )}
                   <h4 className="text-xs md:text-sm font-bold text-stone-900 line-clamp-2 leading-snug group-hover:text-amber-900 transition-colors">
                     {rel.title}
                   </h4>
-                  <span className="mt-2 inline-block text-[11px] text-stone-600">
-                    조회수 {rel.viewCount.toLocaleString()}
-                  </span>
+                  {rel.viewCount > 0 && (
+                    <span className="mt-2 inline-block text-[11px] text-stone-600">
+                      조회수 {rel.viewCount.toLocaleString()}
+                    </span>
+                  )}
                 </div>
-              </div>
+              </a>
             ))}
           </div>
         </section>

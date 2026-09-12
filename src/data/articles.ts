@@ -569,14 +569,14 @@ const ARTICLE_DRAFTS: Article[] = [
     slug: '60s-parents-chuseok-gift-10man',
     title: '60대 이상 부모님 추석 선물 10만원대 용돈 대신 드리는 건강 효도템',
     subtitle: '해마다 반복되는 명절 용돈 고민, 이번엔 건강까지 챙기는 선물로',
-    excerpt: '60대 이상 부모님께는 봉투에 담는 용돈보다 매일 꺼내 드시는 건강식품 하나가 더 오래 기억에 남습니다. 추석 전 마지막 주문 타이밍까지 고려한 10만원대 효도 선물을 큐레이션했습니다.',
+    excerpt: '60대 이상 부모님께는 봉투에 담는 용돈보다 매일 꺼내 드시는 건강식품 하나가 더 오래 기억에 남습니다. 추석 전 마지막 주문 타이밍까지 고려해 10만원대 효도 선물을 고르는 기준을 정리했습니다.',
     coverImage: 'https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=1200&q=80',
     publishedAt: '2026-09-12',
     readTimeMinutes: 5,
     viewCount: 0,
     isFeatured: true,
     isEditorPick: true,
-    postType: 'curation',
+    postType: 'guide',
     author: {
       name: '김도윤 에디터',
       role: '시니어 & 웰니스 스페셜리스트',
@@ -591,7 +591,7 @@ const ARTICLE_DRAFTS: Article[] = [
     tags: ['추석선물', '부모님추석선물', '60대부모님선물', '명절용돈대신선물', '홍삼선물세트'],
     seo: {
       metaTitle: '[2026] 60대 이상 부모님 추석 선물 10만원대 BEST 효도템 | 선물저널',
-      metaDescription: '추석이 코앞! 60대 이상 부모님께 용돈 대신 드리는 10만원대 건강 선물 추천. 매일 챙겨 드실 수 있는 효도 아이템 큐레이션.',
+      metaDescription: '추석이 코앞! 60대 이상 부모님께 용돈 대신 드리는 10만원대 건강 선물 추천. 매일 챙겨 드실 수 있는 효도 선물 고르는 법.',
       targetKeywords: ['60대 부모님 추석선물 10만원대', '부모님 명절 용돈 대신 선물', '추석 부모님 건강선물'],
       canonicalUrl: 'https://present.tipspedia.kr/article/60s-parents-chuseok-gift-10man',
     },
@@ -607,22 +607,7 @@ const ARTICLE_DRAFTS: Article[] = [
         }
       }
     ],
-    products: [
-      {
-        id: 'prod-004',
-        name: '정관장 홍삼정 에브리타임 리미티드 세트 (30포+쇼핑백)',
-        brand: '정관장 (한국인삼공사)',
-        price: 119000,
-        originalPrice: 135000,
-        rating: 4.9,
-        reviewCount: 15420,
-        imageUrl: 'https://images.unsplash.com/photo-1577937927133-66ef06acdf18?auto=format&fit=crop&w=600&q=80',
-        summary: '부모님 선물계의 영원한 클래식. 6년근 프리미엄 홍삼 농축액 100% 스틱.',
-        highlightTag: '부동의 1위',
-        features: ['식약처 인정 면역력 증진 및 피로개선', '고급 보자기/쇼핑백 동봉', '휴대 간편한 스틱형 포장'],
-        affiliateLinks: []
-      }
-    ]
+    products: []
   },
   {
     id: 'art-011',
@@ -636,7 +621,7 @@ const ARTICLE_DRAFTS: Article[] = [
     viewCount: 0,
     isFeatured: true,
     isEditorPick: false,
-    postType: 'curation',
+    postType: 'guide',
     author: {
       name: '이민아 에디터',
       role: '오피스 & 에티켓 에디터',
@@ -666,22 +651,7 @@ const ARTICLE_DRAFTS: Article[] = [
         }
       }
     ],
-    products: [
-      {
-        id: 'deal-003',
-        name: '킨토(KINTO) 투고 텀블러 360ml + 스페셜티 드립백 8종 기프트 세트',
-        brand: 'KINTO (킨토)',
-        price: 49460,
-        originalPrice: 0,
-        rating: 0,
-        reviewCount: 0,
-        imageUrl: 'https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=600&q=80',
-        summary: '판매처의 옵션과 구성, 선물포장 포함 여부를 확인하세요.',
-        highlightTag: '판매처 연결',
-        features: ['용량·색상·수량은 판매처 옵션 확인', '선물포장·쇼핑백 포함 여부 확인'],
-        affiliateLinks: []
-      }
-    ]
+    products: []
   },
   {
     id: 'art-012',
@@ -739,7 +709,7 @@ const ARTICLE_DRAFTS: Article[] = [
     viewCount: 0,
     isFeatured: false,
     isEditorPick: false,
-    postType: 'curation',
+    postType: 'guide',
     author: {
       name: '김도윤 에디터',
       role: '시니어 & 웰니스 스페셜리스트',
@@ -754,7 +724,7 @@ const ARTICLE_DRAFTS: Article[] = [
     tags: ['수능선물', '고3자녀선물', '수능끝난후선물', '대학합격축하선물', '수험생체력보충'],
     seo: {
       metaTitle: '[2026] 수능 끝난 고3 자녀 선물 추천 대학 합격 축하템 | 선물저널',
-      metaDescription: '2026년 11월 19일 수능이 끝난 직후, 지친 몸을 회복시켜줄 자녀 선물 추천. 체력 보충에 도움이 되는 축하 아이템 큐레이션.',
+      metaDescription: '2026년 11월 19일 수능이 끝난 직후, 지친 몸을 회복시켜줄 자녀 선물 추천. 체력 보충에 도움이 되는 축하 선물 고르는 기준을 정리했습니다.',
       targetKeywords: ['수능 끝난 후 선물', '고3 자녀 선물 추천', '대학 합격 축하 선물'],
       canonicalUrl: 'https://present.tipspedia.kr/article/post-suneung-child-gift',
     },
@@ -766,22 +736,7 @@ const ARTICLE_DRAFTS: Article[] = [
         quote: '"합격 선물은 성적표 나온 뒤에 더 크게 준비하고, 시험 직후엔 몸부터 챙겨주자는 게 저희 집 원칙이었어요."',
       }
     ],
-    products: [
-      {
-        id: 'deal-006',
-        name: '오쏘몰(Orthomol) 이뮨 멀티비타민&미네랄 30일분',
-        brand: 'Orthomol (오쏘몰)',
-        price: 97540,
-        originalPrice: 0,
-        rating: 0,
-        reviewCount: 0,
-        imageUrl: 'https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=600&q=80',
-        summary: '판매처의 옵션과 구성, 선물포장 포함 여부를 확인하세요.',
-        highlightTag: '판매처 연결',
-        features: ['용량·색상·수량은 판매처 옵션 확인', '선물포장·쇼핑백 포함 여부 확인'],
-        affiliateLinks: []
-      }
-    ]
+    products: []
   },
   {
     id: 'art-014',
@@ -795,7 +750,7 @@ const ARTICLE_DRAFTS: Article[] = [
     viewCount: 0,
     isFeatured: false,
     isEditorPick: false,
-    postType: 'curation',
+    postType: 'guide',
     author: {
       name: '이민아 에디터',
       role: '오피스 & 에티켓 에디터',
@@ -810,7 +765,7 @@ const ARTICLE_DRAFTS: Article[] = [
     tags: ['시크릿산타선물', '회사마니또선물', '크리스마스선물3만원', '오피스크리스마스', '연말선물'],
     seo: {
       metaTitle: '[2026] 회사 시크릿산타 마니또 선물 3만원 이하 BEST | 선물저널',
-      metaDescription: '누가 걸려도 무난한 회사 시크릿산타·마니또 선물 3만원 이하 추천. 부담 없이 센스 있게 준비하는 오피스 크리스마스 선물 리스트.',
+      metaDescription: '누가 걸려도 무난한 회사 시크릿산타·마니또 선물 3만원 이하 추천. 부담 없이 센스 있게 고르는 오피스 크리스마스 선물 기준.',
       targetKeywords: ['시크릿산타 선물 추천', '회사 마니또 선물 3만원', '크리스마스 회사선물'],
       canonicalUrl: 'https://present.tipspedia.kr/article/office-secret-santa-gift-under-30k',
     },
@@ -825,22 +780,7 @@ const ARTICLE_DRAFTS: Article[] = [
         }
       }
     ],
-    products: [
-      {
-        id: "prod-007",
-        name: "킨토 투고보틀 360ml",
-        brand: "KINTO (킨토)",
-        price: 23900,
-        originalPrice: 0,
-        rating: 0,
-        reviewCount: 0,
-        imageUrl: "https://ads-partners.coupang.com/image1/pDrtTB5O4nqDNgTVpEkhj6by3KgqWneBqCAk_k3q_itqHwRzy-ubtRiZWTkZpMO29gxmd59BCrCB9EJ82ty6G8l1O8PG-Rb7ynsJhHlxzH2qIK-n_6h5iFTTjliK7-6n4N0Xr_-wWZ36llmL3aJ5nlApS6Rj4gMtX5Ho5AZgx4_hR0eScXtYEycIqmXOkeMY8IrcO7qbfXtiOJV_0PGHik6O7Wn-GYdq0aYz1pjliN0yLdfhxgyj_SL5EjLXqpGvT0T59WGyu8lfBEh0avAQh7Di4P3mt89-okbTWtpUobenK2zamnpXAxnyVHfPY5wr8xSR63Okl-rzBKtHuP9xqGFZFvoaiPji63w1tJCPVoZ1Jqu9jij6zD3hRTNnCpFoGA7Oc0XvjZhBqQaVqU7GepWu6dUsT0yqDNqatHOtpooP7HNHKfuocl2x16DUTewRbubfGFIS4ntxElDhQzVfH3LqA6aZlu53yxUBbKitNNnTho7alV_DjWf886Ii0FVz6zMK1CZ-YctKUJE9eiiqGY9c0uNy6dFZ04Dt40CDbd7j13iEST_d_4I=",
-        summary: "판매처의 옵션과 구성, 선물포장 포함 여부를 확인하세요.",
-        highlightTag: "판매처 연결",
-        features: ['용량·색상·수량은 판매처 옵션 확인', '선물포장·쇼핑백 포함 여부 확인'],
-        affiliateLinks: []
-      }
-    ]
+    products: []
   },
   {
     id: 'art-015',
@@ -854,7 +794,7 @@ const ARTICLE_DRAFTS: Article[] = [
     viewCount: 0,
     isFeatured: false,
     isEditorPick: false,
-    postType: 'curation',
+    postType: 'guide',
     author: {
       name: '한서진 에디터',
       role: '선물저널 라이프스타일 큐레이터',
@@ -881,22 +821,7 @@ const ARTICLE_DRAFTS: Article[] = [
         quote: '"각자 선물을 사주는 것도 좋지만, 같이 쓸 수 있는 걸 하나 사면 그 물건을 볼 때마다 그날이 생각나요."',
       }
     ],
-    products: [
-      {
-        id: 'deal-004',
-        name: '마샬(Marshall) 엠버튼 II 방수 포터블 블루투스 스피커 (블랙/브라스)',
-        brand: 'Marshall (마샬)',
-        price: 205000,
-        originalPrice: 0,
-        rating: 0,
-        reviewCount: 0,
-        imageUrl: 'https://images.unsplash.com/photo-1545454675-3531b543be5d?auto=format&fit=crop&w=600&q=80',
-        summary: '판매처의 옵션과 구성, 선물포장 포함 여부를 확인하세요.',
-        highlightTag: '판매처 연결',
-        features: ['용량·색상·수량은 판매처 옵션 확인', '선물포장·쇼핑백 포함 여부 확인'],
-        affiliateLinks: []
-      }
-    ]
+    products: []
   },
   {
     id: 'art-016',
@@ -910,7 +835,7 @@ const ARTICLE_DRAFTS: Article[] = [
     viewCount: 0,
     isFeatured: false,
     isEditorPick: false,
-    postType: 'curation',
+    postType: 'guide',
     author: {
       name: '한서진 에디터',
       role: '선물저널 라이프스타일 큐레이터',
@@ -936,22 +861,7 @@ const ARTICLE_DRAFTS: Article[] = [
         content: '오래된 부부일수록 화려한 이벤트보다 하루하루의 피로를 덜어주는 선물이 더 진심으로 다가갑니다. 종일 서서 일하거나 집안일로 다리가 붓는 배우자에게는 마사지 기기처럼 매일 사용할 수 있는 헬스케어 아이템이 실질적인 만족도를 줍니다.',
       }
     ],
-    products: [
-      {
-        id: 'prod-005',
-        name: '풀리오(Pulio) 무선 종아리 마사지기 V3 듀얼팩',
-        brand: 'PULIO (풀리오)',
-        price: 139000,
-        originalPrice: 179000,
-        rating: 4.9,
-        reviewCount: 38200,
-        imageUrl: 'https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=600&q=80',
-        summary: '퇴근 후나 가사노동 후 붓고 저린 종아리를 손으로 쥐어짜듯 풀어주는 효도 가전의 정석.',
-        highlightTag: '효도 극찬템',
-        features: ['강력한 2.6L 에어펌프 주무름', '3단 온열 찜질 기능', '무선으로 집안 어디서든 자유로운 착용'],
-        affiliateLinks: []
-      }
-    ]
+    products: []
   },
   {
     id: 'art-017',
@@ -1089,7 +999,7 @@ const ARTICLE_DRAFTS: Article[] = [
     viewCount: 0,
     isFeatured: false,
     isEditorPick: false,
-    postType: 'curation',
+    postType: 'guide',
     author: {
       name: '한서진 에디터',
       role: '선물저널 라이프스타일 큐레이터',
@@ -1104,7 +1014,7 @@ const ARTICLE_DRAFTS: Article[] = [
     tags: ['커플100일선물', '백일선물추천', '저렴한커플선물', '연인기념일선물', '핸드크림선물'],
     seo: {
       metaTitle: '[2026] 커플 100일 선물 3만원 이하 추천 | 선물저널',
-      metaDescription: '아직 서로 조심스러운 100일, 3만원 이하로도 진심이 전해지는 커플 선물 아이디어. 부담 없이 준비하는 백일 선물 큐레이션.',
+      metaDescription: '아직 서로 조심스러운 100일, 3만원 이하로도 진심이 전해지는 커플 선물 아이디어. 부담 없이 준비하는 백일 선물 고르는 법.',
       targetKeywords: ['커플 100일 선물 3만원', '저렴한 백일선물 추천', '연인 100일 선물'],
       canonicalUrl: 'https://present.tipspedia.kr/article/couple-100days-gift-under-30k',
     },
@@ -1115,22 +1025,7 @@ const ARTICLE_DRAFTS: Article[] = [
         content: '이제 막 100일을 채운 사이라면 아직 서로의 소비 습관과 취향을 완전히 파악하지 못한 경우가 많습니다. 이 시기엔 비싼 선물보다 매일 손이 닿는 곳에서 쓸 수 있는 작은 아이템에 손편지를 더하는 쪽이 훨씬 진심 있게 전달됩니다.',
       }
     ],
-    products: [
-      {
-        id: 'prod-006',
-        name: '논픽션(NONFICTION) 상탈 크림 핸드크림 50ml + 기프트 쇼핑백',
-        brand: 'NONFICTION (논픽션)',
-        price: 23000,
-        originalPrice: 25000,
-        rating: 4.8,
-        reviewCount: 8940,
-        imageUrl: 'https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80',
-        summary: '2030 직장인 파우치 필수템. 은은한 샌달우드와 베티버 향의 고보습 핸드크림.',
-        highlightTag: '트렌드 1위',
-        features: ['끈적임 없는 실키한 마무리', '감각적인 타이포그래피 튜브 디자인', '공식 기프트 박스/쇼핑백 제공'],
-        affiliateLinks: []
-      }
-    ]
+    products: []
   },
   {
     id: 'art-021',
@@ -1144,7 +1039,7 @@ const ARTICLE_DRAFTS: Article[] = [
     viewCount: 0,
     isFeatured: false,
     isEditorPick: false,
-    postType: 'curation',
+    postType: 'guide',
     author: {
       name: '한서진 에디터',
       role: '선물저널 라이프스타일 큐레이터',
@@ -1159,7 +1054,7 @@ const ARTICLE_DRAFTS: Article[] = [
     tags: ['자취생선물', '친구생일선물', '3만원대선물', '자취템추천', '1인가구선물'],
     seo: {
       metaTitle: '[2026] 자취하는 친구 생일선물 3만원대 추천 | 선물저널',
-      metaDescription: '자취를 시작한 친구에게 정말 필요한 3만원대 생일선물 추천. 장식용이 아닌, 매일 쓰는 실용적인 자취템 큐레이션.',
+      metaDescription: '자취를 시작한 친구에게 정말 필요한 3만원대 생일선물 추천. 장식용이 아닌, 매일 쓰는 실용적인 자취템 고르는 기준.',
       targetKeywords: ['자취생 친구 선물', '친구 생일선물 3만원대', '자취템 선물 추천'],
       canonicalUrl: 'https://present.tipspedia.kr/article/roommate-friend-birthday-gift-under-30k',
     },
@@ -1170,22 +1065,7 @@ const ARTICLE_DRAFTS: Article[] = [
         content: '자취를 막 시작한 친구는 이미 필요한 가구와 가전은 어느 정도 갖췄지만, 매일 쓰는 소소한 생활용품에는 소홀하기 쉽습니다. 텀블러나 컵처럼 자취방 어디서든 매일 손이 가는 아이템이 부담 없이 반가운 선물이 됩니다.',
       }
     ],
-    products: [
-      {
-        id: "prod-007",
-        name: "킨토 투고보틀 360ml",
-        brand: "KINTO (킨토)",
-        price: 23900,
-        originalPrice: 0,
-        rating: 0,
-        reviewCount: 0,
-        imageUrl: "https://ads-partners.coupang.com/image1/pDrtTB5O4nqDNgTVpEkhj6by3KgqWneBqCAk_k3q_itqHwRzy-ubtRiZWTkZpMO29gxmd59BCrCB9EJ82ty6G8l1O8PG-Rb7ynsJhHlxzH2qIK-n_6h5iFTTjliK7-6n4N0Xr_-wWZ36llmL3aJ5nlApS6Rj4gMtX5Ho5AZgx4_hR0eScXtYEycIqmXOkeMY8IrcO7qbfXtiOJV_0PGHik6O7Wn-GYdq0aYz1pjliN0yLdfhxgyj_SL5EjLXqpGvT0T59WGyu8lfBEh0avAQh7Di4P3mt89-okbTWtpUobenK2zamnpXAxnyVHfPY5wr8xSR63Okl-rzBKtHuP9xqGFZFvoaiPji63w1tJCPVoZ1Jqu9jij6zD3hRTNnCpFoGA7Oc0XvjZhBqQaVqU7GepWu6dUsT0yqDNqatHOtpooP7HNHKfuocl2x16DUTewRbubfGFIS4ntxElDhQzVfH3LqA6aZlu53yxUBbKitNNnTho7alV_DjWf886Ii0FVz6zMK1CZ-YctKUJE9eiiqGY9c0uNy6dFZ04Dt40CDbd7j13iEST_d_4I=",
-        summary: "판매처의 옵션과 구성, 선물포장 포함 여부를 확인하세요.",
-        highlightTag: "판매처 연결",
-        features: ['용량·색상·수량은 판매처 옵션 확인', '선물포장·쇼핑백 포함 여부 확인'],
-        affiliateLinks: []
-      }
-    ]
+    products: []
   },
   {
     id: 'art-022',
@@ -1199,7 +1079,7 @@ const ARTICLE_DRAFTS: Article[] = [
     viewCount: 0,
     isFeatured: false,
     isEditorPick: false,
-    postType: 'curation',
+    postType: 'guide',
     author: {
       name: '한서진 에디터',
       role: '선물저널 라이프스타일 큐레이터',
@@ -1214,7 +1094,7 @@ const ARTICLE_DRAFTS: Article[] = [
     tags: ['고등학교졸업선물', '친구졸업선물', '5만원대선물', '졸업축하선물', '기숙사인테리어선물'],
     seo: {
       metaTitle: '[2026] 고등학교 졸업선물 5만원대 추천 | 선물저널',
-      metaDescription: '고등학교 졸업을 함께 축하하는 친구 선물 5만원대 추천. 새로운 시작을 응원하는 인테리어·리빙 아이템 큐레이션.',
+      metaDescription: '고등학교 졸업을 함께 축하하는 친구 선물 5만원대 추천. 새로운 시작을 응원하는 인테리어·리빙 아이템 고르는 기준.',
       targetKeywords: ['고등학교 졸업선물 추천', '친구 졸업선물 5만원대', '졸업 축하선물'],
       canonicalUrl: 'https://present.tipspedia.kr/article/high-school-graduation-friend-gift-50k',
     },
@@ -1225,22 +1105,7 @@ const ARTICLE_DRAFTS: Article[] = [
         content: '대학이나 사회로 각자 흩어지는 졸업 시즌에는, 앞으로 지낼 새로운 공간(기숙사, 자취방)에서 쓸 수 있는 인테리어 소품이 특히 반갑습니다. 무드등처럼 낯선 방을 조금 더 편안하게 만들어주는 아이템을 추천합니다.',
       }
     ],
-    products: [
-      {
-        id: 'prod-008',
-        name: '렉슨(LEXON) 미나 M 무선 충전 LED 무드등 버섯 조명 LH64',
-        brand: 'LEXON (렉슨)',
-        price: 58000,
-        originalPrice: 68000,
-        rating: 4.8,
-        reviewCount: 7600,
-        imageUrl: 'https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=600&q=80',
-        summary: '침실 협탁이나 식탁 위 감성을 책임지는 9가지 컬러 체인지 무선 램프.',
-        highlightTag: '집들이 1위',
-        features: ['IPX4 생활방수 지원', 'C타입 및 무선충전 가능', '컴팩트하고 세련된 알루미늄 바디'],
-        affiliateLinks: []
-      }
-    ]
+    products: []
   },
   {
     id: 'art-023',
@@ -1254,7 +1119,7 @@ const ARTICLE_DRAFTS: Article[] = [
     viewCount: 0,
     isFeatured: false,
     isEditorPick: false,
-    postType: 'curation',
+    postType: 'guide',
     author: {
       name: '이민아 에디터',
       role: '오피스 & 에티켓 에디터',
@@ -1269,7 +1134,7 @@ const ARTICLE_DRAFTS: Article[] = [
     tags: ['친구승진축하선물', '독립축하선물', '5만원대선물', '이직축하선물', '룸스프레이선물'],
     seo: {
       metaTitle: '[2026] 친구 승진·독립 축하선물 5만원대 추천 | 선물저널',
-      metaDescription: '친구의 승진, 독립을 진심으로 축하하는 5만원대 선물 추천. 부담 없이 센스 있게 마음을 전하는 아이템 큐레이션.',
+      metaDescription: '친구의 승진, 독립을 진심으로 축하하는 5만원대 선물 추천. 부담 없이 센스 있게 마음을 전하는 선물 고르는 기준.',
       targetKeywords: ['친구 승진 축하선물', '독립 축하선물 5만원대', '친구 이직 축하선물'],
       canonicalUrl: 'https://present.tipspedia.kr/article/friend-promotion-independence-gift-50k',
     },
@@ -1280,22 +1145,7 @@ const ARTICLE_DRAFTS: Article[] = [
         content: '오래된 친구 사이일수록 승진이나 독립처럼 인생의 전환점에 놓인 소식을 가족보다 먼저 듣게 되는 경우가 많습니다. 이런 순간에는 사무 공간이나 새 보금자리를 조금 더 특별하게 만들어주는 감각적인 아이템이 축하 인사를 오래 기억하게 합니다.',
       }
     ],
-    products: [
-      {
-        id: 'prod-002',
-        name: '이솝(Aesop) 올루스 아로마틱 룸 스프레이 100ml',
-        brand: 'Aesop (이솝)',
-        price: 59000,
-        originalPrice: 65000,
-        rating: 4.8,
-        reviewCount: 1890,
-        imageUrl: 'https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=600&q=80',
-        summary: '퇴근 후 지친 공간을 숲속 휴식처로 바꿔주는 시더우드 & 감귤류 베이스의 감성 룸스프레이.',
-        highlightTag: '감성 선물',
-        features: ['지속력 높은 천연 에센셜 오일', '감각적인 인테리어 오브제 효과', '호불호 없는 시그니처 우디 향'],
-        affiliateLinks: []
-      }
-    ]
+    products: []
   },
   {
     id: 'art-024',
@@ -1309,7 +1159,7 @@ const ARTICLE_DRAFTS: Article[] = [
     viewCount: 0,
     isFeatured: false,
     isEditorPick: false,
-    postType: 'curation',
+    postType: 'guide',
     author: {
       name: '이민아 에디터',
       role: '오피스 & 에티켓 에디터',
@@ -1324,7 +1174,7 @@ const ARTICLE_DRAFTS: Article[] = [
     tags: ['직장동료생일선물', '회사동료선물', '5만원대선물', '오피스생일선물', '캔들선물'],
     seo: {
       metaTitle: '[2026] 직장동료 생일선물 5만원대 추천 | 선물저널',
-      metaDescription: '매일 보는 직장동료 생일, 눈치 보지 않고 주기 좋은 5만원대 선물 추천. 사적이지 않으면서 센스 있는 오피스 선물 리스트.',
+      metaDescription: '매일 보는 직장동료 생일, 눈치 보지 않고 주기 좋은 5만원대 선물 추천. 사적이지 않으면서 센스 있는 오피스 선물 고르는 기준.',
       targetKeywords: ['직장동료 생일선물 추천', '회사 동료 생일선물 5만원대', '오피스 생일선물'],
       canonicalUrl: 'https://present.tipspedia.kr/article/coworker-birthday-gift-50k',
     },
@@ -1335,22 +1185,7 @@ const ARTICLE_DRAFTS: Article[] = [
         content: '직장동료 생일선물은 사적인 취향을 저격하기보다, 책상이나 집 어디에 두어도 무난한 홈 프래그런스류가 안전합니다. 다만 향이 강한 제품은 호불호가 갈릴 수 있으니 순한 향으로 고르는 것이 좋습니다.',
       }
     ],
-    products: [
-      {
-        id: 'deal-007',
-        name: '딥티크(Diptyque) 베이(Baies) 클래식 캔들 190g',
-        brand: 'Diptyque (딥티크)',
-        price: 73800,
-        originalPrice: 0,
-        rating: 0,
-        reviewCount: 0,
-        imageUrl: 'https://images.unsplash.com/photo-1603006905003-be475563bc59?auto=format&fit=crop&w=600&q=80',
-        summary: '판매처의 옵션과 구성, 선물포장 포함 여부를 확인하세요.',
-        highlightTag: '판매처 연결',
-        features: ['용량·색상·수량은 판매처 옵션 확인', '선물포장·쇼핑백 포함 여부 확인'],
-        affiliateLinks: []
-      }
-    ]
+    products: []
   },
   {
     id: 'art-025',
@@ -1364,7 +1199,7 @@ const ARTICLE_DRAFTS: Article[] = [
     viewCount: 0,
     isFeatured: false,
     isEditorPick: false,
-    postType: 'curation',
+    postType: 'guide',
     author: {
       name: '한서진 에디터',
       role: '선물저널 라이프스타일 큐레이터',
@@ -1390,22 +1225,7 @@ const ARTICLE_DRAFTS: Article[] = [
         content: '신혼 초기에는 특별한 이벤트도 좋지만, 매일 아침 함께 커피를 내려 마시는 루틴처럼 소소한 습관을 만들어주는 선물이 결혼기념일까지 두고두고 만족도를 줍니다.',
       }
     ],
-    products: [
-      {
-        id: 'deal-002',
-        name: '네스프레소 버츄오 팝 캡슐 커피머신 + 시그니처 캡슐 50개 스타터팩',
-        brand: 'Nespresso (네스프레소)',
-        price: 82000,
-        originalPrice: 0,
-        rating: 0,
-        reviewCount: 0,
-        imageUrl: 'https://images.unsplash.com/photo-1517668808822-9ebb02f2a0e6?auto=format&fit=crop&w=600&q=80',
-        summary: '판매처의 옵션과 구성, 선물포장 포함 여부를 확인하세요.',
-        highlightTag: '판매처 연결',
-        features: ['용량·색상·수량은 판매처 옵션 확인', '선물포장·쇼핑백 포함 여부 확인'],
-        affiliateLinks: []
-      }
-    ]
+    products: []
   },
   {
     id: 'art-026',
@@ -1419,7 +1239,7 @@ const ARTICLE_DRAFTS: Article[] = [
     viewCount: 0,
     isFeatured: false,
     isEditorPick: false,
-    postType: 'curation',
+    postType: 'guide',
     author: {
       name: '김도윤 에디터',
       role: '시니어 & 웰니스 스페셜리스트',
@@ -1434,7 +1254,7 @@ const ARTICLE_DRAFTS: Article[] = [
     tags: ['칠순선물', '팔순선물', '부모님생신선물', '효도선물10만원대', '홍삼선물'],
     seo: {
       metaTitle: '[2026] 부모님 칠순 팔순 생신선물 10만원대 추천 | 선물저널',
-      metaDescription: '칠순, 팔순처럼 특별한 부모님 생신에 준비하는 10만원대 효도 선물 추천. 자녀들이 함께 마음을 모으기 좋은 선물 큐레이션.',
+      metaDescription: '칠순, 팔순처럼 특별한 부모님 생신에 준비하는 10만원대 효도 선물 추천. 자녀들이 함께 마음을 모으기 좋은 선물 고르는 기준.',
       targetKeywords: ['칠순선물 추천', '팔순잔치 선물 10만원 이상', '부모님 생신선물'],
       canonicalUrl: 'https://present.tipspedia.kr/article/70th-80th-birthday-parents-gift-100k',
     },
@@ -1449,22 +1269,7 @@ const ARTICLE_DRAFTS: Article[] = [
         }
       }
     ],
-    products: [
-      {
-        id: 'prod-004',
-        name: '정관장 홍삼정 에브리타임 리미티드 세트 (30포+쇼핑백)',
-        brand: '정관장 (한국인삼공사)',
-        price: 119000,
-        originalPrice: 135000,
-        rating: 4.9,
-        reviewCount: 15420,
-        imageUrl: 'https://images.unsplash.com/photo-1577937927133-66ef06acdf18?auto=format&fit=crop&w=600&q=80',
-        summary: '부모님 선물계의 영원한 클래식. 6년근 프리미엄 홍삼 농축액 100% 스틱.',
-        highlightTag: '부동의 1위',
-        features: ['식약처 인정 면역력 증진 및 피로개선', '고급 보자기/쇼핑백 동봉', '휴대 간편한 스틱형 포장'],
-        affiliateLinks: []
-      }
-    ]
+    products: []
   },
   {
     id: 'art-027',
@@ -1597,36 +1402,7 @@ const ARTICLE_DRAFTS: Article[] = [
         content: '이솝은 자연스럽고 차분한 우디·허브 계열 향이 강점이라 성별과 나이를 가리지 않고 무난합니다. 딥티크는 조금 더 개성 있고 화려한 인상을 남기고 싶을 때 어울리는 선택지입니다.',
       }
     ],
-    products: [
-      {
-        id: 'prod-002',
-        name: '이솝(Aesop) 올루스 아로마틱 룸 스프레이 100ml',
-        brand: 'Aesop (이솝)',
-        price: 59000,
-        originalPrice: 65000,
-        rating: 4.8,
-        reviewCount: 1890,
-        imageUrl: 'https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=600&q=80',
-        summary: '퇴근 후 지친 공간을 숲속 휴식처로 바꿔주는 시더우드 & 감귤류 베이스의 감성 룸스프레이.',
-        highlightTag: '감성 선물',
-        features: ['지속력 높은 천연 에센셜 오일', '감각적인 인테리어 오브제 효과', '호불호 없는 시그니처 우디 향'],
-        affiliateLinks: []
-      },
-      {
-        id: 'deal-007',
-        name: '딥티크(Diptyque) 베이(Baies) 클래식 캔들 190g',
-        brand: 'Diptyque (딥티크)',
-        price: 73800,
-        originalPrice: 0,
-        rating: 0,
-        reviewCount: 0,
-        imageUrl: 'https://images.unsplash.com/photo-1603006905003-be475563bc59?auto=format&fit=crop&w=600&q=80',
-        summary: '판매처의 옵션과 구성, 선물포장 포함 여부를 확인하세요.',
-        highlightTag: '판매처 연결',
-        features: ['용량·색상·수량은 판매처 옵션 확인', '선물포장·쇼핑백 포함 여부 확인'],
-        affiliateLinks: []
-      }
-    ]
+    products: []
   }
 ];
 

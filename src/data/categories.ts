@@ -40,6 +40,7 @@ export const OCCASION_OPTIONS: CategoryItem<OccasionCategory>[] = [
   { id: 'occ-grad', name: '입학·졸업', shortDesc: '새로운 시작을 응원하는 설렘 가득한 축하 선물', popularKeywords: ['입학 축하선물', '졸업식 선물', '취업선물'] },
   { id: 'occ-career', name: '승진·이직', shortDesc: '더 높은 곳으로의 도약을 축하하는 비즈니스 기프트', popularKeywords: ['승진선물', '이직 축하선물', '만년필/명함지갑'] },
   { id: 'occ-house', name: '집들이', shortDesc: '새로운 보금자리의 감성을 채워주는 인테리어 & 리빙템', popularKeywords: ['집들이선물 베스트', '신혼부부 집들이', '디퓨저/식기'] },
+  { id: 'occ-favor', name: '답례품', shortDesc: '결혼식·돌잔치·칠순·조문까지, 와 주신 분께 드리는 감사 선물', popularKeywords: ['웨딩답례품', '칠순답례품', '조의답례품'] },
   { id: 'occ-teacher', name: '스승의날', shortDesc: '스승과 멘토에게 전하는 정중한 감사의 인사', popularKeywords: ['스승의날 카네이션', '선생님 감사선물'] },
   { id: 'occ-xmas', name: '크리스마스', shortDesc: '연말연시 따뜻한 온기를 나누는 홀리데이 기프트', popularKeywords: ['크리스마스 선물', '연말 파티 선물'] },
 ];

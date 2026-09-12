@@ -1442,7 +1442,7 @@ const ARTICLE_DRAFTS: Article[] = [
       role: '답례품 큐레이터',
     },
     categories: {
-      occasion: '일상·응원',
+      occasion: '답례품',
     },
     tags: ['답례품간식', '간식답례품', '답례품추천', '행사답례품'],
     seo: {
@@ -1489,7 +1489,7 @@ const ARTICLE_DRAFTS: Article[] = [
       role: '답례품 큐레이터',
     },
     categories: {
-      occasion: '일상·응원',
+      occasion: '답례품',
     },
     tags: ['수제쿠키답례품', '답례품쿠키', '결혼답례품쿠키', '쿠키답례품'],
     seo: {
@@ -1536,7 +1536,7 @@ const ARTICLE_DRAFTS: Article[] = [
       role: '답례품 큐레이터',
     },
     categories: {
-      occasion: '일상·응원',
+      occasion: '답례품',
     },
     tags: ['디저트답례품', '답례품디저트', '답례품추천'],
     seo: {
@@ -1583,7 +1583,7 @@ const ARTICLE_DRAFTS: Article[] = [
       role: '답례품 큐레이터',
     },
     categories: {
-      occasion: '일상·응원',
+      occasion: '답례품',
     },
     tags: ['답례품과자', '답례품간식', '답례품추천'],
     seo: {
@@ -1625,7 +1625,7 @@ const ARTICLE_DRAFTS: Article[] = [
       role: '답례품 큐레이터',
     },
     categories: {
-      occasion: '일상·응원',
+      occasion: '답례품',
     },
     tags: ['그래놀라답례품', '답례품간식', '건강답례품'],
     seo: {
@@ -1667,7 +1667,7 @@ const ARTICLE_DRAFTS: Article[] = [
       role: '답례품 큐레이터',
     },
     categories: {
-      occasion: '일상·응원',
+      occasion: '답례품',
     },
     tags: ['웨딩답례품', '결혼답례품선물', '답례품전문'],
     seo: {
@@ -1714,7 +1714,8 @@ const ARTICLE_DRAFTS: Article[] = [
       role: '답례품 큐레이터',
     },
     categories: {
-      occasion: '일상·응원',
+      relationship: '자녀',
+      occasion: '답례품',
     },
     tags: ['유치원생일답례품', '어린이집답례품', '답례품추천'],
     seo: {
@@ -1761,7 +1762,7 @@ const ARTICLE_DRAFTS: Article[] = [
       role: '답례품 큐레이터',
     },
     categories: {
-      occasion: '일상·응원',
+      occasion: '답례품',
     },
     tags: ['조의답례품', '장례답례품', '답례품전문'],
     seo: {
@@ -1808,7 +1809,7 @@ const ARTICLE_DRAFTS: Article[] = [
       role: '답례품 큐레이터',
     },
     categories: {
-      occasion: '일상·응원',
+      occasion: '답례품',
     },
     tags: ['칠순잔치답례품', '고희답례품', '답례품추천'],
     seo: {
@@ -1855,7 +1856,7 @@ const ARTICLE_DRAFTS: Article[] = [
       role: '답례품 큐레이터',
     },
     categories: {
-      occasion: '일상·응원',
+      occasion: '답례품',
     },
     tags: ['청첩장답례품', '웨딩답례품', '결혼답례품선물'],
     seo: {
@@ -1897,7 +1898,8 @@ const ARTICLE_DRAFTS: Article[] = [
       role: '답례품 큐레이터',
     },
     categories: {
-      occasion: '일상·응원',
+      relationship: '직장동료',
+      occasion: '답례품',
     },
     tags: ['퇴사답례품쿠키', '퇴사선물', '답례품추천'],
     seo: {
@@ -1939,7 +1941,7 @@ const ARTICLE_DRAFTS: Article[] = [
       role: '답례품 큐레이터',
     },
     categories: {
-      occasion: '일상·응원',
+      occasion: '답례품',
     },
     tags: ['결혼답례품선물', '답례선물', '답례품쇼핑몰'],
     seo: {
@@ -1986,7 +1988,7 @@ const ARTICLE_DRAFTS: Article[] = [
       role: '답례품 큐레이터',
     },
     categories: {
-      occasion: '일상·응원',
+      occasion: '답례품',
     },
     tags: ['결혼답례품쇼핑몰', '답례품쇼핑몰', '답례품전문'],
     seo: {
@@ -2033,7 +2035,7 @@ const ARTICLE_DRAFTS: Article[] = [
       role: '답례품 큐레이터',
     },
     categories: {
-      occasion: '일상·응원',
+      occasion: '답례품',
     },
     tags: ['답례품전문', '답례품쇼핑몰', '답례품추천'],
     seo: {
@@ -2080,7 +2082,7 @@ const ARTICLE_DRAFTS: Article[] = [
       role: '답례품 큐레이터',
     },
     categories: {
-      occasion: '일상·응원',
+      occasion: '답례품',
     },
     tags: ['답례선물', '답례품선물', '답례품추천'],
     seo: {
@@ -2127,7 +2129,9 @@ const ARTICLE_DRAFTS: Article[] = [
       role: '답례품 큐레이터',
     },
     categories: {
-      occasion: '일상·응원',
+      relationship: '부모님',
+      ageGroup: '60대 이상',
+      occasion: '생일',
     },
     tags: ['칠순문구', '칠순잔치답례품', '고희답례품'],
     seo: {
@@ -2174,7 +2178,9 @@ const ARTICLE_DRAFTS: Article[] = [
       role: '답례품 큐레이터',
     },
     categories: {
-      occasion: '일상·응원',
+      relationship: '부모님',
+      ageGroup: '60대 이상',
+      occasion: '생일',
     },
     tags: ['환갑문구', '환갑현수막문구'],
     seo: {
@@ -2221,7 +2227,9 @@ const ARTICLE_DRAFTS: Article[] = [
       role: '답례품 큐레이터',
     },
     categories: {
-      occasion: '일상·응원',
+      relationship: '부모님',
+      ageGroup: '60대 이상',
+      occasion: '생일',
     },
     tags: ['칠순현수막문구', '칠순문구', '칠순잔치답례품'],
     seo: {
@@ -2263,7 +2271,9 @@ const ARTICLE_DRAFTS: Article[] = [
       role: '답례품 큐레이터',
     },
     categories: {
-      occasion: '일상·응원',
+      relationship: '부모님',
+      ageGroup: '60대 이상',
+      occasion: '생일',
     },
     tags: ['환갑현수막문구', '환갑문구'],
     seo: {
@@ -2310,7 +2320,7 @@ const ARTICLE_DRAFTS: Article[] = [
       role: '답례품 큐레이터',
     },
     categories: {
-      occasion: '일상·응원',
+      occasion: '답례품',
     },
     tags: ['답례품상자', '답례품포장', '답례품추천'],
     seo: {

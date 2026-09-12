@@ -34,6 +34,7 @@ export type OccasionCategory =
   | '집들이'
   | '스승의날'
   | '크리스마스'
+  | '답례품'
   | '일상·응원';
 
 export type PostType = 'all' | 'curation' | 'insight' | 'trend' | 'guide';

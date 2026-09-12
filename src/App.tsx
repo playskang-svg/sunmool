@@ -43,6 +43,8 @@ import { CombinationGeneratorModal } from './components/CombinationGeneratorModa
 import { SeoInspectorModal } from './components/SeoInspectorModal';
 import { NewArticleEditorModal } from './components/NewArticleEditorModal';
 import { Footer } from './components/Footer';
+import { HomeSearchPanel } from './components/HomeSearchPanel';
+import { scoreArticle } from './utils/articleSearch';
 
 const INITIAL_FILTER: FilterState = {
   relationship: '전체',
@@ -117,42 +119,38 @@ export default function App() {
 
   // Filtered Articles calculation for generic feed
   const filteredArticles = useMemo(() => {
-    return articles.filter((art) => {
-      // 1. PostType
-      if (filter.postType !== 'all' && art.postType !== filter.postType) {
-        return false;
-      }
-      // 2. Relationship
-      if (filter.relationship !== '전체' && art.categories.relationship !== filter.relationship) {
-        return false;
-      }
-      // 3. Age
-      if (filter.ageGroup !== '전체' && art.categories.ageGroup !== filter.ageGroup) {
-        return false;
-      }
-      // 4. Budget
-      if (filter.budget !== '전체' && art.categories.budget !== filter.budget) {
-        return false;
-      }
-      // 5. Occasion
-      if (filter.occasion !== '전체' && art.categories.occasion !== filter.occasion) {
-        return false;
-      }
-      // 6. Search query
-      if (filter.searchQuery.trim()) {
-        const query = filter.searchQuery.toLowerCase().trim();
-        const matchesTitle = art.title.toLowerCase().includes(query);
-        const matchesExcerpt = art.excerpt.toLowerCase().includes(query);
-        const matchesTags = art.tags.some((t) => t.toLowerCase().includes(query));
-        const matchesProducts = art.products.some(
-          (p) => p.name.toLowerCase().includes(query) || p.brand.toLowerCase().includes(query)
-        );
-        if (!matchesTitle && !matchesExcerpt && !matchesTags && !matchesProducts) {
+    const query = filter.searchQuery.trim();
+    const matched = articles
+      .map((art, index) => ({ art, index, score: query ? scoreArticle(art, query) : 0 }))
+      .filter(({ art, score }) => {
+        // 1. PostType
+        if (filter.postType !== 'all' && art.postType !== filter.postType) {
           return false;
         }
-      }
-      return true;
-    });
+        // 2. Relationship
+        if (filter.relationship !== '전체' && art.categories.relationship !== filter.relationship) {
+          return false;
+        }
+        // 3. Age
+        if (filter.ageGroup !== '전체' && art.categories.ageGroup !== filter.ageGroup) {
+          return false;
+        }
+        // 4. Budget
+        if (filter.budget !== '전체' && art.categories.budget !== filter.budget) {
+          return false;
+        }
+        // 5. Occasion
+        if (filter.occasion !== '전체' && art.categories.occasion !== filter.occasion) {
+          return false;
+        }
+        // 6. Search query — 상단 검색 미리보기와 같은 기준(본문 포함, 띄어쓰기 무시)
+        if (query && score === 0) {
+          return false;
+        }
+        return true;
+      });
+    if (query) matched.sort((a, b) => b.score - a.score || a.index - b.index);
+    return matched.map(({ art }) => art);
   }, [articles, filter]);
 
   // Matching articles for the Active Dedicated Combination Landing View
@@ -172,6 +170,25 @@ export default function App() {
     setSelectedArticle(null);
     setActiveCombination(null);
     window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  // 상세 페이지에서 넘어올 때는 홈 피드가 렌더된 뒤에야 필터바가 생기므로 한 틱 기다린다.
+  const scrollToFeed = () => {
+    setTimeout(() => {
+      document.getElementById('category-filter-bar')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }, 60);
+  };
+
+  const handleSearchSubmit = (query: string) => {
+    setSelectedArticle(null);
+    setActiveCombination(null);
+    setFilter({ ...INITIAL_FILTER, searchQuery: query });
+    if (query) scrollToFeed();
+  };
+
+  const handleShowAll = () => {
+    setFilter(INITIAL_FILTER);
+    scrollToFeed();
   };
 
   const handleSelectCategory = (axis: 'relationship' | 'age' | 'budget' | 'occasion' | 'insight', value: string) => {
@@ -203,7 +220,7 @@ export default function App() {
         occasion: value as OccasionCategory,
       });
     }
-    window.scrollTo({ top: 320, behavior: 'smooth' });
+    scrollToFeed();
   };
 
   // Launch Dedicated Combination Hub View
@@ -276,7 +293,7 @@ export default function App() {
       });
       setSelectedArticle(null);
       setActiveCombination(null);
-      window.scrollTo({ top: 320, behavior: 'smooth' });
+      scrollToFeed();
     }
   };
 
@@ -378,6 +395,16 @@ export default function App() {
         ) : (
           /* View 3: Newsroom Home & Discovery Magazine Feed */
           <div>
+            {/* 검색·글 수·최신 글 — 필터가 걸려도 항상 맨 위에 둔다 (입력 중에 사라지면 안 되므로) */}
+            <HomeSearchPanel
+              articles={articles}
+              committedQuery={filter.searchQuery}
+              onSubmitSearch={handleSearchSubmit}
+              onSelectArticle={handleArticleClick}
+              onSelectCategory={handleSelectCategory}
+              onShowAll={handleShowAll}
+            />
+
             {/* Magazine Newsroom Hero Section (shown when default home feed) */}
             {filter.relationship === '전체' &&
               filter.ageGroup === '전체' &&

@@ -64,7 +64,7 @@ export const CategoryFilterBar: React.FC<CategoryFilterBarProps> = ({
   };
 
   return (
-    <div id="category-filter-bar" className="mb-8 rounded-2xl border border-stone-200/90 bg-white p-5 md:p-6 shadow-[0_2px_16px_-4px_rgba(0,0,0,0.04)]">
+    <div id="category-filter-bar" className="mb-8 scroll-mt-40 md:scroll-mt-52 rounded-2xl border border-stone-200/90 bg-white p-5 md:p-6 shadow-[0_2px_16px_-4px_rgba(0,0,0,0.04)]">
       {/* Top Bar: Section Title + Search + Reset */}
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-stone-100 pb-4 mb-5">
         <div className="flex items-center gap-3">

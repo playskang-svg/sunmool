@@ -28,7 +28,7 @@ const ARTICLE_DRAFTS: Article[] = [
     },
     tags: ['30대남자선물', '남친생일선물', '10만원 이하선물', '직장인남성', '스몰럭셔리'],
     seo: {
-      metaTitle: '[2026 최신] 30대 남자 애인 생일선물 10만원 이하 실속 추천 고르는 법 | 선물저널',
+      metaTitle: '30대 남자 애인 생일선물 10만원 이하 실속 추천 고르는 법 | 선물저널',
       metaDescription: '30대 남자친구 생일선물 10만원 이하 고민 종결! 록시땅 쎄드라 샤워 젤, 이솝 룸스프레이 등 실용성과 브랜드 가치를 모두 갖춘 인기 큐레이션.',
       targetKeywords: ['30대 남자 애인 생일선물 10만원 이하', '남친 생일선물 5만원', '30대 남자친구 선물'],
       canonicalUrl: 'https://present.tipspedia.kr/article/30s-boyfriend-birthday-gift-50k',
@@ -90,7 +90,7 @@ const ARTICLE_DRAFTS: Article[] = [
         imageUrl: 'https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=600&q=80',
         summary: '찰랑거리는 열쇠 소음과 차 키 스크래치를 완벽히 방지하는 스마트 키 파우치.',
         highlightTag: '실용성 최고',
-        features: ['천연 탑그레인 소가죽 마감', '최대 7개 키 깔끔 수납', '미니멀한 직장인 남성 필수템'],
+        features: ['천연 탑그레인 소가죽 마감', '최대 7개 키 깔끔 수납', '미니멀한 직장인 남성 필요한 아이템'],
         affiliateLinks: []
       }
     ]
@@ -98,7 +98,7 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-002',
     slug: '50s-parents-holiday-gift-over-100k',
-    title: '50대 부모님 명절·환갑 선물 10만원 이상 실패 없는 효도템 리스트',
+    title: '50대 부모님 명절·환갑 선물 10만원 이상 실패 없는 효도 선물 리스트',
     subtitle: '체면과 건강, 실용성까지 모두 챙긴 프리미엄 효도 선물 큐레이션',
     excerpt: '부모님 명절이나 생신에는 "진짜 좋은 것을 받았다"는 자부심과 실제 건강 관리에 도움이 되는 검증된 브랜드가 정답입니다. 10만원 이상 예산대에서 만족도가 극대화되는 큐레이션을 공개합니다.',
     coverImage: 'https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=1200&q=80',
@@ -121,7 +121,7 @@ const ARTICLE_DRAFTS: Article[] = [
     },
     tags: ['부모님선물', '50대선물', '명절선물세트', '10만원이상', '효도선물', '홍삼'],
     seo: {
-      metaTitle: '[2026 최신] 50대 부모님 명절선물 10만원 이상 BEST 효도 아이템 | 선물저널',
+      metaTitle: '50대 부모님 명절선물 10만원 이상 효도 아이템 모음 | 선물저널',
       metaDescription: '50대 60대 부모님 명절 및 생신 선물 가이드. 정관장 에브리타임 로얄, 풀리오 종아리 마사지기 등 부모님이 감동하는 베스트 선물 추천.',
       targetKeywords: ['50대 부모님 명절선물 10만원 이상', '부모님 명절선물', '50대 부모님 생신선물'],
       canonicalUrl: 'https://present.tipspedia.kr/article/50s-parents-holiday-gift-over-100k',
@@ -168,8 +168,8 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-003',
     slug: '20s-colleague-career-gift-under-30k',
-    title: '20대 직장동료 입사·이직 축하선물 3만원 이하 센스 넘치는 웰컴템',
-    subtitle: '받는 사람도 주는 사람도 부담 없는 오피스 라이프 꿀템 모음',
+    title: '20대 직장동료 입사·이직 축하선물 3만원 이하 센스 넘치는 환영 선물',
+    subtitle: '받는 사람도 주는 사람도 부담 없는 오피스 라이프 좋은 아이템 모음',
     excerpt: '팀원이나 입사 동기에게 너무 비싼 선물은 자칫 부담이 됩니다. 3만원 미만으로 센스 있게 "우리 팀에 온 걸 환영해요" 메시지를 전달할 수 있는 데스크 & 티타임 아이템을 소개합니다.',
     coverImage: 'https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=1200&q=80',
     publishedAt: '2026-03-02',
@@ -191,7 +191,7 @@ const ARTICLE_DRAFTS: Article[] = [
     },
     tags: ['직장동료선물', '이직선물', '입사축하', '3만원이하', '데스크테리어', '오피스'],
     seo: {
-      metaTitle: '[2026 최신] 20대 직장동료 이직/입사 축하선물 3만원 이하 BEST | 선물저널',
+      metaTitle: '20대 직장동료 이직/입사 축하선물 3만원 이하 추천 | 선물저널',
       metaDescription: '20대 동료, 입사 동기를 위한 3만원 이하 부담 없는 축하 선물 추천. 논픽션 핸드크림, 킨토 투고보틀 등 실용적인 오피스 아이템.',
       targetKeywords: ['20대 직장동료 입사선물 3만원 이하', '이직 축하선물', '직장동료 선물 추천'],
       canonicalUrl: 'https://present.tipspedia.kr/article/20s-colleague-career-gift-under-30k',
@@ -213,7 +213,7 @@ const ARTICLE_DRAFTS: Article[] = [
         rating: 4.8,
         reviewCount: 8940,
         imageUrl: 'https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=600&q=80',
-        summary: '2030 직장인 파우치 필수템. 은은한 샌달우드와 베티버 향의 고보습 핸드크림.',
+        summary: '2030 직장인 파우치 필요한 아이템. 은은한 샌달우드와 베티버 향의 고보습 핸드크림.',
         highlightTag: '트렌드 1위',
         features: ['끈적임 없는 실키한 마무리', '감각적인 타이포그래피 튜브 디자인', '공식 기프트 박스/쇼핑백 제공'],
         affiliateLinks: []
@@ -237,7 +237,7 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-004',
     slug: 'newlywed-housewarming-gifts-50k-100k',
-    title: '신혼부부 집들이 선물 5만원대~10만원대 감성 인테리어 & 리빙템 BEST',
+    title: '신혼부부 집들이 선물 5만원대~10만원대 감성 인테리어 & 리빙 아이템 모음',
     subtitle: '휴지나 세제 대신 신혼집 무드를 한 층 높여주는 센스 있는 셀렉션',
     excerpt: '신혼부부 집들이에 흔한 생필품 대신 집의 분위기를 바꿔주는 감성 조명과 프리미엄 테이블웨어는 영원히 기억에 남는 선물이 됩니다.',
     coverImage: 'https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=1200&q=80',
@@ -260,7 +260,7 @@ const ARTICLE_DRAFTS: Article[] = [
     },
     tags: ['집들이선물', '신혼부부선물', '5만원대선물', '인테리어조명', '테이블웨어'],
     seo: {
-      metaTitle: '[2026] 신혼부부 집들이 선물 5만원대~10만원대 감성 인테리어 픽 | 선물저널',
+      metaTitle: '신혼부부 집들이 선물 5만원대~10만원대 감성 인테리어 픽 | 선물저널',
       metaDescription: '신혼부부 집들이 선물 추천. 렉슨 미나 무드등, 사브르 커트러리 세트 등 인테리어와 실용성을 모두 갖춘 인기 집들이 큐레이션.',
       targetKeywords: ['신혼부부 집들이 선물', '집들이선물 5만원대', '센스있는 집들이선물'],
       canonicalUrl: 'https://present.tipspedia.kr/article/newlywed-housewarming-gifts-50k-100k',
@@ -315,7 +315,7 @@ const ARTICLE_DRAFTS: Article[] = [
     },
     tags: ['선생님선물', '스승의날', '3만원이하', '감사선물', '티세트', '청탁금지법안심'],
     seo: {
-      metaTitle: '[2026] 선생님 감사 선물 3만원 이하 추천 BEST 3 | 선물저널',
+      metaTitle: '선생님 감사 선물 3만원 이하 추천 3가지 | 선물저널',
       metaDescription: '선생님 스승의날 및 연말 감사 선물 3만원 이하 큐레이션. 오설록 프리미엄 티 세트 등 정중하고 센스 있는 추천.',
       targetKeywords: ['선생님 스승의날 선물 3만원 이하', '선생님 감사선물', '스승의날 선물'],
       canonicalUrl: 'https://present.tipspedia.kr/article/teachers-day-gratitude-tea-set-under-30k',
@@ -456,7 +456,7 @@ const ARTICLE_DRAFTS: Article[] = [
     },
     tags: ['결혼기념일선물', '40대부부', '와이프선물', '남편선물', '10만원대선물'],
     seo: {
-      metaTitle: '[2026] 40대 배우자 결혼기념일 선물 10만원대 추천 BEST | 선물저널',
+      metaTitle: '40대 배우자 결혼기념일 선물 10만원대 추천 | 선물저널',
       metaDescription: '40대 남편, 아내 결혼기념일 선물 가이드. 에이지알 뷰티 디바이스, 호텔 스파 바우처 등 센스 있는 10만원대 큐레이션.',
       targetKeywords: ['40대 결혼기념일 선물', '와이프 결혼기념일 선물 10만원대', '남편 기념일선물'],
       canonicalUrl: 'https://present.tipspedia.kr/article/40s-spouse-wedding-anniversary-gift-100k',
@@ -488,7 +488,7 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-009',
     slug: 'travel-gift-recommendations-guide',
-    title: '센스 있는 국내·해외 여행선물 BEST — 공항 면세점 & 귀국 답례품 추천 큐레이션',
+    title: '센스 있는 국내·해외 여행선물 모음 — 공항 면세점 & 귀국 답례품 추천 큐레이션',
     subtitle: '흔한 기념품 대신 받는 사람이 진짜 감동하는 프리미엄 여행 기프트 가이드',
     excerpt: '여행을 다녀온 후 가족, 연인, 직장동료에게 전할 선물이 고민되시나요? 캐리어 무게 부담 없이 전하는 센스 만점 여행선물과 면세점 필수 쇼핑 리스트를 소개합니다.',
     coverImage: 'https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80',
@@ -511,7 +511,7 @@ const ARTICLE_DRAFTS: Article[] = [
     },
     tags: ['여행선물', '해외여행선물', '면세점선물', '직장동료답례품', '여행기념품', '스몰럭셔리'],
     seo: {
-      metaTitle: '[2026] 센스 있는 여행선물 추천 BEST | 공항 면세점 & 귀국선물 가이드 - 선물저널',
+      metaTitle: '센스 있는 여행선물 추천 | 공항 면세점 & 귀국선물 가이드 - 선물저널',
       metaDescription: '여행 다녀와서 줄 센스 있는 선물 추천! 직장동료용 가성비 간식부터 연인·가족용 면세점 스몰 럭셔리까지.',
       targetKeywords: ['여행선물', '여행선물 추천', '해외여행 귀국선물', '면세점 선물 리스트'],
       canonicalUrl: 'https://present.tipspedia.kr/article/travel-gift-recommendations-guide',
@@ -544,7 +544,7 @@ const ARTICLE_DRAFTS: Article[] = [
         reviewCount: 6120,
         imageUrl: 'https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=600&q=80',
         summary: '여행 중 지친 피부와 모발에 생기를 불어넣는 기내 반입 가능한 감성 어메니티 세트.',
-        highlightTag: '면세점 완판템',
+        highlightTag: '면세점 인기 상품',
         features: ['샴푸·컨디셔너·바디클렌저·바디밤 50ml 4종', '기내 반입 규격 파우치 동봉', '상쾌한 보태니컬 아로마'],
         affiliateLinks: []
       },
@@ -567,7 +567,8 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-010',
     slug: '60s-parents-chuseok-gift-10man',
-    title: '60대 이상 부모님 추석 선물 10만원대 용돈 대신 드리는 건강 효도템',
+    relatedSlugs: ['chuseok-gift-delivery-deadline-guide', 'colleague-boss-chuseok-gift-50k'],
+    title: '60대 이상 부모님 추석 선물 10만원대 용돈 대신 드리는 건강 효도 선물',
     subtitle: '해마다 반복되는 명절 용돈 고민, 이번엔 건강까지 챙기는 선물로',
     excerpt: '60대 이상 부모님께는 봉투에 담는 용돈보다 매일 꺼내 드시는 건강식품 하나가 더 오래 기억에 남습니다. 추석 전 마지막 주문 타이밍까지 고려해 10만원대 효도 선물을 고르는 기준을 정리했습니다.',
     coverImage: 'https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=1200&q=80',
@@ -590,7 +591,7 @@ const ARTICLE_DRAFTS: Article[] = [
     },
     tags: ['추석선물', '부모님추석선물', '60대부모님선물', '명절용돈대신선물', '홍삼선물세트'],
     seo: {
-      metaTitle: '[2026] 60대 이상 부모님 추석 선물 10만원대 BEST 효도템 | 선물저널',
+      metaTitle: '60대 이상 부모님 추석 선물 10만원대 효도 선물 모음 | 선물저널',
       metaDescription: '추석이 코앞! 60대 이상 부모님께 용돈 대신 드리는 10만원대 건강 선물 추천. 매일 챙겨 드실 수 있는 효도 선물 고르는 법.',
       targetKeywords: ['60대 부모님 추석선물 10만원대', '부모님 명절 용돈 대신 선물', '추석 부모님 건강선물'],
       canonicalUrl: 'https://present.tipspedia.kr/article/60s-parents-chuseok-gift-10man',
@@ -612,6 +613,7 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-011',
     slug: 'colleague-boss-chuseok-gift-50k',
+    relatedSlugs: ['60s-parents-chuseok-gift-10man', 'chuseok-gift-delivery-deadline-guide'],
     title: '직장 상사·거래처 추석 명절선물 5만원대 부담없이 센스있게 고르는 법',
     subtitle: '너무 저렴해도, 너무 과해도 부담스러운 그 사이 예산의 정석',
     excerpt: '직속 상사나 거래처에 보내는 명절 선물은 사적인 취향보다 무난한 실용성이 우선입니다. 받는 사람 모두에게 안전한 5만원대 명절 선물 구성을 정리했습니다.',
@@ -635,7 +637,7 @@ const ARTICLE_DRAFTS: Article[] = [
     },
     tags: ['추석선물', '직장상사선물', '거래처명절선물', '5만원대선물', '회사명절선물'],
     seo: {
-      metaTitle: '[2026] 직장 상사·거래처 추석 명절선물 5만원대 추천 | 선물저널',
+      metaTitle: '직장 상사·거래처 추석 명절선물 5만원대 추천 | 선물저널',
       metaDescription: '눈치 보이는 상사·거래처 명절선물, 5만원대로 실패 없이 준비하는 법. 커피 세트 등 호불호 없는 실용적인 추천 아이템.',
       targetKeywords: ['직장상사 추석선물', '거래처 명절선물 5만원대', '회사 추석선물 추천'],
       canonicalUrl: 'https://present.tipspedia.kr/article/colleague-boss-chuseok-gift-50k',
@@ -656,6 +658,7 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-012',
     slug: 'chuseok-gift-delivery-deadline-guide',
+    relatedSlugs: ['60s-parents-chuseok-gift-10man', 'colleague-boss-chuseok-gift-50k'],
     title: '추석 선물 택배 마감일 언제까지? 늦지 않게 주문하는 명절 선물 타이밍 가이드',
     subtitle: '2026년 추석(9월 25일) 기준, 놓치면 안 되는 주문 데드라인 정리',
     excerpt: '매년 명절마다 반복되는 배송 지연 사고, 원인은 대부분 마감일을 넘긴 주문입니다. 택배사 물량이 몰리기 전에 확인해야 할 명절 선물 주문 타이밍을 정리했습니다.',
@@ -700,6 +703,7 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-013',
     slug: 'post-suneung-child-gift',
+    relatedSlugs: ['middle-high-school-entrance-gift-guide', 'high-school-graduation-friend-gift-50k'],
     title: '수능 끝난 고3 자녀 선물 대학 합격 축하 체력보충 아이템 리스트',
     subtitle: '오랜 긴장이 풀리는 순간, 몸부터 챙겨주는 부모의 마음',
     excerpt: '2026년 11월 19일 수능이 끝나면 그동안 쌓인 긴장과 피로가 한꺼번에 몰려옵니다. 축하 인사와 함께 무너진 컨디션을 회복시켜 줄 수 있는 선물을 골라봤습니다.',
@@ -723,7 +727,7 @@ const ARTICLE_DRAFTS: Article[] = [
     },
     tags: ['수능선물', '고3자녀선물', '수능끝난후선물', '대학합격축하선물', '수험생체력보충'],
     seo: {
-      metaTitle: '[2026] 수능 끝난 고3 자녀 선물 추천 대학 합격 축하템 | 선물저널',
+      metaTitle: '수능 끝난 고3 자녀 선물 추천 대학 합격 축하템 | 선물저널',
       metaDescription: '2026년 11월 19일 수능이 끝난 직후, 지친 몸을 회복시켜줄 자녀 선물 추천. 체력 보충에 도움이 되는 축하 선물 고르는 기준을 정리했습니다.',
       targetKeywords: ['수능 끝난 후 선물', '고3 자녀 선물 추천', '대학 합격 축하 선물'],
       canonicalUrl: 'https://present.tipspedia.kr/article/post-suneung-child-gift',
@@ -741,7 +745,8 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-014',
     slug: 'office-secret-santa-gift-under-30k',
-    title: '회사 시크릿산타 마니또 선물 3만원 이하 센스 터지는 추천 BEST',
+    relatedSlugs: ['20s-couple-christmas-gift-over-100k', 'niece-nephew-christmas-gift-guide'],
+    title: '회사 시크릿산타 마니또 선물 3만원 이하 센스 있는 추천',
     subtitle: '누가 걸릴지 모르는 긴장감, 선물만큼은 실패 없이',
     excerpt: '연말 회사 시크릿산타나 마니또는 누구에게 걸려도 반응이 좋은 아이템을 고르는 것이 관건입니다. 3만원 이하로 준비할 수 있는 안전한 선택지를 모았습니다.',
     coverImage: 'https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=1200&q=80',
@@ -764,7 +769,7 @@ const ARTICLE_DRAFTS: Article[] = [
     },
     tags: ['시크릿산타선물', '회사마니또선물', '크리스마스선물3만원', '오피스크리스마스', '연말선물'],
     seo: {
-      metaTitle: '[2026] 회사 시크릿산타 마니또 선물 3만원 이하 BEST | 선물저널',
+      metaTitle: '회사 시크릿산타 마니또 선물 3만원 이하 추천 | 선물저널',
       metaDescription: '누가 걸려도 무난한 회사 시크릿산타·마니또 선물 3만원 이하 추천. 부담 없이 센스 있게 고르는 오피스 크리스마스 선물 기준.',
       targetKeywords: ['시크릿산타 선물 추천', '회사 마니또 선물 3만원', '크리스마스 회사선물'],
       canonicalUrl: 'https://present.tipspedia.kr/article/office-secret-santa-gift-under-30k',
@@ -785,6 +790,7 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-015',
     slug: '20s-couple-christmas-gift-over-100k',
+    relatedSlugs: ['50s-couple-christmas-gift-over-100k', 'office-secret-santa-gift-under-30k'],
     title: '20대 커플 크리스마스 선물 10만원 이상 서로 만족하는 특별한 선택',
     subtitle: '1년에 한 번, 예산을 조금 더 써도 되는 날',
     excerpt: '크리스마스는 20대 커플에게 예산을 조금 더 써도 아깝지 않은 몇 안 되는 날입니다. 실용성과 감동을 동시에 잡을 수 있는 10만원 이상 선물을 소개합니다.',
@@ -808,7 +814,7 @@ const ARTICLE_DRAFTS: Article[] = [
     },
     tags: ['크리스마스커플선물', '20대연인크리스마스', '크리스마스선물10만원대', '커플기념일선물', '블루투스스피커선물'],
     seo: {
-      metaTitle: '[2026] 20대 커플 크리스마스 선물 10만원 이상 추천 | 선물저널',
+      metaTitle: '20대 커플 크리스마스 선물 10만원 이상 추천 | 선물저널',
       metaDescription: '20대 연인의 크리스마스, 서로 만족하는 10만원 이상 선물 추천. 함께 쓸 수 있는 감성 아이템으로 특별한 하루를 완성하세요.',
       targetKeywords: ['커플 크리스마스 선물 10만원대', '크리스마스 남자친구 여자친구 선물', '20대 연인 크리스마스 선물'],
       canonicalUrl: 'https://present.tipspedia.kr/article/20s-couple-christmas-gift-over-100k',
@@ -826,6 +832,7 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-016',
     slug: '50s-couple-christmas-gift-over-100k',
+    relatedSlugs: ['20s-couple-christmas-gift-over-100k', 'niece-nephew-christmas-gift-guide'],
     title: '50대 부부 크리스마스 선물 10만원 이상 오래된 부부를 위한 특별한 선택',
     subtitle: '이벤트보다 회복이 필요한 나이, 몸이 먼저 좋아하는 선물로',
     excerpt: '결혼 20년차가 넘어가면 크리스마스도 특별한 이벤트보다는 편안한 하루에 가까워집니다. 50대 부부에게는 함께 피로를 풀 수 있는 실속 있는 선물이 더 반갑습니다.',
@@ -849,7 +856,7 @@ const ARTICLE_DRAFTS: Article[] = [
     },
     tags: ['50대부부선물', '중년부부크리스마스', '배우자크리스마스선물', '종아리마사지기선물', '부부효도선물'],
     seo: {
-      metaTitle: '[2026] 50대 부부 크리스마스 선물 10만원 이상 추천 | 선물저널',
+      metaTitle: '50대 부부 크리스마스 선물 10만원 이상 추천 | 선물저널',
       metaDescription: '결혼 연차가 쌓인 50대 부부의 크리스마스, 피로 회복과 실용성을 함께 챙기는 10만원 이상 선물 추천.',
       targetKeywords: ['50대 부부 크리스마스 선물', '중년부부 크리스마스 선물 추천', '배우자 크리스마스 선물'],
       canonicalUrl: 'https://present.tipspedia.kr/article/50s-couple-christmas-gift-over-100k',
@@ -866,6 +873,7 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-017',
     slug: 'niece-nephew-christmas-gift-guide',
+    relatedSlugs: ['office-secret-santa-gift-under-30k', 'elementary-kid-birthday-gift-guide'],
     title: '조카 크리스마스 선물 고르는 법 유치원생 초등학생 나이별 체크리스트',
     subtitle: '한 살 차이에도 취향이 확 바뀌는 시기, 나이대별로 접근하기',
     excerpt: '조카 선물은 매년 취향이 바뀌어 고르기 어렵습니다. 유치원생과 초등학생 저학년·고학년으로 나눠 크리스마스 선물을 고를 때 확인해야 할 기준을 정리했습니다.',
@@ -910,6 +918,7 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-018',
     slug: 'middle-high-school-entrance-gift-guide',
+    relatedSlugs: ['post-suneung-child-gift', 'elementary-kid-birthday-gift-guide'],
     title: '중학교 고등학교 입학선물 고르는 법 자녀가 진짜 좋아하는 실용템 기준',
     subtitle: '축하만큼 중요한 건, 새 학교생활에 실제로 도움이 되는가',
     excerpt: '중·고등학교 입학선물은 축하의 의미가 크지만, 실제로 매일 들고 다니며 쓸 수 있는지가 만족도를 가릅니다. 부모 취향이 아닌 자녀 생활 패턴 기준으로 고르는 법을 정리했습니다.',
@@ -950,6 +959,7 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-019',
     slug: 'elementary-kid-birthday-gift-guide',
+    relatedSlugs: ['kindergarten-birthday-favor-allergy-guide', 'middle-high-school-entrance-gift-guide'],
     title: '초등학생 자녀 생일선물 고르는 법 남자아이 여자아이 취향저격 기준',
     subtitle: '장난감보다 오래가는 선물을 고르고 싶을 때',
     excerpt: '초등학생 자녀의 생일선물은 유행이 빨리 바뀌어 고르기 쉽지 않습니다. 성별보다 아이의 놀이 성향을 기준으로 접근하는 방법을 정리했습니다.',
@@ -1013,7 +1023,7 @@ const ARTICLE_DRAFTS: Article[] = [
     },
     tags: ['커플100일선물', '백일선물추천', '저렴한커플선물', '연인기념일선물', '핸드크림선물'],
     seo: {
-      metaTitle: '[2026] 커플 100일 선물 3만원 이하 추천 | 선물저널',
+      metaTitle: '커플 100일 선물 3만원 이하 추천 | 선물저널',
       metaDescription: '아직 서로 조심스러운 100일, 3만원 이하로도 진심이 전해지는 커플 선물 아이디어. 부담 없이 준비하는 백일 선물 고르는 법.',
       targetKeywords: ['커플 100일 선물 3만원', '저렴한 백일선물 추천', '연인 100일 선물'],
       canonicalUrl: 'https://present.tipspedia.kr/article/couple-100days-gift-under-30k',
@@ -1030,6 +1040,7 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-021',
     slug: 'roommate-friend-birthday-gift-under-30k',
+    relatedSlugs: ['coworker-birthday-gift-50k', 'high-school-graduation-friend-gift-50k'],
     title: '자취하는 친구 생일선물 3만원대 없어서는 안 될 자취템 모음',
     subtitle: '집들이 선물이 아니어도, 자취생에게 통하는 실용템',
     excerpt: '자취를 시작한 친구에게는 장식용 소품보다 매일 쓰는 생활템이 훨씬 반갑습니다. 3만원대로 준비할 수 있는 자취생 맞춤 생일선물을 소개합니다.',
@@ -1053,7 +1064,7 @@ const ARTICLE_DRAFTS: Article[] = [
     },
     tags: ['자취생선물', '친구생일선물', '3만원대선물', '자취템추천', '1인가구선물'],
     seo: {
-      metaTitle: '[2026] 자취하는 친구 생일선물 3만원대 추천 | 선물저널',
+      metaTitle: '자취하는 친구 생일선물 3만원대 추천 | 선물저널',
       metaDescription: '자취를 시작한 친구에게 정말 필요한 3만원대 생일선물 추천. 장식용이 아닌, 매일 쓰는 실용적인 자취템 고르는 기준.',
       targetKeywords: ['자취생 친구 선물', '친구 생일선물 3만원대', '자취템 선물 추천'],
       canonicalUrl: 'https://present.tipspedia.kr/article/roommate-friend-birthday-gift-under-30k',
@@ -1070,7 +1081,8 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-022',
     slug: 'high-school-graduation-friend-gift-50k',
-    title: '고등학교 졸업선물 5만원대 친구끼리 준비하기 좋은 센스템',
+    relatedSlugs: ['post-suneung-child-gift', 'friend-promotion-independence-gift-50k'],
+    title: '고등학교 졸업선물 5만원대 친구끼리 준비하기 좋은 센스 있는 선물',
     subtitle: '뿔뿔이 흩어지기 전, 마지막으로 남기는 선물',
     excerpt: '고등학교 졸업은 친구들과 매일 보던 일상이 끝나는 순간이기도 합니다. 각자의 새로운 시작을 응원하는 5만원대 졸업선물을 모았습니다.',
     coverImage: 'https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=1200&q=80',
@@ -1093,7 +1105,7 @@ const ARTICLE_DRAFTS: Article[] = [
     },
     tags: ['고등학교졸업선물', '친구졸업선물', '5만원대선물', '졸업축하선물', '기숙사인테리어선물'],
     seo: {
-      metaTitle: '[2026] 고등학교 졸업선물 5만원대 추천 | 선물저널',
+      metaTitle: '고등학교 졸업선물 5만원대 추천 | 선물저널',
       metaDescription: '고등학교 졸업을 함께 축하하는 친구 선물 5만원대 추천. 새로운 시작을 응원하는 인테리어·리빙 아이템 고르는 기준.',
       targetKeywords: ['고등학교 졸업선물 추천', '친구 졸업선물 5만원대', '졸업 축하선물'],
       canonicalUrl: 'https://present.tipspedia.kr/article/high-school-graduation-friend-gift-50k',
@@ -1110,6 +1122,7 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-023',
     slug: 'friend-promotion-independence-gift-50k',
+    relatedSlugs: ['high-school-graduation-friend-gift-50k', 'coworker-birthday-gift-50k'],
     title: '친구 승진·독립 축하선물 5만원대 부담 없이 진심 전하는 아이템',
     subtitle: '가족만큼 가까운 친구의 새로운 시작을 응원할 때',
     excerpt: '친구의 승진이나 독립 소식은 진심으로 축하하고 싶지만, 얼마나 써야 할지 애매합니다. 부담 없이 진심을 전할 수 있는 5만원대 축하 선물을 정리했습니다.',
@@ -1133,7 +1146,7 @@ const ARTICLE_DRAFTS: Article[] = [
     },
     tags: ['친구승진축하선물', '독립축하선물', '5만원대선물', '이직축하선물', '룸스프레이선물'],
     seo: {
-      metaTitle: '[2026] 친구 승진·독립 축하선물 5만원대 추천 | 선물저널',
+      metaTitle: '친구 승진·독립 축하선물 5만원대 추천 | 선물저널',
       metaDescription: '친구의 승진, 독립을 진심으로 축하하는 5만원대 선물 추천. 부담 없이 센스 있게 마음을 전하는 선물 고르는 기준.',
       targetKeywords: ['친구 승진 축하선물', '독립 축하선물 5만원대', '친구 이직 축하선물'],
       canonicalUrl: 'https://present.tipspedia.kr/article/friend-promotion-independence-gift-50k',
@@ -1150,6 +1163,7 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-024',
     slug: 'coworker-birthday-gift-50k',
+    relatedSlugs: ['friend-promotion-independence-gift-50k', 'farewell-cookie-favor-guide'],
     title: '직장동료 생일선물 5만원대 눈치 안 보고 주기 좋은 리스트',
     subtitle: '너무 가깝지도 멀지도 않은 사이, 적당한 선을 지키는 선물',
     excerpt: '매일 얼굴을 보는 직장동료의 생일은 그냥 지나치기도, 너무 챙기기도 애매합니다. 부담스럽지 않으면서 센스 있어 보이는 5만원대 선물을 소개합니다.',
@@ -1173,7 +1187,7 @@ const ARTICLE_DRAFTS: Article[] = [
     },
     tags: ['직장동료생일선물', '회사동료선물', '5만원대선물', '오피스생일선물', '캔들선물'],
     seo: {
-      metaTitle: '[2026] 직장동료 생일선물 5만원대 추천 | 선물저널',
+      metaTitle: '직장동료 생일선물 5만원대 추천 | 선물저널',
       metaDescription: '매일 보는 직장동료 생일, 눈치 보지 않고 주기 좋은 5만원대 선물 추천. 사적이지 않으면서 센스 있는 오피스 선물 고르는 기준.',
       targetKeywords: ['직장동료 생일선물 추천', '회사 동료 생일선물 5만원대', '오피스 생일선물'],
       canonicalUrl: 'https://present.tipspedia.kr/article/coworker-birthday-gift-50k',
@@ -1190,7 +1204,8 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-025',
     slug: 'newlywed-spouse-birthday-gift-50k',
-    title: '신혼 아내 남편 생일선물 5만원대 홈카페 무드 살리는 인기템',
+    relatedSlugs: ['newlywed-housewarming-gifts-50k-100k', '40s-spouse-wedding-anniversary-gift-100k'],
+    title: '신혼 아내 남편 생일선물 5만원대 홈카페 무드 살리는 인기 아이템',
     subtitle: '결혼 1~2년차, 아직 서로에게 설레는 시기를 위한 선물',
     excerpt: '결혼 초기 부부에게는 화려한 이벤트보다 함께 쓰는 살림 아이템이 오래도록 만족도를 줍니다. 집에서 커피 한 잔의 여유를 더해주는 생일선물을 골라봤습니다.',
     coverImage: 'https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=1200&q=80',
@@ -1213,7 +1228,7 @@ const ARTICLE_DRAFTS: Article[] = [
     },
     tags: ['신혼부부생일선물', '아내생일선물', '남편생일선물', '홈카페선물', '5만원대선물'],
     seo: {
-      metaTitle: '[2026] 신혼 아내 남편 생일선물 5만원대 추천 | 선물저널',
+      metaTitle: '신혼 아내 남편 생일선물 5만원대 추천 | 선물저널',
       metaDescription: '결혼 1~2년차 신혼부부의 생일, 함께 쓸 수 있는 홈카페 아이템으로 축하하세요. 5만원대 실속 있는 배우자 생일선물 추천.',
       targetKeywords: ['신혼 남편 생일선물', '아내 생일선물 5만원대', '신혼부부 생일선물'],
       canonicalUrl: 'https://present.tipspedia.kr/article/newlywed-spouse-birthday-gift-50k',
@@ -1230,6 +1245,7 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-026',
     slug: '70th-80th-birthday-parents-gift-100k',
+    relatedSlugs: ['70th-birthday-favor-guide', '70th-birthday-message-examples'],
     title: '부모님 칠순 팔순 생신선물 10만원대 자녀가 준비하는 효도 이벤트',
     subtitle: '숫자로 채워지는 나이만큼, 마음도 크게 전하고 싶을 때',
     excerpt: '칠순, 팔순처럼 숫자가 큰 생신에는 평소보다 조금 더 마음을 담은 선물을 준비하고 싶어집니다. 자녀들이 함께 준비하기 좋은 10만원대 효도 선물을 정리했습니다.',
@@ -1253,7 +1269,7 @@ const ARTICLE_DRAFTS: Article[] = [
     },
     tags: ['칠순선물', '팔순선물', '부모님생신선물', '효도선물10만원대', '홍삼선물'],
     seo: {
-      metaTitle: '[2026] 부모님 칠순 팔순 생신선물 10만원대 추천 | 선물저널',
+      metaTitle: '부모님 칠순 팔순 생신선물 10만원대 추천 | 선물저널',
       metaDescription: '칠순, 팔순처럼 특별한 부모님 생신에 준비하는 10만원대 효도 선물 추천. 자녀들이 함께 마음을 모으기 좋은 선물 고르는 기준.',
       targetKeywords: ['칠순선물 추천', '팔순잔치 선물 10만원 이상', '부모님 생신선물'],
       canonicalUrl: 'https://present.tipspedia.kr/article/70th-80th-birthday-parents-gift-100k',
@@ -1274,6 +1290,7 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-027',
     slug: 'new-semester-teacher-gift-under-30k',
+    relatedSlugs: ['middle-high-school-entrance-gift-guide', 'teachers-day-gratitude-tea-set-under-30k'],
     title: '새 학기 담임선생님 선물 3만원 이하 청탁금지법 안심 리스트',
     subtitle: '고마운 마음은 전하고 싶지만, 법적으로도 안전하게',
     excerpt: '새 학기 담임선생님께 감사 인사를 전하고 싶어도 청탁금지법 때문에 망설여지는 경우가 많습니다. 법적으로 문제되지 않는 선에서 정중하게 마음을 전하는 방법을 정리했습니다.',
@@ -1297,7 +1314,7 @@ const ARTICLE_DRAFTS: Article[] = [
     },
     tags: ['담임선생님선물', '새학기선물', '청탁금지법선물', '선생님감사선물', '3만원이하선물'],
     seo: {
-      metaTitle: '[2026] 새 학기 담임선생님 선물 3만원 이하 추천 | 선물저널',
+      metaTitle: '새 학기 담임선생님 선물 3만원 이하 추천 | 선물저널',
       metaDescription: '새 학기 담임선생님께 드리는 3만원 이하 감사 선물 추천과 청탁금지법 유의사항. 안심하고 마음을 전하는 방법을 정리했습니다.',
       targetKeywords: ['담임선생님 선물 3만원 이하', '새학기 선생님 선물', '선생님 선물 청탁금지법'],
       canonicalUrl: 'https://present.tipspedia.kr/article/new-semester-teacher-gift-under-30k',
@@ -1318,6 +1335,7 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-028',
     slug: 'kakao-gift-refund-cancel-guide',
+    relatedSlugs: ['gift-wrapping-card-message-etiquette-guide'],
     title: '카카오톡 선물하기 환불·취소 안 될 때 확인할 것과 사이즈 실패 방지 팁',
     subtitle: '보낸 선물이 취소가 안 될 때, 당황하지 말고 이 순서대로',
     excerpt: '카카오톡 선물하기로 보낸 선물이 환불이나 취소가 막혀 있어 당황했던 경험, 한 번쯤 있으실 겁니다. 상황별 대처 순서와 사이즈·옵션 실패를 줄이는 방법을 정리했습니다.',
@@ -1362,6 +1380,7 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-029',
     slug: 'home-fragrance-gift-guide-by-brand',
+    relatedSlugs: ['newlywed-housewarming-gifts-50k-100k'],
     title: '선물용 홈 프래그런스 고르는 법 캔들·룸스프레이 브랜드별 비교',
     subtitle: '향이라는 이유로 망설여진다면, 이 기준부터 확인하세요',
     excerpt: '향 제품은 선물로 실패할까 봐 망설이게 되지만, 기준만 알면 오히려 가장 오래 기억되는 선물이 됩니다. 캔들과 룸스프레이를 고를 때 확인할 점을 브랜드 예시와 함께 정리했습니다.',
@@ -1407,9 +1426,10 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-030',
     slug: 'gift-return-snack-guide',
+    relatedSlugs: ['gift-return-cracker-guide', 'dessert-favor-storage-guide', 'granola-favor-guide'],
     title: '답례품 간식, 행사 성격에 따라 뭐가 다를까',
     subtitle: '결혼식·돌잔치·회사 행사까지, 간식 답례품 고르는 기준을 상황별로 정리했습니다',
-    excerpt: '답례품 간식은 행사 성격에 따라 무게중심이 달라집니다. 결혼식은 격식, 돌잔치는 아이 친화성, 회사 행사는 실용성이 우선입니다.',
+    excerpt: '답례품 간식은 행사 성격에 따라 중요하게 봐야 할 점이 달라집니다. 결혼식은 격식, 돌잔치는 아이 친화성, 회사 행사는 실용성이 우선입니다.',
     coverImage: 'https://images.unsplash.com/photo-1771580824771-631850c7b609?auto=format&fit=crop&w=1200&q=80',
     publishedAt: '2026-09-12',
     readTimeMinutes: 4,
@@ -1453,6 +1473,7 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-031',
     slug: 'wedding-cookie-favor-bulk-guide',
+    relatedSlugs: ['wedding-favor-by-guest-count', 'gift-return-snack-guide', 'dessert-favor-storage-guide'],
     title: '수제쿠키 답례품, 대량 주문 전에 반드시 확인할 것',
     subtitle: '결혼식·돌잔치 대량 주문 시 놓치기 쉬운 포장·유통기한·알레르기 표시',
     excerpt: '수제쿠키 답례품은 소량 구매와 대량 주문의 확인 사항이 다릅니다. 발주 전 확인해야 할 체크리스트를 정리했습니다.',
@@ -1480,7 +1501,7 @@ const ARTICLE_DRAFTS: Article[] = [
     bodySections: [
       {
         id: 'sec-1',
-        title: '대량 주문은 발주 리드타임부터 확인',
+        title: '대량 주문은 발주 준비 기간부터 확인',
         content: '수제쿠키는 공장 생산이 아니라 소량 수작업으로 굽는 경우가 많아, 대량 주문 시 제작 기간이 예상보다 길어질 수 있습니다. 행사일 기준 최소 2~3주 전에는 발주해야 여유 있게 준비할 수 있습니다.',
       },
       {
@@ -1499,6 +1520,7 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-032',
     slug: 'dessert-favor-storage-guide',
+    relatedSlugs: ['gift-return-snack-guide', 'wedding-cookie-favor-bulk-guide'],
     title: '디저트 답례품, 유통기한과 보관 온도부터 확인하세요',
     subtitle: '마카롱·초콜릿 등 디저트 답례품의 보관 조건과 배포 타이밍',
     excerpt: '디저트 답례품은 온도에 민감한 경우가 많아, 행사 시기와 배포 방식에 따라 선택이 달라져야 합니다.',
@@ -1545,6 +1567,7 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-033',
     slug: 'gift-return-cracker-guide',
+    relatedSlugs: ['gift-return-snack-guide', 'granola-favor-guide'],
     title: '답례품 과자, 개별포장과 유통기한 확인법',
     subtitle: '대량 구매 시 실패하지 않는 과자류 답례품 선택 기준',
     excerpt: '과자류 답례품은 가격 부담이 적고 보관이 쉬워 널리 쓰이지만, 개별포장 여부에 따라 위생과 만족도가 크게 갈립니다.',
@@ -1586,6 +1609,7 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-034',
     slug: 'granola-favor-guide',
+    relatedSlugs: ['gift-return-snack-guide', 'gift-return-cracker-guide'],
     title: '그래놀라 답례품, 건강 답례품을 찾는다면',
     subtitle: '당 함량이 낮고 보관이 쉬운 그래놀라 답례품의 장단점',
     excerpt: '단 음식 위주의 답례품이 부담스럽다면, 그래놀라나 견과류 기반 답례품이 대안이 될 수 있습니다.',
@@ -1627,9 +1651,10 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-035',
     slug: 'wedding-favor-by-guest-count',
+    relatedSlugs: ['wedding-invitation-favor-guide', 'wedding-favor-budget-guide', 'wedding-cookie-favor-bulk-guide'],
     title: '웨딩답례품, 하객 수에 따라 준비 방식이 달라집니다',
-    subtitle: '소규모·대규모 결혼식별 답례품 수량 산정과 예산 배분 기준',
-    excerpt: '웨딩답례품은 하객 수 예측이 핵심입니다. 여유분 산정과 예산 배분 기준을 정리했습니다.',
+    subtitle: '소규모·대규모 결혼식별로 답례품 개수와 예산을 정하는 기준',
+    excerpt: '웨딩답례품은 하객 수를 미리 예상하는 것이 핵심입니다. 여유분을 얼마나 준비할지, 예산은 어떻게 나눌지 정리했습니다.',
     coverImage: 'https://images.unsplash.com/photo-1764380747789-f9a09e3c01f3?auto=format&fit=crop&w=1200&q=80',
     publishedAt: '2026-09-12',
     readTimeMinutes: 5,
@@ -1647,7 +1672,7 @@ const ARTICLE_DRAFTS: Article[] = [
     tags: ['웨딩답례품', '결혼답례품선물', '답례품전문'],
     seo: {
       metaTitle: '웨딩답례품, 하객 수에 따라 준비 방식이 달라집니다 | 선물저널',
-      metaDescription: '결혼식 하객 수별 웨딩답례품 수량 산정법, 예산 배분 기준, 남는 물량 처리 방법을 정리했습니다.',
+      metaDescription: '결혼식 하객 수에 맞춰 웨딩답례품 개수를 정하는 법, 예산을 나누는 기준, 남는 물량을 처리하는 방법을 정리했습니다.',
       targetKeywords: ['웨딩답례품', '결혼답례품선물'],
       canonicalUrl: 'https://present.tipspedia.kr/article/wedding-favor-by-guest-count',
     },
@@ -1660,7 +1685,7 @@ const ARTICLE_DRAFTS: Article[] = [
       {
         id: 'sec-2',
         title: '대규모 결혼식은 단가, 소규모는 구성에 집중',
-        content: '하객이 200명을 넘는 대규모 결혼식은 개당 단가를 낮추는 대신 개별포장·품질을 일정 수준으로 유지하는 것이 예산 관리에 유리합니다. 반대로 소규모 결혼식은 하객 한 명 한 명에게 더 정성스러운 구성을 준비할 여유가 있습니다.',
+        content: '하객이 200명을 넘는 대규모 결혼식은 개당 단가를 낮추는 대신 개별포장·품질을 일정 수준으로 유지하는 것이 예산 관리에 유리합니다. 반대로 소규모 결혼식은 하객 한 명 한 명에게 더 정성이 담긴 구성을 준비할 여유가 있습니다.',
       },
       {
         id: 'sec-3',
@@ -1673,6 +1698,7 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-036',
     slug: 'kindergarten-birthday-favor-allergy-guide',
+    relatedSlugs: ['elementary-kid-birthday-gift-guide', 'granola-favor-guide'],
     title: '유치원 생일답례품, 알레르기 표시부터 확인하세요',
     subtitle: '아이들에게 나눠주는 답례품, 성분 표시와 소분 포장이 핵심입니다',
     excerpt: '유치원·어린이집 생일답례품은 아이들이 직접 먹는 만큼 알레르기 유발 성분 확인이 가장 중요합니다.',
@@ -1719,9 +1745,10 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-037',
     slug: 'funeral-favor-etiquette-guide',
+    relatedSlugs: ['gift-return-basics-guide'],
     title: '조의답례품, 격식에 맞게 준비하는 방법',
     subtitle: '장례식 답례품의 색상·포장·문구에서 지켜야 할 예의',
-    excerpt: '조의답례품은 결혼식·생일 답례품과 달리 절제된 색상과 간결한 포장이 원칙입니다. 흔히 실수하는 부분을 정리했습니다.',
+    excerpt: '조의답례품은 결혼식·생일 답례품과 달리 차분한 색상과 간결한 포장이 원칙입니다. 흔히 실수하는 부분을 정리했습니다.',
     coverImage: 'https://images.unsplash.com/photo-1551001626-86e913f8baf7?auto=format&fit=crop&w=1200&q=80',
     publishedAt: '2026-09-12',
     readTimeMinutes: 4,
@@ -1747,7 +1774,7 @@ const ARTICLE_DRAFTS: Article[] = [
       {
         id: 'sec-1',
         title: '색상과 포장은 최대한 절제되게',
-        content: '조의답례품은 화려한 리본이나 밝은 색상 포장을 피하고, 흰색·무채색 계열의 절제된 포장을 사용하는 것이 일반적인 예의입니다. 결혼식·생일 답례품에 쓰이는 화려한 포장재를 그대로 쓰지 않도록 주의가 필요합니다.',
+        content: '조의답례품은 화려한 리본이나 밝은 색상 포장을 피하고, 흰색·무채색 계열의 차분한 포장을 사용하는 것이 일반적인 예의입니다. 결혼식·생일 답례품에 쓰이는 화려한 포장재를 그대로 쓰지 않도록 주의가 필요합니다.',
       },
       {
         id: 'sec-2',
@@ -1765,6 +1792,7 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-038',
     slug: '70th-birthday-favor-guide',
+    relatedSlugs: ['70th-birthday-message-examples', '70th-birthday-banner-text-guide', '70th-80th-birthday-parents-gift-100k'],
     title: '칠순잔치 답례품, 부모님 세대가 좋아하는 스타일은 따로 있습니다',
     subtitle: '20~30대 취향이 아닌, 참석하신 어르신들 기준으로 고르는 법',
     excerpt: '칠순잔치 답례품은 주최자가 아니라 참석하는 어르신들의 취향을 기준으로 골라야 만족도가 높습니다.',
@@ -1811,6 +1839,7 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-039',
     slug: 'wedding-invitation-favor-guide',
+    relatedSlugs: ['wedding-favor-by-guest-count', 'wedding-favor-budget-guide'],
     title: '청첩장 답례품, 웨딩답례품과 뭐가 다를까',
     subtitle: '결혼식 당일이 아니라 청첩장을 전달할 때 함께 준비하는 소소한 답례품',
     excerpt: '청첩장답례품은 결혼식 당일 하객에게 주는 웨딩답례품과 성격이 다릅니다. 시점과 대상, 예산 기준의 차이를 정리했습니다.',
@@ -1852,6 +1881,7 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-040',
     slug: 'farewell-cookie-favor-guide',
+    relatedSlugs: ['coworker-birthday-gift-50k', 'gift-return-snack-guide'],
     title: '퇴사답례품 쿠키, 회사 분위기에 맞게 고르는 법',
     subtitle: '동료들에게 마지막으로 전하는 인사, 부담 없이 준비하는 기준',
     excerpt: '퇴사답례품은 큰 부담 없이, 그러나 성의 있게 준비하는 것이 핵심입니다. 회사 분위기에 맞는 선택 기준을 정리했습니다.',
@@ -1893,6 +1923,7 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-041',
     slug: 'wedding-favor-budget-guide',
+    relatedSlugs: ['wedding-favor-by-guest-count', 'wedding-favor-online-shop-guide', 'gift-return-specialist-checklist'],
     title: '결혼답례품, 예산별로 실속있게 준비하는 법',
     subtitle: '1,000원대부터 5,000원대까지, 예산 구간별로 무엇이 달라지는지',
     excerpt: '결혼답례품 예산은 하객 수와 곱해지는 만큼 총액 부담이 커집니다. 구간별로 실속 있게 준비하는 기준을 정리했습니다.',
@@ -1921,12 +1952,12 @@ const ARTICLE_DRAFTS: Article[] = [
       {
         id: 'sec-1',
         title: '개당 단가보다 총액을 먼저 계산하세요',
-        content: '결혼답례품은 하객 수와 개당 단가를 곱한 총액이 예상보다 커지는 경우가 많습니다. 예산을 정할 때는 개당 가격이 아니라 예상 하객 수 기준 총 예산을 먼저 정하고, 그 안에서 개당 단가를 역산하는 순서가 실속 있습니다.',
+        content: '결혼답례품은 하객 수와 개당 단가를 곱한 총액이 예상보다 커지는 경우가 많습니다. 예산을 정할 때는 개당 가격이 아니라 예상 하객 수 기준 총 예산을 먼저 정하고, 그 안에서 개당 단가를 거꾸로 계산하는 순서가 실속 있습니다.',
       },
       {
         id: 'sec-2',
         title: '단가가 낮아도 포장으로 격을 높일 수 있다',
-        content: '내용물 단가가 낮은 답례품이라도 포장을 정갈하게 하면 전체적인 만족도가 크게 달라집니다. 예산이 제한적이라면 내용물보다 포장 품질에 예산을 조금 더 배분하는 것도 방법입니다.',
+        content: '내용물 단가가 낮은 답례품이라도 포장을 정갈하게 하면 전체적인 만족도가 크게 달라집니다. 예산이 넉넉하지 않다면 내용물보다 포장 품질에 돈을 조금 더 쓰는 것도 방법입니다.',
       },
       {
         id: 'sec-3',
@@ -1939,6 +1970,7 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-042',
     slug: 'wedding-favor-online-shop-guide',
+    relatedSlugs: ['wedding-favor-budget-guide', 'gift-return-specialist-checklist'],
     title: '결혼답례품 쇼핑몰, 온라인 주문 전 확인할 5가지',
     subtitle: '실물을 못 보고 주문하는 만큼, 후기와 샘플 확인이 필수입니다',
     excerpt: '온라인 답례품 쇼핑몰은 오프라인보다 선택지가 많지만, 실물 확인이 어려운 만큼 사전에 확인해야 할 것들이 있습니다.',
@@ -1977,7 +2009,7 @@ const ARTICLE_DRAFTS: Article[] = [
       {
         id: 'sec-3',
         title: '배송 기한과 행사일 여유를 계산하세요',
-        content: '결혼식 날짜에 맞춰 정확히 도착해야 하므로, 제작·배송 기간을 역산해 최소 며칠의 여유를 두고 주문해야 하는지 판매처에 명확히 확인해야 합니다.',
+        content: '결혼식 날짜에 맞춰 정확히 도착해야 하므로, 제작·배송 기간을 거꾸로 계산해서 최소 며칠 여유를 두고 주문해야 하는지 판매처에 명확히 확인해야 합니다.',
       },
     ],
     products: [],
@@ -1985,6 +2017,7 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-043',
     slug: 'gift-return-specialist-checklist',
+    relatedSlugs: ['gift-return-basics-guide', 'wedding-favor-online-shop-guide'],
     title: '답례품 전문 업체, 고르기 전 체크리스트',
     subtitle: '가격만 보고 정하면 후회하기 쉬운 답례품 업체 선택 기준',
     excerpt: '답례품 전문 업체는 검색만 해도 수십 곳이 나옵니다. 가격 비교 전에 먼저 확인해야 할 기준들을 정리했습니다.',
@@ -2012,7 +2045,7 @@ const ARTICLE_DRAFTS: Article[] = [
     bodySections: [
       {
         id: 'sec-1',
-        title: '최소 주문 수량(MOQ)부터 확인',
+        title: '최소 주문 수량부터 확인',
         content: '답례품 전문 업체는 대부분 최소 주문 수량이 정해져 있습니다. 예상 하객 수보다 최소 주문 수량이 많으면 여유분 명목으로 소화할 수 있는지, 아니면 다른 업체를 찾아야 하는지 미리 계산해야 합니다.',
       },
       {
@@ -2031,6 +2064,7 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-044',
     slug: 'gift-return-basics-guide',
+    relatedSlugs: ['gift-return-specialist-checklist', 'gift-return-box-packaging-guide'],
     title: '답례선물, 언제 무엇을 준비해야 할지 모르겠다면',
     subtitle: '답례품이 필요한 상황과 준비 순서를 처음부터 정리했습니다',
     excerpt: '답례품을 처음 준비한다면 무엇부터 시작해야 할지 막막할 수 있습니다. 상황별 준비 순서를 기초부터 정리했습니다.',
@@ -2077,6 +2111,7 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-045',
     slug: '70th-birthday-message-examples',
+    relatedSlugs: ['70th-birthday-favor-guide', '70th-birthday-banner-text-guide', '60th-birthday-message-examples'],
     title: '칠순 문구, 자녀가 쓰기 좋은 축하 메시지 예시',
     subtitle: '현수막·카드·답례품에 넣을 수 있는 상황별 문구 정리',
     excerpt: '칠순 문구는 너무 격식 차리거나 너무 가벼우면 어색할 수 있습니다. 상황별로 쓰기 좋은 예시를 정리했습니다.',
@@ -2123,6 +2158,7 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-046',
     slug: '60th-birthday-message-examples',
+    relatedSlugs: ['60th-birthday-banner-text-guide', '70th-birthday-message-examples'],
     title: '환갑 문구, 상황별로 다르게 써야 하는 이유',
     subtitle: '카드·현수막·초대장, 매체에 따라 문구 길이와 톤이 달라집니다',
     excerpt: '환갑 문구는 넣을 매체(카드, 현수막, 초대장)에 따라 길이와 톤을 다르게 준비하는 것이 자연스럽습니다.',
@@ -2156,7 +2192,7 @@ const ARTICLE_DRAFTS: Article[] = [
       {
         id: 'sec-2',
         title: '현수막은 멀리서도 읽히게 짧게',
-        content: '현수막 문구는 행사장 입구에서 멀리서도 눈에 들어와야 하므로 "OOO님 환갑을 축하합니다"처럼 핵심만 크고 짧게 넣는 것이 효과적입니다. 부가적인 설명은 최소화하는 것이 가독성을 높입니다.',
+        content: '현수막 문구는 행사장 입구에서 멀리서도 눈에 들어와야 하므로 "OOO님 환갑을 축하합니다"처럼 핵심만 크고 짧게 넣는 것이 효과적입니다. 부가적인 설명은 최대한 줄이는 것이 읽기 편합니다.',
       },
       {
         id: 'sec-3',
@@ -2169,9 +2205,10 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-047',
     slug: '70th-birthday-banner-text-guide',
+    relatedSlugs: ['70th-birthday-message-examples', '70th-birthday-favor-guide', '60th-birthday-banner-text-guide'],
     title: '칠순잔치 현수막 문구, 행사장에 걸기 좋은 표현',
     subtitle: '멀리서도 잘 읽히는 문구 길이와 배치 기준',
-    excerpt: '칠순잔치 현수막은 행사장 분위기를 좌우하는 요소입니다. 가독성 높은 문구 작성 기준을 정리했습니다.',
+    excerpt: '칠순잔치 현수막은 행사장 분위기를 좌우합니다. 멀리서도 잘 읽히는 문구를 쓰는 기준을 정리했습니다.',
     coverImage: 'https://images.unsplash.com/photo-1759442727146-55664527bcab?auto=format&fit=crop&w=1200&q=80',
     publishedAt: '2026-09-12',
     readTimeMinutes: 3,
@@ -2189,7 +2226,7 @@ const ARTICLE_DRAFTS: Article[] = [
     tags: ['칠순현수막문구', '칠순문구', '칠순잔치답례품'],
     seo: {
       metaTitle: '칠순잔치 현수막 문구, 행사장에 걸기 좋은 표현 | 선물저널',
-      metaDescription: '칠순잔치 현수막 문구 작성 시 글자 수, 배치, 가독성 기준을 정리했습니다.',
+      metaDescription: '칠순잔치 현수막 문구를 쓸 때 글자 수, 배치, 읽기 쉬운 정도를 어떻게 맞출지 정리했습니다.',
       targetKeywords: ['칠순현수막문구', '칠순문구'],
       canonicalUrl: 'https://present.tipspedia.kr/article/70th-birthday-banner-text-guide',
     },
@@ -2202,7 +2239,7 @@ const ARTICLE_DRAFTS: Article[] = [
       {
         id: 'sec-2',
         title: '글자 크기와 배치는 제작 업체와 상의',
-        content: '현수막 크기에 따라 적정 글자 수와 크기가 달라지므로, 제작을 맡기는 업체에 행사장 규모를 알려주고 가독성 좋은 배치를 상의하는 것이 좋습니다. 문구가 너무 길면 제작 과정에서 글자 크기가 줄어들어 가독성이 떨어질 수 있습니다.',
+        content: '현수막 크기에 따라 적정 글자 수와 크기가 달라지므로, 제작을 맡기는 업체에 행사장 규모를 알려주고 잘 읽히는 배치를 상의하는 것이 좋습니다. 문구가 너무 길면 제작 과정에서 글자 크기가 줄어들어 오히려 읽기 힘들어질 수 있습니다.',
       },
     ],
     products: [],
@@ -2210,6 +2247,7 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-048',
     slug: '60th-birthday-banner-text-guide',
+    relatedSlugs: ['60th-birthday-message-examples', '70th-birthday-banner-text-guide'],
     title: '환갑잔치 현수막 문구, 자녀·손주가 준비할 때',
     subtitle: '누가 준비하느냐에 따라 달라지는 문구 톤',
     excerpt: '환갑잔치 현수막은 준비하는 사람(자녀·손주·회사 등)에 따라 문구 톤을 다르게 잡는 것이 자연스럽습니다.',
@@ -2256,6 +2294,7 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-049',
     slug: 'gift-return-box-packaging-guide',
+    relatedSlugs: ['gift-return-basics-guide', 'gift-return-specialist-checklist'],
     title: '답례품 상자, 크기와 소재 고르는 기준',
     subtitle: '내용물에 맞는 상자 선택이 답례품 완성도를 좌우합니다',
     excerpt: '같은 내용물이라도 상자 크기와 소재에 따라 답례품의 인상이 크게 달라집니다. 선택 기준을 정리했습니다.',
@@ -2276,7 +2315,7 @@ const ARTICLE_DRAFTS: Article[] = [
     tags: ['답례품상자', '답례품포장', '답례품추천'],
     seo: {
       metaTitle: '답례품 상자, 크기와 소재 고르는 기준 | 선물저널',
-      metaDescription: '답례품 상자의 크기, 소재(종이·플라스틱), 밀봉 방식 선택 기준을 정리했습니다.',
+      metaDescription: '답례품 상자의 크기, 소재(종이·플라스틱), 포장을 막는 방식 선택 기준을 정리했습니다.',
       targetKeywords: ['답례품상자', '답례품포장'],
       canonicalUrl: 'https://present.tipspedia.kr/article/gift-return-box-packaging-guide',
     },
@@ -2293,7 +2332,7 @@ const ARTICLE_DRAFTS: Article[] = [
       },
       {
         id: 'sec-3',
-        title: '밀봉 방식도 확인하세요',
+        title: '포장을 막는 방식도 확인하세요',
         content: '테이프 밀봉보다 자체 잠금 구조(슬리브형, 리본 고정형)가 있는 상자는 개봉 흔적 없이 깔끔하게 전달할 수 있어 선호도가 높습니다. 대량 주문 시 밀봉 작업에 걸리는 시간도 함께 고려하는 것이 좋습니다.',
       },
     ],

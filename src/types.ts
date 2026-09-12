@@ -100,6 +100,8 @@ export interface Article {
   tags: string[];
   products: ProductItem[];
   bodySections: BodySection[];
+  relatedSlugs?: string[]; // 연관된 다른 글의 slug — 내부링크 강화용
+
   seo: {
     metaTitle: string;
     metaDescription: string;

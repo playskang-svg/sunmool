@@ -302,12 +302,30 @@ export default function App() {
     }
   };
 
-  // Related articles for the detail page
+  // Related articles for the detail page — 명시적 relatedSlugs 우선, 없으면 태그·카테고리 겹침으로 점수를 매겨 정렬한다.
   const relatedArticles = useMemo(() => {
     if (!selectedArticle) return [];
-    return articles
-      .filter((a) => a.id !== selectedArticle.id)
-      .slice(0, 3);
+    const others = articles.filter((a) => a.id !== selectedArticle.id);
+
+    if (selectedArticle.relatedSlugs?.length) {
+      const bySlug = new Map(others.map((a) => [a.slug, a]));
+      const explicit = selectedArticle.relatedSlugs
+        .map((slug) => bySlug.get(slug))
+        .filter((a): a is Article => Boolean(a));
+      if (explicit.length >= 3) return explicit.slice(0, 3);
+      const rest = others.filter((a) => !explicit.includes(a));
+      return [...explicit, ...rest.slice(0, 3 - explicit.length)];
+    }
+
+    const tagSet = new Set(selectedArticle.tags);
+    const scored = others.map((a) => {
+      let score = a.tags.filter((t) => tagSet.has(t)).length * 2;
+      if (a.categories.occasion && a.categories.occasion === selectedArticle.categories.occasion) score += 1;
+      if (a.categories.relationship && a.categories.relationship === selectedArticle.categories.relationship) score += 1;
+      return { article: a, score };
+    });
+    scored.sort((x, y) => y.score - x.score);
+    return scored.slice(0, 3).map((s) => s.article);
   }, [articles, selectedArticle]);
 
   // Active filter combination label for inline feed

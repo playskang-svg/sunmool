@@ -344,6 +344,23 @@ export const ArticleDetailView: React.FC<ArticleDetailViewProps> = ({
         ))}
       </div>
 
+      {/* FAQ */}
+      {article.faq && article.faq.length > 0 && (
+        <section className="mb-10">
+          <h3 className="text-lg md:text-xl font-bold text-stone-900 mb-4">
+            자주 묻는 질문
+          </h3>
+          <div className="space-y-3">
+            {article.faq.map((item, i) => (
+              <div key={i} className="rounded-xl border border-stone-200 bg-white p-4">
+                <p className="text-sm font-bold text-stone-900 mb-1.5">Q. {item.q}</p>
+                <p className="text-sm text-stone-700 leading-relaxed">A. {item.a}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
       {/* Related Articles Carousel / Grid */}
       {relatedArticles.length > 0 && (
         <section className="mt-12 pt-8 border-t border-stone-200">

@@ -56,6 +56,9 @@ function staticBody(article: Article): string {
   const related = relatedOf(article)
     .map((a) => `<li><a href="${articleHref(a.slug)}">${esc(a.title)}</a></li>`)
     .join('');
+  const faq = article.faq?.length
+    ? `<section><h2>자주 묻는 질문</h2>${article.faq.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('')}</section>`
+    : '';
   return `<article class="pr">
 <p><a href="/">선물저널</a></p>
 <h1>${esc(article.title)}</h1>
@@ -63,8 +66,23 @@ function staticBody(article: Article): string {
 <p>${esc(article.author.name)} · ${esc(article.publishedAt)}</p>
 ${paragraphs(article.excerpt)}
 ${sections}
+${faq}
 ${related ? `<nav aria-label="함께 보면 좋은 글"><h2>함께 보면 좋은 글</h2><ul>${related}</ul></nav>` : ''}
 </article>`;
+}
+
+function faqJsonLd(article: Article) {
+  if (!article.faq?.length) return '';
+  const json = JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: article.faq.map((f) => ({
+      '@type': 'Question',
+      name: f.q,
+      acceptedAnswer: { '@type': 'Answer', text: f.a },
+    })),
+  }).replace(/</g, '\\u003c');
+  return `\n<script type="application/ld+json">${json}</script>`;
 }
 
 // React가 그리기 전 잠깐 보이는 정적 본문이 날것으로 보이지 않게 최소한만 다듬는다.
@@ -98,7 +116,7 @@ function renderArticle(article: Article): string {
   html = replaceOnce(
     html,
     /<\/head>/,
-    `<meta property="og:image" content="${esc(article.coverImage)}" />\n<script type="application/ld+json">${jsonLd}</script>\n${PRERENDER_STYLE}\n</head>`,
+    `<meta property="og:image" content="${esc(article.coverImage)}" />\n<script type="application/ld+json">${jsonLd}</script>${faqJsonLd(article)}\n${PRERENDER_STYLE}\n</head>`,
     '</head>',
   );
   html = replaceOnce(html, /<div id="root"><\/div>/, `<div id="root">${staticBody(article)}</div>`, '#root');

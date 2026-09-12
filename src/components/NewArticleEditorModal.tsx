@@ -33,9 +33,8 @@ export const NewArticleEditorModal: React.FC<NewArticleEditorModalProps> = ({
     "isEditorPick": true,
     "postType": "curation",
     "author": {
-      "name": "선물저널 AI 에이전트",
-      "role": "자동화 큐레이터",
-      "avatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=200&q=80"
+      "name": "선물저널 편집팀",
+      "role": "자동화 큐레이터"
     },
     "categories": {
       "relationship": "연인",

@@ -87,14 +87,16 @@ export const ArticleDetailView: React.FC<ArticleDetailViewProps> = ({
       </div>
 
       {/* Top Affiliate Disclosure Notice (공정거래위원회 및 제휴 마케팅 수수료 발생 명시) */}
-      <div className="mb-6 flex items-start sm:items-center gap-2.5 rounded-xl border border-amber-200/90 bg-amber-50/80 px-4 py-3 text-xs text-amber-950 shadow-xs">
-        <span className="shrink-0 rounded-md bg-amber-900 px-2 py-0.5 text-[11px] font-bold text-amber-50">
-          제휴 고지
-        </span>
-        <p className="leading-relaxed">
-          {article.products.some(product => product.affiliateLinks.some(link => link.platform === '쿠팡')) ? AFFILIATE_DISCLOSURE : '제휴 링크를 통해 구매하면 일정액의 수수료를 받을 수 있습니다.'}
-        </p>
-      </div>
+      {article.products.length > 0 && (
+        <div className="mb-6 flex items-start sm:items-center gap-2.5 rounded-xl border border-amber-200/90 bg-amber-50/80 px-4 py-3 text-xs text-amber-950 shadow-xs">
+          <span className="shrink-0 rounded-md bg-amber-900 px-2 py-0.5 text-[11px] font-bold text-amber-50">
+            제휴 고지
+          </span>
+          <p className="leading-relaxed">
+            {article.products.some(product => product.affiliateLinks.some(link => link.platform === '쿠팡')) ? AFFILIATE_DISCLOSURE : '제휴 링크를 통해 구매하면 일정액의 수수료를 받을 수 있습니다.'}
+          </p>
+        </div>
+      )}
 
       {/* Breadcrumb Keyword Trail */}
       <nav className="mb-4 flex flex-wrap items-center gap-1.5 text-xs text-stone-600">
@@ -150,12 +152,9 @@ export const ArticleDetailView: React.FC<ArticleDetailViewProps> = ({
         {/* Metadata Strip */}
         <div className="mt-6 flex flex-wrap items-center justify-between gap-4 border-y border-stone-200/80 py-3.5 text-xs text-stone-600">
           <div className="flex items-center gap-3">
-            <img
-              src={article.author.avatar}
-              alt={article.author.name}
-              className="h-10 w-10 rounded-full object-cover border border-stone-200"
-              referrerPolicy="no-referrer"
-            />
+            <span className="flex items-center justify-center h-10 w-10 rounded-full bg-amber-100 text-amber-800 border border-stone-200">
+              <Sparkles className="h-5 w-5" />
+            </span>
             <div>
               <div className="flex items-center gap-2">
                 <span className="font-bold text-stone-900 text-sm">{article.author.name}</span>

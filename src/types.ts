@@ -89,7 +89,7 @@ export interface Article {
   author: {
     name: string;
     role: string;
-    avatar: string;
+    avatar?: string;
   };
   categories: {
     relationship?: RelationshipCategory;

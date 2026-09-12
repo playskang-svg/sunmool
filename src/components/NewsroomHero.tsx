@@ -90,12 +90,9 @@ export const NewsroomHero: React.FC<NewsroomHeroProps> = ({
 
           <div className="mt-6 pt-4 border-t border-stone-100 flex items-center justify-between">
             <div className="flex items-center gap-3">
-              <img
-                src={featuredArticle.author.avatar}
-                alt={featuredArticle.author.name}
-                className="h-8 w-8 rounded-full object-cover"
-                referrerPolicy="no-referrer"
-              />
+              <span className="flex items-center justify-center h-8 w-8 rounded-full bg-amber-100 text-amber-800">
+                <Sparkles className="h-4 w-4" />
+              </span>
               <div>
                 <p className="text-xs font-bold text-stone-800">{featuredArticle.author.name}</p>
                 <p className="text-[11px] text-stone-600">{featuredArticle.author.role}</p>

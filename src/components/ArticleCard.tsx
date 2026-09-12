@@ -137,13 +137,10 @@ export const ArticleCard: React.FC<ArticleCardProps> = ({ article, onSelect, var
         {/* Footer Meta */}
         <div className="mt-4 pt-3.5 border-t border-stone-100 flex items-center justify-between text-xs text-stone-600">
           <div className="flex items-center gap-2">
-            <img
-              src={article.author.avatar}
-              alt={article.author.name}
-              className="w-5 h-5 rounded-full object-cover"
-              referrerPolicy="no-referrer"
-            />
-            <span className="font-medium text-stone-700">{article.author.name.split(' ')[0]}</span>
+            <span className="flex items-center justify-center w-5 h-5 rounded-full bg-amber-100 text-amber-800">
+              <Sparkles className="h-3 w-3" />
+            </span>
+            <span className="font-medium text-stone-700">{article.author.name}</span>
           </div>
 
           <div className="flex items-center gap-3">

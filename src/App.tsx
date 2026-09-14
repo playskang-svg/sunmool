@@ -44,6 +44,7 @@ import { SeoInspectorModal } from './components/SeoInspectorModal';
 import { NewArticleEditorModal } from './components/NewArticleEditorModal';
 import { Footer } from './components/Footer';
 import { HomeSearchPanel } from './components/HomeSearchPanel';
+import { CategoryRecommendationsView } from './components/CategoryRecommendationsView';
 import { scoreArticle } from './utils/articleSearch';
 import { HOME_META, articleFromLocation, articlePath, setHeadMeta } from './utils/headMeta';
 
@@ -69,6 +70,7 @@ export default function App() {
   // /article/<slug>로 바로 들어오면 첫 화면부터 그 글을 보여준다 (검색엔진이 이 주소로 들어온다).
   const [selectedArticle, setSelectedArticle] = useState<Article | null>(() => articleFromLocation(INITIAL_ARTICLES));
   const [activeCombination, setActiveCombination] = useState<ActiveCombination | null>(null);
+  const [isCategoryRecOpen, setIsCategoryRecOpen] = useState(false);
 
   // Modals
   const [isGeneratorOpen, setIsGeneratorOpen] = useState(false);
@@ -193,11 +195,20 @@ export default function App() {
   const handleNavigateHome = () => {
     setSelectedArticle(null);
     setActiveCombination(null);
+    setIsCategoryRecOpen(false);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  const handleOpenCategoryRecommendations = () => {
+    setSelectedArticle(null);
+    setActiveCombination(null);
+    setIsCategoryRecOpen(true);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
   // 상세 페이지에서 넘어올 때는 홈 피드가 렌더된 뒤에야 필터바가 생기므로 한 틱 기다린다.
   const scrollToFeed = () => {
+    setIsCategoryRecOpen(false);
     setTimeout(() => {
       document.getElementById('category-filter-bar')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
     }, 60);
@@ -206,6 +217,7 @@ export default function App() {
   const handleSearchSubmit = (query: string) => {
     setSelectedArticle(null);
     setActiveCombination(null);
+    setIsCategoryRecOpen(false);
     setFilter({ ...INITIAL_FILTER, searchQuery: query });
     if (query) scrollToFeed();
   };
@@ -292,6 +304,7 @@ export default function App() {
   };
 
   const handleArticleClick = (art: Article) => {
+    setIsCategoryRecOpen(false);
     setSelectedArticle(art);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
@@ -385,6 +398,7 @@ export default function App() {
       <Header
         onNavigateHome={handleNavigateHome}
         onSelectCategory={handleSelectCategory}
+        onOpenCategoryRecommendations={handleOpenCategoryRecommendations}
         onOpenGenerator={() => setIsGeneratorOpen(true)}
         onOpenTravelGifts={handleOpenTravelGifts}
         onOpenDiscountDeals={handleOpenDiscountDeals}
@@ -417,8 +431,18 @@ export default function App() {
             onChangeBudget={handleChangeCombinationBudget}
             onOpenFinder={() => setIsGeneratorOpen(true)}
           />
+        ) : isCategoryRecOpen ? (
+          /* View 3: Dedicated Cross-Fleet Category Recommendations (공통 · 생활가전 · 건강식품) */
+          <CategoryRecommendationsView
+            articles={articles}
+            onSelectArticle={handleArticleClick}
+            onSelectCombinationCategory={(axis, value) => {
+              setIsCategoryRecOpen(false);
+              handleSelectCategory(axis, value);
+            }}
+          />
         ) : (
-          /* View 3: Newsroom Home & Discovery Magazine Feed */
+          /* View 4: Newsroom Home & Discovery Magazine Feed */
           <div>
             {/* 검색·글 수·최신 글 — 필터가 걸려도 항상 맨 위에 둔다 (입력 중에 사라지면 안 되므로) */}
             <HomeSearchPanel

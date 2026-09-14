@@ -21,6 +21,7 @@ import { RELATIONSHIP_OPTIONS, AGE_GROUP_OPTIONS, BUDGET_OPTIONS, OCCASION_OPTIO
 interface HeaderProps {
   onNavigateHome: () => void;
   onSelectCategory: (axis: 'relationship' | 'age' | 'budget' | 'occasion' | 'insight', value: string) => void;
+  onOpenCategoryRecommendations?: () => void;
   onOpenGenerator: () => void;
   onOpenTravelGifts?: () => void;
   onOpenDiscountDeals?: () => void;
@@ -31,6 +32,7 @@ interface HeaderProps {
 export const Header: React.FC<HeaderProps> = ({
   onNavigateHome,
   onSelectCategory,
+  onOpenCategoryRecommendations,
   onOpenGenerator,
   onOpenTravelGifts,
   onOpenDiscountDeals,
@@ -132,6 +134,18 @@ export const Header: React.FC<HeaderProps> = ({
             className="px-3.5 py-3 text-stone-900 hover:text-amber-900 hover:bg-stone-50 transition-colors cursor-pointer border-b-2 border-transparent hover:border-amber-900"
           >
             홈
+          </button>
+
+          {/* 카테고리별 추천 (크로스 함대 믹스) */}
+          <button
+            onClick={onOpenCategoryRecommendations}
+            className="flex items-center gap-1.5 px-3.5 py-3 text-stone-900 hover:text-amber-900 hover:bg-stone-50 transition-colors cursor-pointer font-bold border-b-2 border-transparent hover:border-amber-900"
+          >
+            <Layers className="h-4 w-4 text-amber-700" />
+            <span>카테고리별 추천</span>
+            <span className="rounded-full bg-amber-500/15 text-amber-900 border border-amber-500/30 px-1.5 py-0.2 text-[10px] font-black">
+              NEW
+            </span>
           </button>
 
           {/* 관계별 */}
@@ -295,6 +309,18 @@ export const Header: React.FC<HeaderProps> = ({
               className="block w-full text-left py-2 text-sm font-bold text-stone-900"
             >
               홈 (전체 피드)
+            </button>
+            <button
+              onClick={() => { onOpenCategoryRecommendations?.(); setMobileMenuOpen(false); }}
+              className="flex items-center justify-between w-full text-left py-2 text-sm font-bold text-amber-950 bg-amber-50/60 px-2 rounded-lg"
+            >
+              <div className="flex items-center gap-1.5">
+                <Layers className="h-4 w-4 text-amber-700" />
+                <span>카테고리별 추천 (가전·건강식품 믹스)</span>
+              </div>
+              <span className="rounded bg-amber-500 text-stone-950 text-[10px] px-1.5 py-0.2 font-black">
+                NEW
+              </span>
             </button>
             <button
               onClick={() => { onSelectCategory('relationship', '전체'); setMobileMenuOpen(false); }}

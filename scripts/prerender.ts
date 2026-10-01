@@ -88,6 +88,24 @@ function faqJsonLd(article: Article) {
 // React가 그리기 전 잠깐 보이는 정적 본문이 날것으로 보이지 않게 최소한만 다듬는다.
 const PRERENDER_STYLE = `<style>.pr{max-width:760px;margin:0 auto;padding:24px 16px;line-height:1.75;color:#292524;font-family:Pretendard,system-ui,sans-serif}.pr h1{font-size:1.75rem;line-height:1.3}.pr a{color:#78350f}</style>`;
 
+// index.html의 기본 OG 이미지 묶음(og:image ~ twitter:image). 글에 커버 이미지가 있으면 그 이미지로 바꾸고,
+// 없으면 기본 이미지(/og/sunmool-og.jpg)를 그대로 둔다.
+const DEFAULT_OG_IMAGE_BLOCK = /<meta property="og:image" content="[^"]*" \/>[\s\S]*?<meta name="twitter:image" content="[^"]*" \/>/;
+
+function articleOgImageTags(article: Article): string | null {
+  const image = article.coverImage?.trim();
+  if (!image) return null;
+  const src = esc(image);
+  return [
+    `<meta property="og:image" content="${src}" />`,
+    `<meta property="og:image:secure_url" content="${src}" />`,
+    `<meta property="og:image:alt" content="${esc(article.title)}" />`,
+    `<meta name="twitter:image" content="${src}" />`,
+  ]
+    .join('\n    ')
+    .replace(/\$/g, '$$$$');
+}
+
 function renderArticle(article: Article): string {
   const title = esc(article.seo.metaTitle);
   const description = esc(article.seo.metaDescription);
@@ -113,10 +131,12 @@ function renderArticle(article: Article): string {
   html = replaceOnce(html, /(<meta property="og:description" content=")[^"]*(")/, `$1${description}$2`, 'og:description');
   html = replaceOnce(html, /(<meta property="og:type" content=")[^"]*(")/, '$1article$2', 'og:type');
   html = replaceOnce(html, /(<meta property="og:url" content=")[^"]*(")/, `$1${url}$2`, 'og:url');
+  const ogImageTags = articleOgImageTags(article);
+  if (ogImageTags) html = replaceOnce(html, DEFAULT_OG_IMAGE_BLOCK, ogImageTags, 'og:image');
   html = replaceOnce(
     html,
     /<\/head>/,
-    `<meta property="og:image" content="${esc(article.coverImage)}" />\n<script type="application/ld+json">${jsonLd}</script>${faqJsonLd(article)}\n${PRERENDER_STYLE}\n</head>`,
+    `<script type="application/ld+json">${jsonLd}</script>${faqJsonLd(article)}\n${PRERENDER_STYLE}\n</head>`,
     '</head>',
   );
   html = replaceOnce(html, /<div id="root"><\/div>/, `<div id="root">${staticBody(article)}</div>`, '#root');

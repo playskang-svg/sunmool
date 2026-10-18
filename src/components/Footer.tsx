@@ -105,6 +105,10 @@ export const Footer: React.FC<FooterProps> = ({ onSelectCategory, onOpenSeoInspe
                   <ExternalLink className="h-3 w-3" />
                 </a>
               </li>
+              <li><a href="https://nutrifit.kr/" className="hover:text-amber-900 transition-colors">뉴트리핏 · 건강 선물 정보</a></li>
+              <li><a href="https://gajun.kr/" className="hover:text-amber-900 transition-colors">가전비교연구소 · 가전 선물</a></li>
+              <li><a href="https://pet.tipspedia.kr/" className="hover:text-amber-900 transition-colors">펫피디아 · 반려동물 선물</a></li>
+              <li><a href="https://notebook.tipspedia.kr/" className="hover:text-amber-900 transition-colors">노트북 추천 · 입학·취업 선물</a></li>
               <li>
                 <span className="text-stone-600">콘텐츠 제휴 문의</span>
               </li>

@@ -72,7 +72,7 @@ export interface BodySection {
     description: string;
   };
   productIndex?: number; // link to products array
-  links?: { slug: string; label: string }[]; // 본문 중간에 넣는 관련 글 링크
+  links?: { slug: string; label: string; href?: string }[]; // 본문 중간에 넣는 관련 글 링크
 }
 
 export interface Article {

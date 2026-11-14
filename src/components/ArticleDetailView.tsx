@@ -255,9 +255,10 @@ export const ArticleDetailView: React.FC<ArticleDetailViewProps> = ({
                 {sec.links.map((link) => (
                   <li key={link.slug}>
                     <a
-                      href={`/article/${link.slug}`}
+                      href={link.href ?? `/article/${link.slug}`}
+                      {...(link.href ? { target: '_blank', rel: 'noopener' } : {})}
                       onClick={(e) => {
-                        if (!isPlainClick(e)) return;
+                        if (link.href || !isPlainClick(e)) return;
                         e.preventDefault();
                         onSelectSlug(link.slug);
                       }}

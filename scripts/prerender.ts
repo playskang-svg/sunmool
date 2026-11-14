@@ -48,7 +48,7 @@ function staticBody(article: Article): string {
     .map((sec) => {
       const tip = sec.tipBox ? `<aside><strong>${esc(sec.tipBox.title)}</strong>${paragraphs(sec.tipBox.description)}</aside>` : '';
       const links = sec.links?.length
-        ? `<ul>${sec.links.map((l) => `<li><a href="${articleHref(l.slug)}">${esc(l.label)}</a></li>`).join('')}</ul>`
+        ? `<ul>${sec.links.map((l) => `<li><a href="${l.href ?? articleHref(l.slug)}">${esc(l.label)}</a></li>`).join('')}</ul>`
         : '';
       return `<section>${sec.title ? `<h2>${esc(sec.title)}</h2>` : ''}${paragraphs(sec.content)}${tip}${links}</section>`;
     })

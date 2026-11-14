@@ -3088,6 +3088,280 @@ const ARTICLE_DRAFTS: Article[] = [
       }
     ],
     products: [],
+  },
+  {
+    "id": "art-063",
+    "slug": "gift-by-situation-guide",
+    "title": "상황별 선물 고르는 법 총정리: 생일·명절·기념일·집들이 한눈에 보기",
+    "subtitle": "받는 사람과 때에 따라 기준이 달라지는 선물, 상황별로 먼저 볼 글을 묶었습니다",
+    "excerpt": "선물은 누구에게, 어떤 날에, 얼마를 쓰느냐에 따라 고르는 기준이 달라집니다. 연인·부모님·동료·선생님 등 상황별로 먼저 읽을 글과 예산 기준을 한 곳에 정리했습니다.",
+    "coverImage": "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=1200&q=80",
+    "publishedAt": "2026-11-14",
+    "readTimeMinutes": 6,
+    "viewCount": 0,
+    "isFeatured": false,
+    "isEditorPick": true,
+    "postType": "guide",
+    "author": {
+      "name": "선물저널 편집부",
+      "role": "선물 큐레이터"
+    },
+    "categories": {
+      "relationship": "전체",
+      "ageGroup": "전체",
+      "budget": "전체",
+      "occasion": "생일"
+    },
+    "tags": [
+      "상황별선물",
+      "선물추천",
+      "선물고르는법",
+      "생일선물",
+      "명절선물"
+    ],
+    "seo": {
+      "metaTitle": "상황별 선물 추천 총정리 | 생일·명절·기념일·집들이 | 선물저널",
+      "metaDescription": "생일, 명절, 기념일, 집들이까지 상황별 선물 고르는 기준과 예산을 한 번에 정리했습니다. 받는 사람별 상세 가이드로 바로 이동하세요.",
+      "targetKeywords": [
+        "상황별 선물",
+        "선물 추천",
+        "선물 고르는 법"
+      ],
+      "canonicalUrl": "https://present.tipspedia.kr/article/gift-by-situation-guide"
+    },
+    "bodySections": [
+      {
+        "id": "sec-1",
+        "title": "선물 고르기 전에 정할 세 가지",
+        "content": "첫째, 받는 사람과의 관계입니다. 연인·부모님·동료·선생님은 허용되는 가격대와 분위기가 서로 다릅니다. 둘째, 예산입니다. 상대가 부담을 느끼지 않는 선은 보통 관계가 가까울수록 넓고, 직장·학교처럼 공적인 관계일수록 좁습니다. 셋째, 때입니다. 생일은 개인 취향, 명절은 가족 모두가 나눌 수 있는 것, 기념일은 함께한 시간을 담은 것이 잘 맞습니다."
+      },
+      {
+        "id": "sec-2",
+        "title": "연인·배우자 선물",
+        "content": "취향이 분명한 상대일수록 평소 한 말을 기억해 두었다가 고르는 쪽이 실패가 적습니다. 기념일 선물은 값보다 함께한 시간이 드러나는지가 중요합니다. 아래 글에서 예산별 후보를 볼 수 있습니다.",
+        "links": [
+          {
+            "slug": "30s-boyfriend-birthday-gift-50k",
+            "label": "30대 남자 애인 생일선물, 10만원 이하로 고르기"
+          },
+          {
+            "slug": "couple-100days-gift-under-30k",
+            "label": "100일 기념 3만원 이하 선물"
+          },
+          {
+            "slug": "40s-spouse-wedding-anniversary-gift-100k",
+            "label": "결혼기념일 10만원대 선물"
+          },
+          {
+            "slug": "20s-couple-christmas-gift-over-100k",
+            "label": "연인 크리스마스 선물"
+          }
+        ]
+      },
+      {
+        "id": "sec-3",
+        "title": "부모님·어른께 드리는 선물",
+        "content": "어른께는 취향보다 쓰임과 건강을 먼저 봅니다. 명절 선물은 가족이 함께 나눌 수 있는 식품이 무난하고, 건강 관련 제품은 드시는 약과 겹치지 않는지 먼저 확인해야 합니다. 시댁·처가에는 호불호가 적은 품목이 안전합니다.",
+        "tipBox": {
+          "title": "건강 선물은 확인부터",
+          "description": "영양제를 선물하려면 지금 드시는 약과 성분이 겹치지 않는지 먼저 여쭤보세요. 선물하기 전 확인 순서는 아래 가이드에 정리돼 있습니다."
+        },
+        "links": [
+          {
+            "slug": "50s-parents-holiday-gift-over-100k",
+            "label": "50대 부모님 명절·환갑 선물"
+          },
+          {
+            "slug": "60s-parents-chuseok-gift-10man",
+            "label": "60대 부모님 추석 선물"
+          },
+          {
+            "slug": "chuseok-in-laws-gift-guide",
+            "label": "시댁 추석 선물 가이드"
+          },
+          {
+            "slug": "parents-supplement-gift-guide",
+            "label": "부모님 영양제 선물, 나이보다 먼저 볼 기준 (뉴트리핏)",
+            "href": "https://nutrifit.kr/health/parents-supplement-gift-guide"
+          }
+        ]
+      },
+      {
+        "id": "sec-4",
+        "title": "직장·학교 선물",
+        "content": "공적인 관계에서는 받는 사람이 답례를 고민하지 않을 정도가 좋습니다. 선생님께 드리는 선물은 청탁금지법 기준을 먼저 확인하고, 동료에게는 소모품이나 간식처럼 가벼운 것이 부담이 적습니다.",
+        "links": [
+          {
+            "slug": "coworker-birthday-gift-50k",
+            "label": "동료 생일선물 5만원 이하"
+          },
+          {
+            "slug": "20s-colleague-career-gift-under-30k",
+            "label": "입사·이직 축하 선물"
+          },
+          {
+            "slug": "office-secret-santa-gift-under-30k",
+            "label": "시크릿 산타 3만원 이하"
+          },
+          {
+            "slug": "teachers-day-gratitude-tea-set-under-30k",
+            "label": "스승의 날 감사 선물"
+          }
+        ]
+      },
+      {
+        "id": "sec-5",
+        "title": "집들이·가족 행사 선물",
+        "content": "집들이는 겹치기 쉬운 생필품보다 집에 오래 두고 쓰는 소품이 좋고, 아이가 있는 가족 행사에서는 나이에 맞는 선물이 우선입니다.",
+        "links": [
+          {
+            "slug": "newlywed-housewarming-gifts-50k-100k",
+            "label": "신혼부부 집들이 선물"
+          },
+          {
+            "slug": "elementary-kid-birthday-gift-guide",
+            "label": "초등학생 생일 선물"
+          },
+          {
+            "slug": "niece-nephew-christmas-gift-guide",
+            "label": "조카 크리스마스 선물"
+          }
+        ]
+      },
+      {
+        "id": "sec-6",
+        "title": "선물의 마무리는 한 줄의 말",
+        "content": "같은 선물도 건네는 말에 따라 받아들이는 느낌이 달라집니다. 카드 문구와 건네는 말은 관계 대화법 가이드에서 이어서 볼 수 있습니다.",
+        "links": [
+          {
+            "slug": "gift-conversation-etiquette-guide",
+            "label": "선물을 주고받을 때 쓰는 말과 마음 전하는 법"
+          },
+          {
+            "slug": "gift-wrapping-card-message-etiquette-guide",
+            "label": "선물 카드 문구와 포장 에티켓"
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "선물 예산은 어떻게 정하나요?",
+        "a": "관계가 가까울수록 높게, 직장·학교처럼 공적인 관계일수록 낮게 잡는 것이 일반적입니다. 받는 사람이 답례를 고민하지 않을 정도가 기준입니다."
+      },
+      {
+        "q": "명절 선물은 무엇이 무난한가요?",
+        "a": "가족 모두가 나눠 먹을 수 있는 과일·정육·한과 같은 식품이 호불호가 적습니다. 건강 관련 제품은 받는 분의 복용 약을 확인한 뒤 고르세요."
+      }
+    ],
+    "relatedSlugs": [
+      "gift-wrapping-card-message-etiquette-guide",
+      "50s-parents-holiday-gift-over-100k",
+      "coworker-birthday-gift-50k"
+    ],
+    "products": []
+  },
+  {
+    "id": "art-064",
+    "slug": "gift-conversation-etiquette-guide",
+    "title": "선물 줄 때·받을 때 쓰는 말: 관계별 대화법과 거절하는 법",
+    "subtitle": "선물의 느낌은 건네는 한마디에서 달라집니다",
+    "excerpt": "부모님, 연인, 직장 상사, 친구에게 선물을 건넬 때 어떤 말이 자연스러운지, 받기 부담스러운 선물은 어떻게 정중히 거절하는지 관계별로 정리했습니다.",
+    "coverImage": "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=1200&q=80",
+    "publishedAt": "2026-11-14",
+    "readTimeMinutes": 6,
+    "viewCount": 0,
+    "isFeatured": false,
+    "isEditorPick": true,
+    "postType": "guide",
+    "author": {
+      "name": "선물저널 편집부",
+      "role": "선물 큐레이터"
+    },
+    "categories": {
+      "relationship": "직장동료",
+      "ageGroup": "전체",
+      "budget": "전체",
+      "occasion": "일상·응원"
+    },
+    "tags": [
+      "선물대화법",
+      "선물멘트",
+      "선물거절",
+      "관계심리",
+      "선물에티켓"
+    ],
+    "seo": {
+      "metaTitle": "선물 줄 때 하는 말, 받을 때 답하는 말 | 관계별 대화법 | 선물저널",
+      "metaDescription": "선물을 건넬 때와 받을 때 쓰는 자연스러운 말, 부담스러운 선물을 정중하게 거절하는 법을 관계별로 정리했습니다.",
+      "targetKeywords": [
+        "선물 멘트",
+        "선물 줄 때 하는 말",
+        "선물 거절하는 법"
+      ],
+      "canonicalUrl": "https://present.tipspedia.kr/article/gift-conversation-etiquette-guide"
+    },
+    "bodySections": [
+      {
+        "id": "sec-1",
+        "title": "선물을 건넬 때: 값을 말하지 않는다",
+        "content": "선물을 건넬 때 가격이나 얼마나 고생해서 골랐는지를 길게 말하면 받는 사람이 부담을 느낍니다. \"이거 보고 생각났어요\", \"요즘 자주 쓰신다고 해서요\"처럼 상대를 떠올린 계기를 한 문장으로 말하면 충분합니다."
+      },
+      {
+        "id": "sec-2",
+        "title": "관계별로 달라지는 한마디",
+        "content": "• 부모님: \"필요하실 것 같아서 골랐어요. 쓰시다가 불편하면 말씀해 주세요.\"\n• 연인: \"지난번에 갖고 싶다고 했던 거 기억나서 샀어.\"\n• 직장 동료: \"작은 거지만 같이 드세요. 늘 고마웠어요.\"\n• 친구: \"생일 축하해. 취향 틀리면 교환해도 돼.\"\n• 선생님: \"한 해 동안 감사했습니다. 마음만 전합니다.\"",
+        "tipBox": {
+          "title": "교환 가능하다고 말해 주세요",
+          "description": "취향을 확신하기 어려운 상대에게는 교환이 가능하다고 미리 알리면 받는 쪽이 편합니다."
+        }
+      },
+      {
+        "id": "sec-3",
+        "title": "선물을 받을 때: 먼저 기쁨, 그다음 고마움",
+        "content": "받자마자 가격을 묻거나 이미 가진 물건이라고 말하는 것은 피합니다. \"생각해 줘서 고마워요\"처럼 마음에 먼저 답하고, 쓰게 되면 사용한 뒤 한마디 전하면 주는 사람이 가장 기뻐합니다."
+      },
+      {
+        "id": "sec-4",
+        "title": "부담스러운 선물을 정중히 거절하는 법",
+        "content": "값이 지나치게 비싸거나 청탁금지법 등 규정상 받을 수 없는 선물은 마음에 먼저 감사하고 이유를 짧게 밝힙니다. 예: \"마음은 정말 감사해요. 다만 규정상 받기 어려워서 마음만 받을게요.\" 이유를 길게 설명하거나 상대의 의도를 의심하는 표현은 관계를 어색하게 만듭니다."
+      },
+      {
+        "id": "sec-5",
+        "title": "어떤 선물을 고를지 고민된다면",
+        "content": "말을 정했다면 상황에 맞는 선물을 고를 차례입니다. 상황별 선물 총정리와 카드 문구 가이드가 도움이 됩니다.",
+        "links": [
+          {
+            "slug": "gift-by-situation-guide",
+            "label": "상황별 선물 고르는 법 총정리"
+          },
+          {
+            "slug": "gift-wrapping-card-message-etiquette-guide",
+            "label": "선물 카드 문구 20선"
+          },
+          {
+            "slug": "coworker-birthday-gift-50k",
+            "label": "동료 생일선물 5만원 이하"
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "선물을 받았는데 마음에 들지 않을 때는?",
+        "a": "먼저 마음에 감사를 전하세요. 교환이 가능한 선물이라면 나중에 조용히 바꾸는 것이 주는 사람에게도 실례가 되지 않습니다."
+      },
+      {
+        "q": "직장 상사에게 선물을 줘도 되나요?",
+        "a": "회사 규정과 청탁금지법 적용 여부를 먼저 확인하세요. 허용되는 범위라면 간식처럼 가벼운 것이 부담이 적습니다."
+      }
+    ],
+    "relatedSlugs": [
+      "gift-by-situation-guide",
+      "gift-wrapping-card-message-etiquette-guide",
+      "coworker-birthday-gift-50k"
+    ],
+    "products": []
   }
 ];
 

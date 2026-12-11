@@ -4,4 +4,20 @@ Allow: /
 User-agent: Yeti
 Allow: /
 
+# AI 검색·답변 엔진도 글을 읽고 출처로 인용할 수 있게 허용한다.
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
 Sitemap: https://present.tipspedia.kr/sitemap.xml

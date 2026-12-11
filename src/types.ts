@@ -83,6 +83,7 @@ export interface Article {
   excerpt: string;
   coverImage: string;
   publishedAt: string;
+  updatedAt?: string; // 내용을 크게 고쳤을 때 'YYYY-MM-DD'. 비워 두면 빌드가 git 수정 기록으로 계산한다.
   readTimeMinutes: number;
   viewCount: number;
   isFeatured?: boolean;

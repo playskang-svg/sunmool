@@ -20,6 +20,8 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # prerender가 git blame으로 글별 수정일(dateModified·sitemap lastmod)을 계산한다
       - uses: actions/setup-node@v4
         with:
           node-version: 22

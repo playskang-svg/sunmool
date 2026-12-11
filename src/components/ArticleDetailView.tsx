@@ -99,13 +99,13 @@ export const ArticleDetailView: React.FC<ArticleDetailViewProps> = ({
       </div>
 
       {/* Top Affiliate Disclosure Notice (공정거래위원회 및 제휴 마케팅 수수료 발생 명시) */}
-      {article.products.length > 0 && (
+      {(article.products.length > 0 || article.bodySections.some(s => s.links?.some(l => l.href?.includes('link.coupang.com')))) && (
         <div className="mb-6 flex items-start sm:items-center gap-2.5 rounded-xl border border-amber-200/90 bg-amber-50/80 px-4 py-3 text-xs text-amber-950 shadow-xs">
           <span className="shrink-0 rounded-md bg-amber-900 px-2 py-0.5 text-[11px] font-bold text-amber-50">
             제휴 고지
           </span>
           <p className="leading-relaxed">
-            {article.products.some(product => product.affiliateLinks.some(link => link.platform === '쿠팡')) ? AFFILIATE_DISCLOSURE : '제휴 링크를 통해 구매하면 일정액의 수수료를 받을 수 있습니다.'}
+            {(article.products.some(product => product.affiliateLinks.some(link => link.platform === '쿠팡')) || article.bodySections.some(s => s.links?.some(l => l.href?.includes('link.coupang.com')))) ? AFFILIATE_DISCLOSURE : '제휴 링크를 통해 구매하면 일정액의 수수료를 받을 수 있습니다.'}
           </p>
         </div>
       )}
@@ -256,7 +256,7 @@ export const ArticleDetailView: React.FC<ArticleDetailViewProps> = ({
                   <li key={link.slug}>
                     <a
                       href={link.href ?? `/article/${link.slug}`}
-                      {...(link.href ? { target: '_blank', rel: 'noopener' } : {})}
+                      {...(link.href ? { target: '_blank', rel: link.href.includes('link.coupang.com') ? 'noopener noreferrer sponsored nofollow' : 'noopener' } : {})}
                       onClick={(e) => {
                         if (link.href || !isPlainClick(e)) return;
                         e.preventDefault();

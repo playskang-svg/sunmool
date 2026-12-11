@@ -567,9 +567,12 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-010',
     slug: '60s-parents-chuseok-gift-10man',
-    relatedSlugs: ['chuseok-gift-search-ranking', 'chuseok-gift-delivery-deadline-guide', 'colleague-boss-chuseok-gift-50k'],
-    title: "60대 부모님 선물 10만원대, 용돈 대신 드리는 건강 효도 선물 고르는 기준",
-    subtitle: "봉투 하나보다 매일 손이 가는 선물, 유형별로 골라 보세요",
+    relatedSlugs: ['chuseok-gift-search-ranking', 'chuseok-gift-delivery-deadline-guide', 'colleague-boss-chuseok-gift-50k'],
+
+    title: "60대 부모님 선물 10만원대, 용돈 대신 드리는 건강 효도 선물 고르는 기준",
+
+    subtitle: "봉투 하나보다 매일 손이 가는 선물, 유형별로 골라 보세요",
+
     excerpt: "60대 부모님 선물 10만원대는 매일 쓰거나 챙겨 드시기 편한 것을 고르면 실패가 적습니다. 추천 유형 5가지와 피할 것, 준비 순서를 정리했습니다.",
     coverImage: 'https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=1200&q=80',
     publishedAt: '2026-09-12',
@@ -588,7 +591,8 @@ const ARTICLE_DRAFTS: Article[] = [
       ageGroup: '60대 이상',
       budget: '10만원대',
       occasion: '명절',
-    },
+    },
+
     tags: ["부모님선물", "60대부모님선물", "60대여성선물", "10만원대선물", "명절용돈대신선물", "홍삼선물세트", "효도선물"],
     seo: {
       metaTitle: "60대 부모님 선물 10만원대 추천, 어머니·아버지 건강 효도 선물 | 선물저널",
@@ -693,9 +697,12 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-013',
     slug: 'post-suneung-child-gift',
-    relatedSlugs: ['middle-high-school-entrance-gift-guide', 'high-school-graduation-friend-gift-50k'],
-    title: "대학 합격 축하 선물 추천, 수능 끝난 자녀 컨디션 회복 선물 고르는 기준",
-    subtitle: "수능 직후에는 몸부터, 합격 소식 뒤에는 새 생활에 쓸 것으로",
+    relatedSlugs: ['middle-high-school-entrance-gift-guide', 'high-school-graduation-friend-gift-50k'],
+
+    title: "대학 합격 축하 선물 추천, 수능 끝난 자녀 컨디션 회복 선물 고르는 기준",
+
+    subtitle: "수능 직후에는 몸부터, 합격 소식 뒤에는 새 생활에 쓸 것으로",
+
     excerpt: "선물은 시점에 따라 달라집니다. 수능 직후에는 회복용, 합격 소식 뒤에는 새 생활용으로 나눠 고르면 겹치지 않고 부담도 적습니다.",
     coverImage: 'https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=1200&q=80',
     publishedAt: '2026-09-12',
@@ -714,7 +721,8 @@ const ARTICLE_DRAFTS: Article[] = [
       ageGroup: '10대',
       budget: '전체',
       occasion: '입학·졸업',
-    },
+    },
+
     tags: ["수능선물", "고3자녀선물", "수능끝난후선물", "대학합격축하선물", "수험생체력보충", "대학합격선물남자", "대입축하선물", "대학합격축하", "직장동료수능선물", "고3남자수능선물"],
     seo: {
       metaTitle: "대학 합격 축하 선물 추천, 수능 끝난 자녀 체력 회복 선물 | 선물저널",
@@ -729,9 +737,12 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-014',
     slug: 'office-secret-santa-gift-under-30k',
-    relatedSlugs: ['20s-couple-christmas-gift-over-100k', 'niece-nephew-christmas-gift-guide'],
-    title: "회사 시크릿산타 마니또 선물 3만원 이하 센스 있는 추천",
-    subtitle: "누가 걸릴지 모르는 긴장감, 선물만큼은 실패 없이",
+    relatedSlugs: ['20s-couple-christmas-gift-over-100k', 'niece-nephew-christmas-gift-guide'],
+
+    title: "회사 시크릿산타 마니또 선물 3만원 이하 센스 있는 추천",
+
+    subtitle: "누가 걸릴지 모르는 긴장감, 선물만큼은 실패 없이",
+
     excerpt: "시크릿산타는 누구에게 걸려도 무난한 선물이 정답입니다. 3만원 이하로 준비할 추천 유형 5가지와 피할 선물, 카드 문구 예시를 먼저 보여 드립니다.",
     coverImage: 'https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=1200&q=80',
     publishedAt: '2026-09-12',
@@ -750,7 +761,8 @@ const ARTICLE_DRAFTS: Article[] = [
       ageGroup: '20대',
       budget: '3만원 이하',
       occasion: '크리스마스',
-    },
+    },
+
     tags: ["시크릿산타선물", "회사마니또선물", "크리스마스선물3만원", "오피스크리스마스", "연말선물", "시크릿산타", "마니또선물3만원", "마니또선물추천"],
     seo: {
       metaTitle: "시크릿산타 선물 3만원 이하 추천, 회사 마니또 누구에게 걸려도 무난한 것 | 선물저널",
@@ -765,9 +777,12 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-015',
     slug: '20s-couple-christmas-gift-over-100k',
-    relatedSlugs: ['50s-couple-christmas-gift-over-100k', 'office-secret-santa-gift-under-30k'],
-    title: "20대 커플 크리스마스 선물 10만원 이상, 함께 쓰는 선물 고르는 기준",
-    subtitle: "예산을 조금 더 쓰는 날, 같이 쓰는 선물이 오래 남습니다",
+    relatedSlugs: ['50s-couple-christmas-gift-over-100k', 'office-secret-santa-gift-under-30k'],
+
+    title: "20대 커플 크리스마스 선물 10만원 이상, 함께 쓰는 선물 고르는 기준",
+
+    subtitle: "예산을 조금 더 쓰는 날, 같이 쓰는 선물이 오래 남습니다",
+
     excerpt: "20대 커플 크리스마스 선물 10만원 이상은 한 사람만 쓰는 것보다 함께 쓰는 선물이 만족도가 높습니다. 추천 유형 5가지와 피할 것, 준비 시점을 정리했습니다.",
     coverImage: 'https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=1200&q=80',
     publishedAt: '2026-09-12',
@@ -786,7 +801,8 @@ const ARTICLE_DRAFTS: Article[] = [
       ageGroup: '20대',
       budget: '10만원 이상',
       occasion: '크리스마스',
-    },
+    },
+
     tags: ["크리스마스커플선물", "20대연인크리스마스", "크리스마스선물10만원대", "커플기념일선물", "남자친구크리스마스선물", "여자친구크리스마스선물"],
     seo: {
       metaTitle: "20대 커플 크리스마스 선물 10만원 이상 추천, 함께 쓰는 선물 기준 | 선물저널",
@@ -842,9 +858,12 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-017',
     slug: 'niece-nephew-christmas-gift-guide',
-    relatedSlugs: ['office-secret-santa-gift-under-30k', 'elementary-kid-birthday-gift-guide'],
-    title: "조카 크리스마스 선물 나이별 추천, 돌 전후부터 초등학생까지 3만원대 고르는 기준",
-    subtitle: "1~2세, 3~6세, 7~9세, 10~12세로 나눠 유형부터 정합니다",
+    relatedSlugs: ['office-secret-santa-gift-under-30k', 'elementary-kid-birthday-gift-guide'],
+
+    title: "조카 크리스마스 선물 나이별 추천, 돌 전후부터 초등학생까지 3만원대 고르는 기준",
+
+    subtitle: "1~2세, 3~6세, 7~9세, 10~12세로 나눠 유형부터 정합니다",
+
     excerpt: "조카 선물은 나이 구간으로 나누면 쉽게 정해집니다. 구간마다 추천 유형 3가지와 가격 가이드, 영유아 안전 확인 사항을 먼저 보여 드립니다.",
     coverImage: 'https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=1200&q=80',
     publishedAt: '2026-09-12',
@@ -863,7 +882,8 @@ const ARTICLE_DRAFTS: Article[] = [
       ageGroup: '10대',
       budget: '3만원 이하',
       occasion: '크리스마스',
-    },
+    },
+
     tags: ["조카크리스마스선물", "유치원생선물", "초등학생크리스마스선물", "조카선물고르는법", "어린이크리스마스선물", "초딩크리스마스선물", "1살조카선물", "두돌아기선물3만원", "크리스마스선물나이별"],
     seo: {
       metaTitle: "조카 크리스마스 선물 나이별 추천 3만원대, 돌 전후·유치원·초등학생 | 선물저널",
@@ -1041,9 +1061,12 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-022',
     slug: 'high-school-graduation-friend-gift-50k',
-    relatedSlugs: ['post-suneung-child-gift', 'friend-promotion-independence-gift-50k'],
-    title: "고등학교 졸업선물 5만원대 추천, 친구·후배에게 주기 좋은 선물 고르는 기준",
-    subtitle: "흩어지기 전에 남기는 선물, 쓰임새 있는 것으로 골라 보세요",
+    relatedSlugs: ['post-suneung-child-gift', 'friend-promotion-independence-gift-50k'],
+
+    title: "고등학교 졸업선물 5만원대 추천, 친구·후배에게 주기 좋은 선물 고르는 기준",
+
+    subtitle: "흩어지기 전에 남기는 선물, 쓰임새 있는 것으로 골라 보세요",
+
     excerpt: "고등학교 졸업선물 5만원대는 새 생활에서 바로 쓸 수 있는 실용품이 실패가 적습니다. 친구·후배 상황별 추천 유형 5가지와 피할 것을 정리했습니다.",
     coverImage: 'https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=1200&q=80',
     publishedAt: '2026-09-12',
@@ -1062,7 +1085,8 @@ const ARTICLE_DRAFTS: Article[] = [
       ageGroup: '10대',
       budget: '5만원대',
       occasion: '입학·졸업',
-    },
+    },
+
     tags: ["고등학교졸업선물", "친구졸업선물", "고3졸업선물", "5만원대선물", "5만원대졸업선물", "졸업축하선물", "기숙사인테리어선물"],
     seo: {
       metaTitle: "고등학교 졸업선물 5만원대 추천, 친구·후배 상황별 고르는 기준 | 선물저널",
@@ -1077,9 +1101,12 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-023',
     slug: 'friend-promotion-independence-gift-50k',
-    relatedSlugs: ['high-school-graduation-friend-gift-50k', 'coworker-birthday-gift-50k'],
-    title: "친구 이직·승진 축하 선물 5만원대, 독립 선물까지 부담 없이 고르기",
-    subtitle: "상황을 사무 공간용, 새 집용, 마음 전하는 소품으로 나눠 고릅니다",
+    relatedSlugs: ['high-school-graduation-friend-gift-50k', 'coworker-birthday-gift-50k'],
+
+    title: "친구 이직·승진 축하 선물 5만원대, 독립 선물까지 부담 없이 고르기",
+
+    subtitle: "상황을 사무 공간용, 새 집용, 마음 전하는 소품으로 나눠 고릅니다",
+
     excerpt: "이직·승진 선물은 사무 공간용으로, 독립 선물은 새 집용으로 나눠 고르면 쉽습니다. 5만원 안에서 구성하는 법과 카드 문구를 함께 담았습니다.",
     coverImage: 'https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=1200&q=80',
     publishedAt: '2026-09-12',
@@ -1098,7 +1125,8 @@ const ARTICLE_DRAFTS: Article[] = [
       ageGroup: '30대',
       budget: '5만원대',
       occasion: '승진·이직',
-    },
+    },
+
     tags: ["친구승진축하선물", "독립축하선물", "5만원대선물", "이직축하선물", "룸스프레이선물", "이직축하선물추천", "남자친구승진선물", "남자친구이직선물"],
     seo: {
       metaTitle: "이직·승진 축하 선물 5만원대 추천, 친구·남자친구 부담 없는 선택 | 선물저널",
@@ -1285,9 +1313,12 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-028',
     slug: 'kakao-gift-refund-cancel-guide',
-    relatedSlugs: ['gift-wrapping-card-message-etiquette-guide'],
-    title: "카카오톡 선물하기 환불·취소 안 될 때 확인할 것과 사이즈 실패 방지 팁",
-    subtitle: "보낸 선물이 취소가 안 될 때, 주문 상태부터 확인하세요",
+    relatedSlugs: ['gift-wrapping-card-message-etiquette-guide'],
+
+    title: "카카오톡 선물하기 환불·취소 안 될 때 확인할 것과 사이즈 실패 방지 팁",
+
+    subtitle: "보낸 선물이 취소가 안 될 때, 주문 상태부터 확인하세요",
+
     excerpt: "취소 가능 여부는 주문 상태가 정합니다. 결제 완료·배송 요청이면 취소할 수 있고 배송 중이면 불가합니다. 받은 선물의 교환 방법도 함께 담았습니다.",
     coverImage: 'https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=1200&q=80',
     publishedAt: '2026-09-12',
@@ -1306,7 +1337,8 @@ const ARTICLE_DRAFTS: Article[] = [
       ageGroup: '전체',
       budget: '전체',
       occasion: '일상·응원',
-    },
+    },
+
     tags: ["카카오톡선물하기", "선물하기환불", "선물하기취소", "선물받은거교환", "교환권환불", "선물하기유효기간연장"],
     seo: {
       metaTitle: "카카오톡 선물하기 환불·취소 안 될 때 해결 순서, 받은 선물 교환까지 | 선물저널",
@@ -1734,9 +1766,12 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-038',
     slug: '70th-birthday-favor-guide',
-    relatedSlugs: ['70th-birthday-message-examples', '70th-birthday-banner-text-guide', '70th-80th-birthday-parents-gift-100k'],
-    title: "칠순 답례품 추천 기준, 참석하신 어르신들이 실제로 좋아하는 품목",
-    subtitle: "주최자 취향이 아니라, 받으시는 어르신 기준으로 고르는 법",
+    relatedSlugs: ['70th-birthday-message-examples', '70th-birthday-banner-text-guide', '70th-80th-birthday-parents-gift-100k'],
+
+    title: "칠순 답례품 추천 기준, 참석하신 어르신들이 실제로 좋아하는 품목",
+
+    subtitle: "주최자 취향이 아니라, 받으시는 어르신 기준으로 고르는 법",
+
     excerpt: "칠순 답례선물은 주인공이 아니라 참석하시는 어르신 취향 기준으로 고르면 실패가 적습니다. 추천 유형 5가지와 피할 것, 준비 순서를 정리했습니다.",
     coverImage: 'https://images.unsplash.com/photo-1759442727146-55664527bcab?auto=format&fit=crop&w=1200&q=80',
     publishedAt: '2026-09-12',
@@ -1751,7 +1786,8 @@ const ARTICLE_DRAFTS: Article[] = [
     },
     categories: {
       occasion: '답례품',
-    },
+    },
+
     tags: ["칠순잔치답례품", "고희답례품", "답례품추천", "칠순답례선물", "칠순답례품추천"],
     seo: {
       metaTitle: "칠순잔치 답례품 추천 기준, 어르신 세대가 좋아하는 실용 품목과 피할 것 | 선물저널",
@@ -2516,9 +2552,12 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-053',
     slug: 'daycare-chuseok-gift-guide',
-    relatedSlugs: ['kindergarten-birthday-favor-allergy-guide', 'new-semester-teacher-gift-under-30k', 'chuseok-gift-search-ranking'],
-    title: "어린이집 선생님 선물, 얼마가 적당하고 언제 드려야 할까요 (원 규정 확인부터)",
-    subtitle: "명절뿐 아니라 연말·종업식에도 같은 순서로 확인하면 됩니다",
+    relatedSlugs: ['kindergarten-birthday-favor-allergy-guide', 'new-semester-teacher-gift-under-30k', 'chuseok-gift-search-ranking'],
+
+    title: "어린이집 선생님 선물, 얼마가 적당하고 언제 드려야 할까요 (원 규정 확인부터)",
+
+    subtitle: "명절뿐 아니라 연말·종업식에도 같은 순서로 확인하면 됩니다",
+
     excerpt: "어린이집 선생님 선물은 원 규정 확인이 가장 먼저이고, 가능하다면 부담 없는 실용품을 여유 있게 전달하면 됩니다. 확인 순서와 금액·시점 기준을 정리했습니다.",
     coverImage: 'https://images.unsplash.com/photo-1620398722262-969d8f2bc875?auto=format&fit=crop&w=1200&q=80',
     publishedAt: '2026-09-13',
@@ -2533,7 +2572,8 @@ const ARTICLE_DRAFTS: Article[] = [
     },
     categories: {
       occasion: '명절',
-    },
+    },
+
     tags: ["어린이집명절선물", "어린이집선생님선물", "어린이집선물금액", "어린이집종업식선물", "어린이집연말선물"],
     seo: {
       metaTitle: "어린이집 선생님 선물 금액·시점 기준, 원 규정 확인 순서 | 선물저널",
@@ -2541,7 +2581,8 @@ const ARTICLE_DRAFTS: Article[] = [
       targetKeywords: ["어린이집명절선물", "어린이집 선생님 선물", "어린이집 선물 금액", "어린이집 종업식 선물", "어린이집 연말 선물"],
       canonicalUrl: 'https://present.tipspedia.kr/article/daycare-chuseok-gift-guide',
     },
-    bodySections: [{"id": "sec-1", "title": "가장 먼저 원 규정을 확인하세요", "content": "결론부터 말씀드리면, 선물을 준비하기 전에 원 안내문이나 가정통신문으로 선물 수령 규정을 확인하는 것이 순서입니다. 국공립 어린이집은 청탁금지법 등 관련 규정 때문에 선물이 제한될 수 있고, 사립도 원 자체 방침으로 사양하는 경우가 있습니다.\n규정을 모르겠다면 원에 직접 문의하거나, 선물 대신 아이 편으로 짧은 감사 카드만 전달하는 방법도 있습니다. 선생님을 곤란하게 하지 않는 것이 가장 중요합니다.\n명절뿐 아니라 연말이나 종업식 때도 같은 순서로 확인하면 됩니다.", "tipBox": {"title": "확인 한 줄이 가장 안전합니다", "description": "\"선물을 가져와도 되는지 궁금합니다\"라고 간단히 문의하면 됩니다. 원마다 기준이 다르니 이웃 학부모 이야기만 믿지 마세요."}}, {"id": "sec-2", "title": "선물이 가능하다면 이런 선물이 무난합니다", "content": "부담 없는 실용품이 받아들여지는 편입니다.\n핸드크림이나 립밤: 소포장이라 여러 선생님께 나눠 드리기 쉽습니다.\n티백·차 세트: 쉬는 시간에 드실 수 있습니다.\n간단한 다과: 원 전체가 나눠 먹을 수 있는 구성이 좋습니다. 알레르기 표시를 확인하세요.\n손편지나 아이 그림 카드: 비용 부담 없이 마음을 전할 수 있습니다.\n금액은 정해진 기준이 없습니다. 너무 고가의 선물은 선생님에게 오히려 부담이 되니 소소한 선에서 정하세요. 가장 안전한 기준은 원 안내를 따르는 것입니다."}, {"id": "sec-2b", "title": "여러 학부모가 함께 준비할 때", "content": "학부모끼리 모아서 하는 선물은 원 방침이 다를 수 있으니 반드시 확인하세요. 한 분이 대표로 정하면 금액 부담이 커지거나 참여하지 못하는 분이 생겨 불편해질 수 있습니다.\n단체 선물은 금액을 아주 작게 정하고, 참여는 자율로 하는 것이 분위기를 해치지 않습니다. 원이 학부모 대표를 통한 선물을 받지 않는다면 카드 한 장으로 마음을 전하는 쪽이 낫습니다.\n개별로 준비한다면 다른 학부모와 비교하지 않아도 되는 소소한 선으로 정하세요. 아이가 직접 그린 그림이나 손편지는 가장 부담 없는 선택입니다."}, {"id": "sec-3", "title": "언제 전달하면 좋을까요", "content": "연휴나 행사 당일 직전은 원도 선생님도 바쁩니다. 연휴나 종업식 며칠 전, 여유 있는 날에 전달하는 편이 서로에게 편합니다.\n다른 학부모 눈에 띄지 않게 등원 시간에 간단히 전하거나, 원이 안내한 방식을 따르세요.", "links": [{"slug": "new-semester-teacher-gift-under-30k", "label": "새 학기 선생님 선물 3만원 이하 보기"}, {"slug": "kindergarten-birthday-favor-allergy-guide", "label": "어린이집 답례품 알레르기 확인법 보기"}]}, {"id": "sec-4", "title": "이런 선물은 피하세요", "content": "고가의 선물, 상품권이나 현금은 규정에 걸리기 쉽습니다. 개별 선물이 아니라 학부모끼리 모아서 하는 선물도 원 방침을 확인해야 합니다.\n알레르기가 있을 수 있는 식품은 성분과 표시를 확인하세요."}, {"id": "sec-3b", "title": "카드에 이렇게 적어 보세요", "content": "선물을 사양하는 원이라면 짧은 감사 카드가 좋습니다. 아이가 좋아하는 활동이나 선생님께 고마웠던 순간을 한두 줄 적으면 충분합니다.\n거창한 표현보다 구체적인 장면이 마음에 남습니다. 예를 들어 아이가 낯선 환경에 적응하도록 도와주신 점이나 식습관을 잡아 주신 점처럼 실제로 있었던 일을 쓰세요.\n연말이나 종업식이라면 한 해 동안의 감사를 짧게 더하세요. 읽는 데 오래 걸리지 않는 길이가 좋습니다."}],
+    bodySections: [{"id": "sec-1", "title": "가장 먼저 원 규정을 확인하세요", "content": "결론부터 말씀드리면, 선물을 준비하기 전에 원 안내문이나 가정통신문으로 선물 수령 규정을 확인하는 것이 순서입니다. 국공립 어린이집은 청탁금지법 등 관련 규정 때문에 선물이 제한될 수 있고, 사립도 원 자체 방침으로 사양하는 경우가 있습니다.\n규정을 모르겠다면 원에 직접 문의하거나, 선물 대신 아이 편으로 짧은 감사 카드만 전달하는 방법도 있습니다. 선생님을 곤란하게 하지 않는 것이 가장 중요합니다.\n명절뿐 아니라 연말이나 종업식 때도 같은 순서로 확인하면 됩니다.", "tipBox": {"title": "확인 한 줄이 가장 안전합니다", "description": "\"선물을 가져와도 되는지 궁금합니다\"라고 간단히 문의하면 됩니다. 원마다 기준이 다르니 이웃 학부모 이야기만 믿지 마세요."}}, {"id": "sec-2", "title": "선물이 가능하다면 이런 선물이 무난합니다", "content": "부담 없는 실용품이 받아들여지는 편입니다.\n핸드크림이나 립밤: 소포장이라 여러 선생님께 나눠 드리기 쉽습니다.\n티백·차 세트: 쉬는 시간에 드실 수 있습니다.\n간단한 다과: 원 전체가 나눠 먹을 수 있는 구성이 좋습니다. 알레르기 표시를 확인하세요.\n손편지나 아이 그림 카드: 비용 부담 없이 마음을 전할 수 있습니다.\n금액은 정해진 기준이 없습니다. 너무 고가의 선물은 선생님에게 오히려 부담이 되니 소소한 선에서 정하세요. 가장 안전한 기준은 원 안내를 따르는 것입니다."}, {"id": "sec-2b", "title": "여러 학부모가 함께 준비할 때", "content": "학부모끼리 모아서 하는 선물은 원 방침이 다를 수 있으니 반드시 확인하세요. 한 분이 대표로 정하면 금액 부담이 커지거나 참여하지 못하는 분이 생겨 불편해질 수 있습니다.\n단체 선물은 금액을 아주 작게 정하고, 참여는 자율로 하는 것이 분위기를 해치지 않습니다. 원이 학부모 대표를 통한 선물을 받지 않는다면 카드 한 장으로 마음을 전하는 쪽이 낫습니다.\n개별로 준비한다면 다른 학부모와 비교하지 않아도 되는 소소한 선으로 정하세요. 아이가 직접 그린 그림이나 손편지는 가장 부담 없는 선택입니다."}, {"id": "sec-3", "title": "언제 전달하면 좋을까요", "content": "연휴나 행사 당일 직전은 원도 선생님도 바쁩니다. 연휴나 종업식 며칠 전, 여유 있는 날에 전달하는 편이 서로에게 편합니다.\n다른 학부모 눈에 띄지 않게 등원 시간에 간단히 전하거나, 원이 안내한 방식을 따르세요.", "links": [{"slug": "new-semester-teacher-gift-under-30k", "label": "새 학기 선생님 선물 3만원 이하 보기"}, {"slug": "kindergarten-birthday-favor-allergy-guide", "label": "어린이집 답례품 알레르기 확인법 보기"}]}, {"id": "sec-4", "title": "이런 선물은 피하세요", "content": "고가의 선물, 상품권이나 현금은 규정에 걸리기 쉽습니다. 개별 선물이 아니라 학부모끼리 모아서 하는 선물도 원 방침을 확인해야 합니다.\n알레르기가 있을 수 있는 식품은 성분과 표시를 확인하세요."}, {"id": "sec-3b", "title": "카드에 이렇게 적어 보세요", "content": "선물을 사양하는 원이라면 짧은 감사 카드가 좋습니다. 아이가 좋아하는 활동이나 선생님께 고마웠던 순간을 한두 줄 적으면 충분합니다.\n거창한 표현보다 구체적인 장면이 마음에 남습니다. 예를 들어 아이가 낯선 환경에 적응하도록 도와주신 점이나 식습관을 잡아 주신 점처럼 실제로 있었던 일을 쓰세요.\n연말이나 종업식이라면 한 해 동안의 감사를 짧게 더하세요. 읽는 데 오래 걸리지 않는 길이가 좋습니다."}],
+
     faq: [{"q": "어린이집 선생님 선물은 얼마가 적당한가요?", "a": "정해진 금액은 없습니다. 원 규정을 먼저 확인하고, 가능하다면 부담 없는 소소한 실용품 정도로 정하세요."}, {"q": "국공립 어린이집 선생님께는 선물을 드리면 안 되나요?", "a": "청탁금지법 등 관련 규정으로 담임 선생님이 선물을 받는 것이 제한될 수 있습니다. 정확한 기준은 원에 직접 확인하는 것이 가장 안전합니다."}, {"q": "어린이집 선생님 선물은 언제 드리나요?", "a": "연휴나 행사 며칠 전 여유 있는 날이 서로에게 편합니다. 원이 안내한 방식이 있다면 그것을 따르세요."}],
     products: [],
   },
@@ -3545,6 +3586,253 @@ const ARTICLE_DRAFTS: Article[] = [
       "kindergarten-birthday-favor-allergy-guide",
       "high-school-graduation-friend-gift-50k",
       "new-semester-teacher-gift-under-30k"
+    ],
+    "products": []
+  },
+  {
+    "id": "art-067",
+    "slug": "year-end-greeting-messages-by-relationship",
+    "title": "연말 인사말, 상사·거래처·부모님께 보낼 때 어떻게 달라야 할까?",
+    "subtitle": "받는 사람별로 바로 복사해 쓸 수 있는 연말 인사말 예시와 보내는 시점·길이 기준",
+    "excerpt": "연말 인사말은 받는 사람과의 거리에 따라 길이와 말투를 바꾸면 돼요. 상사·거래처는 감사 한 줄+새해 기원 한 줄의 2~3문장, 부모님과 친구는 올해 있었던 일 하나를 넣으면 진심이 전해져요. 관계별 예시를 정리했어요.",
+    "coverImage": "https://images.unsplash.com/photo-1512389142860-9c449e58a543?auto=format&fit=crop&w=1200&q=80",
+    "publishedAt": "2026-12-11",
+    "readTimeMinutes": 6,
+    "viewCount": 0,
+    "isFeatured": false,
+    "isEditorPick": false,
+    "postType": "guide",
+    "author": {
+      "name": "선물저널 편집팀",
+      "role": "선물 큐레이터"
+    },
+    "categories": {
+      "relationship": "전체",
+      "ageGroup": "전체",
+      "budget": "3만원 이하",
+      "occasion": "크리스마스"
+    },
+    "tags": [
+      "연말인사말",
+      "연말인사",
+      "송년인사",
+      "거래처연말인사",
+      "상사연말인사",
+      "새해인사말"
+    ],
+    "seo": {
+      "metaTitle": "연말 인사말, 상사·거래처·부모님께 보낼 때 어떻게 달라야 할까? | 선물저널",
+      "metaDescription": "연말 인사말을 상사, 거래처, 부모님, 친구, 단체 문자로 나눠 바로 쓸 수 있는 예시로 정리했어요. 보내는 시점, 적당한 길이, 피하면 좋은 표현까지 확인하세요.",
+      "targetKeywords": [
+        "연말 인사말",
+        "연말 인사",
+        "거래처 연말 인사말",
+        "상사 연말 인사말",
+        "송년 인사말"
+      ],
+      "canonicalUrl": "https://present.tipspedia.kr/article/year-end-greeting-messages-by-relationship"
+    },
+    "bodySections": [
+      {
+        "id": "sec-1",
+        "title": "연말 인사말, 무엇부터 정해야 할까요?",
+        "content": "답부터 드리면 \"누구에게 보내는가\"만 정하면 나머지는 따라와요.\n\n윗사람·거래처: 2~3문장. 올해 고마웠던 점 한 줄, 새해 기원 한 줄이면 충분해요.\n가족·친한 친구: 3~5문장. 올해 함께한 장면 하나를 넣으면 같은 문장이라도 진심이 전해져요.\n단체 문자: 1~2문장. 이름 자리를 비워 두지 말고, 보낼 때 앞에 이름만 바꿔 넣으세요.\n\n같은 문장을 여러 사람에게 그대로 보내면 받는 쪽이 금방 알아채요. 예시를 고른 뒤 상대 이름과 올해 있었던 일 하나만 바꿔 넣어도 충분히 달라 보여요."
+      },
+      {
+        "id": "sec-2",
+        "title": "상사·선배에게는 어떻게 보낼까요?",
+        "content": "존댓말을 쓰되 지나치게 긴 감사문은 오히려 부담이 돼요. 구체적인 일 하나를 짚어 주면 형식적인 인사와 달라져요.\n\n예시 1\n\"팀장님, 올 한 해 ○○ 프로젝트 때 방향을 잡아 주셔서 큰 힘이 됐습니다. 연말 잘 마무리하시고 새해에도 건강하시길 바랍니다.\"\n\n예시 2\n\"선배님 덕분에 첫해를 무사히 보냈습니다. 따뜻한 연말 보내시고 내년에도 많이 배우겠습니다.\"\n\n예시 3(짧게)\n\"올 한 해 감사했습니다, 부장님. 새해 복 많이 받으세요.\"\n\n업무 메신저보다 개인 문자나 카카오톡이 자연스럽고, 늦은 밤보다는 오전 9시~오후 8시 사이가 무난해요."
+      },
+      {
+        "id": "sec-3",
+        "title": "거래처·고객에게 보내는 연말 인사말은?",
+        "content": "회사 이름과 내 이름을 꼭 넣으세요. 받는 쪽은 여러 곳에서 인사를 받기 때문에 누가 보냈는지 바로 보여야 해요.\n\n예시 1\n\"○○ 대표님, 올해도 저희 ○○와 함께해 주셔서 감사합니다. 2027년에도 믿고 맡기실 수 있도록 더 꼼꼼히 챙기겠습니다. 따뜻한 연말 보내세요. ○○ 홍길동 드림\"\n\n예시 2(고객 단체)\n\"올 한 해 ○○를 찾아 주신 고객님께 감사드립니다. 새해에도 건강과 행복이 가득하시길 바랍니다. ○○ 드림\"\n\n단체 문자로 광고를 함께 보내면 정보통신망법상 광고 표기 규칙을 지켜야 해요. 인사만 보내고 할인 안내는 따로 보내는 편이 깔끔해요."
+      },
+      {
+        "id": "sec-4",
+        "title": "부모님·가족에게는 어떤 말이 좋을까요?",
+        "content": "가족에게는 격식보다 올해 함께한 장면이 더 와닿아요.\n\n예시 1\n\"엄마, 올해 이사할 때 반찬 챙겨 줘서 정말 든든했어. 내년엔 내가 더 자주 갈게. 따뜻하게 지내요.\"\n\n예시 2\n\"아버지, 올해도 건강하게 지내 주셔서 고맙습니다. 새해에는 같이 여행 한 번 가요.\"\n\n예시 3(시댁·처가)\n\"어머님, 올 한 해 아이들 챙겨 주셔서 감사했어요. 연말 따뜻하게 보내시고 새해에도 건강하세요.\"\n\n문자 대신 손글씨 카드 한 장을 선물과 함께 드리면 오래 남아요. 아래 카드 세트는 6천~9천 원대라 여러 장 쓰기 부담이 적어요.",
+        "links": [
+          {
+            "slug": "year-end-card-1",
+            "label": "[쿠팡] 프롬앤투 크리스마스카드 12종 세트(6,850원대) 보기",
+            "href": "https://link.coupang.com/a/jm6tZygmeO"
+          },
+          {
+            "slug": "year-end-card-2",
+            "label": "[쿠팡] 크리스마스 카드 12종 세트 랜덤 발송(6,240원대) 보기",
+            "href": "https://link.coupang.com/a/jm6uth0S1k"
+          },
+          {
+            "slug": "year-end-card-3",
+            "label": "[쿠팡] 아이엔피 크리스마스 팝업 입체카드 6종+봉투(8,900원대) 보기",
+            "href": "https://link.coupang.com/a/jm6uWx7hjE"
+          }
+        ]
+      },
+      {
+        "id": "sec-5",
+        "title": "친구·동료에게는 얼마나 가볍게 써도 될까요?",
+        "content": "반말 친구라면 한두 줄이면 충분해요. 다만 \"올해도 수고했어\" 한 줄로 끝내기보다 같이 한 일 하나를 붙여 주세요.\n\n예시 1\n\"올해 너랑 간 제주도 아직도 생각난다. 내년에도 자주 보자, 연말 잘 보내!\"\n\n예시 2(동료)\n\"○○님, 올해 마감 때마다 같이 버텨 줘서 고마웠어요. 남은 연말 푹 쉬세요.\""
+      },
+      {
+        "id": "sec-6",
+        "title": "언제 보내고, 무엇을 피해야 할까요?",
+        "content": "시점 | 어울리는 인사\n12월 중순~25일 | 연말 인사, 크리스마스 인사\n12월 26~31일 | 송년 인사, \"올 한 해 감사했습니다\"\n1월 1일 이후 | 새해 인사(\"새해 복 많이 받으세요\")\n\n피하면 좋은 것\n받는 사람 이름 없이 복사한 장문\n종교색이 강한 문구(상대 종교를 모를 때)\n\"내년에는 꼭 ○○하세요\"처럼 지시하는 말투\n자정 이후 발송\n\n음력 설은 2027년 2월 6일이에요(한국천문연구원 월력요항 기준). 1월에 인사를 놓쳤다면 설 인사로 한 번 더 기회가 있어요."
+      },
+      {
+        "id": "sec-7",
+        "title": "결론: 이름 + 올해 한 장면 + 새해 기원",
+        "content": "연말 인사말은 세 가지만 넣으면 돼요.\n\n1. 상대 이름(직함)\n2. 올해 고마웠던 일 하나\n3. 새해 기원 한 줄\n\n윗사람·거래처는 2~3문장, 가족·친구는 3~5문장이 적당해요. 손글씨 카드를 함께 건네면 같은 문장도 더 오래 기억돼요."
+      }
+    ],
+    "faq": [
+      {
+        "q": "연말 인사는 언제 보내는 게 좋나요?",
+        "a": "12월 중순부터 31일 사이가 무난해요. 26일 이후에는 \"올 한 해 감사했습니다\" 같은 송년 인사가, 1월 1일 이후에는 새해 인사가 자연스러워요."
+      },
+      {
+        "q": "거래처 연말 인사에 꼭 넣어야 할 것은?",
+        "a": "회사 이름과 보내는 사람 이름이에요. 여러 곳에서 인사를 받기 때문에 누가 보냈는지 바로 알 수 있어야 해요."
+      },
+      {
+        "q": "단체 문자로 보내도 괜찮을까요?",
+        "a": "괜찮지만 이름 자리만큼은 한 명씩 바꿔 넣으세요. 이름이 들어간 짧은 인사가 이름 없는 긴 인사보다 반응이 좋아요."
+      }
+    ],
+    "relatedSlugs": [
+      "christmas-card-message-examples"
+    ],
+    "products": []
+  },
+  {
+    "id": "art-068",
+    "slug": "christmas-card-message-examples",
+    "title": "크리스마스 카드 문구, 연인·가족·동료에게 쓸 때 몇 줄이 적당할까?",
+    "subtitle": "카드 크기별 적당한 분량과 받는 사람별로 바로 옮겨 쓸 수 있는 크리스마스 카드 문구",
+    "excerpt": "크리스마스 카드는 손바닥만 한 카드 기준 3~5줄이면 충분해요. 첫 줄은 인사, 가운데는 올해 고마웠던 일, 마지막은 새해 기원으로 채우면 돼요. 연인·가족·아이·동료·선생님별 예시를 정리했어요.",
+    "coverImage": "https://images.unsplash.com/photo-1543589077-47d81606c1bf?auto=format&fit=crop&w=1200&q=80",
+    "publishedAt": "2026-12-11",
+    "readTimeMinutes": 6,
+    "viewCount": 0,
+    "isFeatured": false,
+    "isEditorPick": false,
+    "postType": "guide",
+    "author": {
+      "name": "선물저널 편집팀",
+      "role": "선물 큐레이터"
+    },
+    "categories": {
+      "relationship": "전체",
+      "ageGroup": "전체",
+      "budget": "3만원 이하",
+      "occasion": "크리스마스"
+    },
+    "tags": [
+      "크리스마스카드문구",
+      "크리스마스카드",
+      "크리스마스편지",
+      "크리스마스인사말",
+      "카드문구추천"
+    ],
+    "seo": {
+      "metaTitle": "크리스마스 카드 문구, 연인·가족·동료에게 몇 줄이 적당할까? | 선물저널",
+      "metaDescription": "크리스마스 카드 문구를 연인, 부모님, 아이, 동료, 선생님별로 바로 옮겨 쓸 수 있게 정리했어요. 카드 크기별 적당한 줄 수와 3단 구성법, 영어 한 줄 문구도 함께 확인하세요.",
+      "targetKeywords": [
+        "크리스마스 카드 문구",
+        "크리스마스 카드",
+        "크리스마스 편지 문구",
+        "크리스마스 인사말",
+        "크리스마스 카드 영어 문구"
+      ],
+      "canonicalUrl": "https://present.tipspedia.kr/article/christmas-card-message-examples"
+    },
+    "bodySections": [
+      {
+        "id": "sec-1",
+        "title": "크리스마스 카드에는 몇 줄을 써야 할까요?",
+        "content": "답부터 드리면 손바닥만 한 카드(약 10cm 안팎) 기준 3~5줄이면 충분해요. 빈칸을 다 채우려고 하면 같은 말이 반복되기 쉬워요.\n\n카드 크기 | 적당한 분량\n명함 크기 태그 | 1~2줄\n10~12cm 정사각 카드 | 3~5줄\n엽서·A6 이상 | 6~10줄\n\n줄 수보다 중요한 건 순서예요. 아래 3단 구성만 지키면 어떤 사람에게도 어색하지 않아요."
+      },
+      {
+        "id": "sec-2",
+        "title": "어떤 순서로 쓰면 자연스러울까요?",
+        "content": "1단 인사: \"메리 크리스마스, ○○아\"처럼 이름을 꼭 넣어요.\n2단 올해 한 장면: \"올해 ○○ 때 고마웠어\" 하고 구체적인 일 하나를 적어요.\n3단 기원: \"내년에도 건강하자\", \"새해에도 잘 부탁해\"로 마무리해요.\n\n2단이 카드의 전부라고 생각하면 쉬워요. \"항상 고마워\"보다 \"야근할 때 커피 사다 줘서 고마웠어\"가 훨씬 오래 기억돼요."
+      },
+      {
+        "id": "sec-3",
+        "title": "연인에게 쓰는 크리스마스 카드 문구",
+        "content": "예시 1\n\"메리 크리스마스, ○○야. 올해 처음 같이 본 첫눈을 아직 기억해. 내년 크리스마스에도 지금처럼 옆에 있어 줘.\"\n\n예시 2(오래 만난 커플)\n\"○○아, 벌써 우리 세 번째 크리스마스네. 바쁜 와중에도 늘 내 편이 되어 줘서 고마워. 새해에도 잘 부탁해.\"\n\n예시 3(짧게)\n\"올해도 네 덕분에 따뜻했어. 메리 크리스마스.\""
+      },
+      {
+        "id": "sec-4",
+        "title": "부모님·가족에게 쓰는 문구",
+        "content": "예시 1\n\"엄마 아빠, 메리 크리스마스! 올해도 아프지 않고 곁에 있어 줘서 고마워요. 새해에는 더 자주 찾아갈게요.\"\n\n예시 2(형제·자매)\n\"언니, 올해 이직 준비할 때 들어 줘서 고마웠어. 내년엔 내가 맛있는 거 살게. 메리 크리스마스!\""
+      },
+      {
+        "id": "sec-5",
+        "title": "아이에게, 아이가 쓰는 카드 문구",
+        "content": "아이에게(부모가)\n\"○○야, 올해 혼자 자전거 탄 날 정말 멋졌어. 산타 할아버지도 다 보고 계셨을 거야. 메리 크리스마스!\"\n\n아이가 친구·선생님께(받아 적기 쉬운 문장)\n\"○○아, 올해 같이 놀아서 즐거웠어. 메리 크리스마스!\"\n\"선생님, 올해 잘 가르쳐 주셔서 감사합니다. 메리 크리스마스!\"\n\n담임 선생님께는 학생이 직접 쓴 손편지·카드가 청탁금지법상 허용된다고 국민권익위원회가 안내해요. 선물 대신 카드만 드리는 게 가장 안전해요."
+      },
+      {
+        "id": "sec-6",
+        "title": "동료·거래처에게 쓰는 문구",
+        "content": "예시 1(동료)\n\"○○님, 올해 마감 때마다 함께해 주셔서 든든했어요. 따뜻한 크리스마스 보내세요.\"\n\n예시 2(거래처)\n\"○○ 대표님, 올 한 해 감사했습니다. 즐거운 성탄과 건강한 새해 보내시길 바랍니다. ○○ 홍길동 드림\"\n\n상대 종교를 모를 때는 \"즐거운 연말\", \"따뜻한 연말\"처럼 쓰는 것도 방법이에요."
+      },
+      {
+        "id": "sec-7",
+        "title": "영어로 한 줄만 넣고 싶다면?",
+        "content": "카드 앞면이나 마지막 줄에 한 줄 정도 넣기 좋은 문장이에요.\n\nMerry Christmas and a Happy New Year! — 메리 크리스마스, 새해 복 많이 받아\nWishing you a warm and joyful Christmas. — 따뜻하고 즐거운 크리스마스 보내길\nThank you for everything this year. — 올해 모든 게 고마웠어\nSeason's greetings! — 즐거운 연말 보내세요(종교색 없이 쓰기 좋음)"
+      },
+      {
+        "id": "sec-8",
+        "title": "카드는 어디서, 얼마에 준비할까요?",
+        "content": "여러 장 쓸 계획이라면 세트로 사는 게 나아요. 12장 세트는 6천 원대, 입체 팝업 카드 6장 세트는 9천 원대예요(2026년 12월 10일 쿠팡 판매가 기준, 가격은 바뀔 수 있어요).\n\n봉투가 함께 들어 있는지, 받는 사람이 아이라면 팝업 부품이 쉽게 떨어지지 않는지 확인하세요. 우편으로 보낼 거라면 성탄 전에 받도록 12월 셋째 주 안에 부치는 것이 좋아요.",
+        "links": [
+          {
+            "slug": "christmas-card-set-1",
+            "label": "[쿠팡] 프롬앤투 크리스마스카드 12종 세트(6,850원대) 보기",
+            "href": "https://link.coupang.com/a/jm6tZygmeO"
+          },
+          {
+            "slug": "christmas-card-set-2",
+            "label": "[쿠팡] 크리스마스 카드 12종 세트 랜덤 발송(6,240원대) 보기",
+            "href": "https://link.coupang.com/a/jm6uth0S1k"
+          },
+          {
+            "slug": "christmas-card-set-3",
+            "label": "[쿠팡] 아이엔피 크리스마스 팝업 입체카드 6종+봉투(8,900원대) 보기",
+            "href": "https://link.coupang.com/a/jm6uWx7hjE"
+          }
+        ]
+      },
+      {
+        "id": "sec-9",
+        "title": "결론: 이름 + 올해 한 장면 + 기원, 3~5줄",
+        "content": "크리스마스 카드 문구는 길게 쓰는 것보다 구체적으로 쓰는 게 중요해요.\n\n1. 이름을 넣은 인사\n2. 올해 고마웠던 일 하나\n3. 새해 기원 한 줄\n\n이 세 줄만 있으면 어떤 카드든 채울 수 있어요. 연말 문자 인사가 더 필요하다면 관계별 연말 인사말 글도 함께 보세요.",
+        "links": [
+          {
+            "slug": "year-end-greeting-messages-by-relationship",
+            "label": "연말 인사말, 상사·거래처·부모님께 보낼 때"
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "크리스마스 카드는 몇 줄 쓰는 게 적당한가요?",
+        "a": "10~12cm 정사각 카드라면 3~5줄이 적당해요. 인사, 올해 고마웠던 일 하나, 새해 기원 순서로 쓰면 돼요."
+      },
+      {
+        "q": "종교가 다른 사람에게도 크리스마스 카드를 보내도 되나요?",
+        "a": "보내도 되지만 상대 종교를 모를 때는 \"즐거운 연말\", \"Season's greetings\"처럼 종교색이 없는 표현을 쓰면 부담이 적어요."
+      },
+      {
+        "q": "담임 선생님께 크리스마스 카드를 드려도 되나요?",
+        "a": "학생이 직접 쓴 손편지나 카드는 특별히 과도하지 않다면 청탁금지법에 저촉되지 않는다고 국민권익위원회가 안내해요."
+      }
+    ],
+    "relatedSlugs": [
+      "year-end-greeting-messages-by-relationship"
     ],
     "products": []
   }

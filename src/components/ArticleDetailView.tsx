@@ -228,6 +228,17 @@ export const ArticleDetailView: React.FC<ArticleDetailViewProps> = ({
               </h2>
             )}
 
+            {sec.image && (
+              <figure className="my-4">
+                <img src={sec.image.src} alt={sec.image.alt} loading="lazy" decoding="async" width={1200} height={800} className="w-full rounded-xl object-cover aspect-[3/2]" />
+                {sec.image.credit && (
+                  <figcaption className="mt-1.5 text-[11px] text-stone-500">
+                    사진: {sec.image.creditUrl ? <a href={sec.image.creditUrl} target="_blank" rel="noopener noreferrer" className="underline">{sec.image.credit}</a> : sec.image.credit} / Unsplash
+                  </figcaption>
+                )}
+              </figure>
+            )}
+
             <p className="whitespace-pre-line text-stone-700 leading-relaxed">
               {sec.content}
             </p>
@@ -262,7 +273,9 @@ export const ArticleDetailView: React.FC<ArticleDetailViewProps> = ({
                         e.preventDefault();
                         onSelectSlug(link.slug);
                       }}
-                      className="inline-flex items-center gap-1.5 text-sm font-bold text-amber-900 underline decoration-amber-300 underline-offset-4 hover:decoration-amber-700"
+                      className={link.href?.includes('link.coupang.com')
+                        ? 'inline-flex items-center gap-1.5 rounded-lg bg-amber-900 px-4 py-2.5 text-sm font-bold text-amber-50 shadow-sm hover:bg-amber-800'
+                        : 'inline-flex items-center gap-1.5 text-sm font-bold text-amber-900 underline decoration-amber-300 underline-offset-4 hover:decoration-amber-700'}
                     >
                       <ArrowRight className="h-3.5 w-3.5 shrink-0" />
                       <span>{link.label}</span>

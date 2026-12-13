@@ -72,6 +72,7 @@ export interface BodySection {
     description: string;
   };
   productIndex?: number; // link to products array
+  image?: { src: string; alt: string; credit?: string; creditUrl?: string }; // 소제목 아래 사진(쓸 권리가 있는 것만)
   links?: { slug: string; label: string; href?: string }[]; // 본문 중간에 넣는 관련 글 링크
 }
 

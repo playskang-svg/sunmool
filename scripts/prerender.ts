@@ -140,7 +140,10 @@ function staticBody(article: Article, modified: string): string {
       const links = sec.links?.length
         ? `<ul>${sec.links.map((l) => `<li><a href="${l.href ?? articleHref(l.slug)}"${l.href?.includes('link.coupang.com') ? ' rel="sponsored nofollow noopener" target="_blank"' : ''}>${esc(l.label)}</a></li>`).join('')}</ul>`
         : '';
-      return `<section>${sec.title ? `<h2>${esc(sec.title)}</h2>` : ''}${paragraphs(sec.content)}${tip}${links}</section>`;
+      const img = sec.image
+        ? `<figure><img src="${esc(sec.image.src)}" alt="${esc(sec.image.alt)}" width="1200" height="800" loading="lazy" decoding="async" style="max-width:100%;height:auto">${sec.image.credit ? `<figcaption>사진: ${esc(sec.image.credit)} / Unsplash</figcaption>` : ''}</figure>`
+        : '';
+      return `<section>${sec.title ? `<h2>${esc(sec.title)}</h2>` : ''}${img}${paragraphs(sec.content)}${tip}${links}</section>`;
     })
     .join('');
   const related = relatedOf(article)

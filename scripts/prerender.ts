@@ -21,6 +21,7 @@
 import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { INITIAL_ARTICLES } from '../src/data/articles';
+import { AFFILIATE_DISCLOSURE } from '../src/data/affiliate/catalog';
 import type { Article } from '../src/types';
 
 const DIST = 'dist';
@@ -128,12 +129,16 @@ const plainText = (a: Article) =>
     .replace(/\s+/g, ' ')
     .trim();
 
+const hasCoupang = (a: Article) =>
+  a.products.some((p) => p.affiliateLinks.some((l) => l.platform === '쿠팡')) ||
+  a.bodySections.some((s) => s.links?.some((l) => l.href?.includes('link.coupang.com')));
+
 function staticBody(article: Article, modified: string): string {
   const sections = article.bodySections
     .map((sec) => {
       const tip = sec.tipBox ? `<aside><strong>${esc(sec.tipBox.title)}</strong>${paragraphs(sec.tipBox.description)}</aside>` : '';
       const links = sec.links?.length
-        ? `<ul>${sec.links.map((l) => `<li><a href="${l.href ?? articleHref(l.slug)}">${esc(l.label)}</a></li>`).join('')}</ul>`
+        ? `<ul>${sec.links.map((l) => `<li><a href="${l.href ?? articleHref(l.slug)}"${l.href?.includes('link.coupang.com') ? ' rel="sponsored nofollow noopener" target="_blank"' : ''}>${esc(l.label)}</a></li>`).join('')}</ul>`
         : '';
       return `<section>${sec.title ? `<h2>${esc(sec.title)}</h2>` : ''}${paragraphs(sec.content)}${tip}${links}</section>`;
     })
@@ -162,6 +167,7 @@ function staticBody(article: Article, modified: string): string {
 <h1>${esc(article.title)}</h1>
 <p>${esc(article.subtitle)}</p>
 <p>${esc(article.author.name)} · ${dateLine}</p>
+${hasCoupang(article) ? `<p class="pr-disclosure"><strong>제휴 고지</strong> ${esc(AFFILIATE_DISCLOSURE)}</p>` : ''}
 ${cover}
 <section class="pr-summary" aria-label="핵심 요약"><h2>핵심 요약</h2>${paragraphs(article.excerpt)}</section>
 ${sections}

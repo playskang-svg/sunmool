@@ -567,7 +567,7 @@ const ARTICLE_DRAFTS: Article[] = [
   {
     id: 'art-010',
     slug: '60s-parents-chuseok-gift-10man',
-    relatedSlugs: ['chuseok-gift-search-ranking', 'chuseok-gift-delivery-deadline-guide', 'colleague-boss-chuseok-gift-50k'],
+    relatedSlugs: ['parents-christmas-gift-50k', '50s-couple-christmas-gift-over-100k', 'niece-nephew-christmas-gift-guide'],
 
     title: "60대 부모님 선물 10만원대, 연말·설 용돈 대신 드리는 효도 선물 고르는 기준",
 

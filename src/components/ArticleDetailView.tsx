@@ -19,6 +19,7 @@ import {
 } from 'lucide-react';
 import { Article } from '../types';
 import { ProductAffiliateCard } from './ProductAffiliateCard';
+import { CoupangBanner } from './CoupangBanner';
 import { AFFILIATE_DISCLOSURE } from '../data/affiliate/catalog';
 
 interface ArticleDetailViewProps {
@@ -220,8 +221,9 @@ export const ArticleDetailView: React.FC<ArticleDetailViewProps> = ({
 
       {/* Main Article Content Body */}
       <div className="space-y-8 text-stone-800 text-base leading-relaxed">
-        {article.bodySections.map((sec) => (
-          <div key={sec.id} className="space-y-4">
+        {article.bodySections.map((sec, secIdx) => (
+          <React.Fragment key={sec.id}>
+          <div className="space-y-4">
             {sec.title && (
               <h2 className="text-xl md:text-2xl font-bold text-stone-900 tracking-tight pt-4 border-t border-stone-100">
                 {sec.title}
@@ -285,6 +287,11 @@ export const ArticleDetailView: React.FC<ArticleDetailViewProps> = ({
               </ul>
             )}
           </div>
+          {/* 쿠팡 배너 중단 전역 (본문 중간 섹션 뒤) */}
+          {secIdx === Math.floor((article.bodySections.length - 1) / 2) && (
+            <CoupangBanner position="mid" />
+          )}
+          </React.Fragment>
         ))}
       </div>
 

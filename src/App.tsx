@@ -43,6 +43,7 @@ import { CombinationGeneratorModal } from './components/CombinationGeneratorModa
 import { SeoInspectorModal } from './components/SeoInspectorModal';
 import { NewArticleEditorModal } from './components/NewArticleEditorModal';
 import { Footer } from './components/Footer';
+import { CoupangBanner } from './components/CoupangBanner';
 import { HomeSearchPanel } from './components/HomeSearchPanel';
 import { CategoryRecommendationsView } from './components/CategoryRecommendationsView';
 import { scoreArticle } from './utils/articleSearch';
@@ -408,6 +409,8 @@ export default function App() {
 
       {/* Main Content Area */}
       <main className="flex-1 max-w-7xl mx-auto px-4 md:px-8 py-6 md:py-8 w-full">
+        {/* 쿠팡 배너 상단 전역 (모든 페이지) */}
+        <CoupangBanner position="top" />
         {selectedArticle ? (
           /* View 1: Single In-Depth Article View */
           <ArticleDetailView
@@ -625,6 +628,8 @@ export default function App() {
             )}
           </div>
         )}
+        {/* 쿠팡 배너 하단 전역 (모든 페이지, 푸터 위) */}
+        <CoupangBanner position="bottom" />
       </main>
 
       {/* Footer */}

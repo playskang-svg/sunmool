@@ -110,7 +110,9 @@ export const Footer: React.FC<FooterProps> = ({ onSelectCategory, onOpenSeoInspe
               <li><a href="https://pet.tipspedia.kr/" className="hover:text-amber-900 transition-colors">펫피디아 · 반려동물 선물</a></li>
               <li><a href="https://notebook.tipspedia.kr/" className="hover:text-amber-900 transition-colors">노트북 추천 · 입학·취업 선물</a></li>
               <li>
-                <span className="text-stone-600">콘텐츠 제휴 문의</span>
+                <a href="mailto:contact@adbles.com" className="hover:text-amber-900 transition-colors">
+                  협업문의: contact@adbles.com
+                </a>
               </li>
             </ul>
           </div>
@@ -119,8 +121,11 @@ export const Footer: React.FC<FooterProps> = ({ onSelectCategory, onOpenSeoInspe
         {/* Clean Footer Bar */}
         <div className="mt-10 pt-6 border-t border-stone-100 flex flex-col md:flex-row items-center justify-between gap-3 text-xs text-stone-500">
           <p>© 2026 선물저널 (Gift Journal) · tipspedia.kr All rights reserved.</p>
-          <p className="flex items-center gap-1">
-            센스와 품격을 전하는 선물 큐레이션 가이드
+          <p className="flex items-center gap-2">
+            <span>협업문의:</span>
+            <a href="mailto:contact@adbles.com" className="text-stone-700 hover:text-amber-900 underline underline-offset-2 transition-colors">
+              contact@adbles.com
+            </a>
           </p>
         </div>
       </div>

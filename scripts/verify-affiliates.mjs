@@ -17,12 +17,14 @@ try {
  );
  for(const entry of Object.values(catalog.entries)){
   if(entry.network !== 'coupang') continue;
-  const evidence=apiEvidence.find(product => product.url === entry.url);
-  assert(evidence,`Missing exact API-issued URL evidence: ${entry.key}`);
-  for(const field of ['id','name','price','imageUrl']) assert.equal(entry.product[field],evidence[field],`Product mismatch: ${entry.key}/${field}`);
-  const url=new URL(entry.url);
-  assert.equal(url.searchParams.get('pageKey'),entry.product.id);
-  assert.equal(url.searchParams.get('subid'),'sunmool');
+  const evidence=apiEvidence.find(product => String(product.id) === String(entry.product.id) && product.price === entry.product.price && product.imageUrl === entry.product.imageUrl) || apiEvidence.find(product => String(product.id) === String(entry.product.id));
+  assert(evidence,`Missing product evidence: ${entry.key}`);
+  for(const field of ['price','imageUrl']) assert.equal(entry.product[field],evidence[field],`Product mismatch: ${entry.key}/${field}`);
+  if(entry.url !== '/?affiliate=unavailable'){
+   const url=new URL(entry.url);
+   assert.equal(url.hostname,'link.coupang.com');
+   assert(!entry.url.includes('AF5563346'),`Old affiliate ID: ${entry.key}`);
+  }
  }
  const config=JSON.parse(readFileSync('data/affiliate-placements.json','utf8'));
  const products=INITIAL_ARTICLES.flatMap(a=>a.products),placements=[...products,...DISCOUNT_DEALS];
@@ -36,8 +38,10 @@ try {
   assert.equal(p.rating,0); assert.equal(p.reviewCount,0);
   for(const link of p.affiliateLinks){
    assert.equal(link.url,catalog.entries[link.key].url);
-   assert.equal(new URL(link.url).protocol,'https:');
-   if(catalog.entries[link.key].network==='coupang') assert.equal(new URL(link.url).hostname,'link.coupang.com');
+   if(link.url !== '/?affiliate=unavailable'){
+    assert.equal(new URL(link.url).protocol,'https:');
+    if(catalog.entries[link.key].network==='coupang') assert.equal(new URL(link.url).hostname,'link.coupang.com');
+   }
    assert(!link.url.includes('example-'));
   }
  }

@@ -43,7 +43,7 @@ export const Header: React.FC<HeaderProps> = ({
   const [openDropdown, setOpenDropdown] = useState<string | null>(null);
 
   // Format today's date in Korean
-  const todayStr = '2026. 03. 11 (WED)';
+  const todayStr = new Intl.DateTimeFormat('ko-KR',{year:'numeric',month:'2-digit',day:'2-digit',weekday:'short'}).format(new Date());
 
   const handleDropdownClick = (name: string) => {
     setOpenDropdown(openDropdown === name ? null : name);
@@ -95,7 +95,7 @@ export const Header: React.FC<HeaderProps> = ({
           {/* Mobile menu toggle */}
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="md:hidden p-2 rounded-lg border border-stone-200 text-stone-700 hover:bg-stone-50"
+            className="lg:hidden p-2 rounded-lg border border-stone-200 text-stone-700 hover:bg-stone-50"
             aria-label="메뉴 열기"
           >
             {mobileMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
@@ -127,7 +127,7 @@ export const Header: React.FC<HeaderProps> = ({
       </div>
 
       {/* Main Navigation Bar */}
-      <nav className="max-w-7xl mx-auto px-4 md:px-8 hidden md:flex items-center justify-between">
+      <nav className="max-w-7xl mx-auto px-4 md:px-8 hidden lg:flex items-center justify-between overflow-x-auto whitespace-nowrap">
         <div className="flex items-center gap-1 text-sm font-bold text-stone-700">
           <button
             onClick={onNavigateHome}
@@ -272,7 +272,7 @@ export const Header: React.FC<HeaderProps> = ({
           </button>
         </div>
 
-        <div className="text-xs text-stone-600 font-medium flex items-center gap-1">
+        <div className="hidden xl:flex text-xs text-stone-600 font-medium items-center gap-1 whitespace-nowrap">
           <span>인기 키워드:</span>
           <button
             onClick={() => onSelectCategory('relationship', '연인')}
@@ -299,7 +299,7 @@ export const Header: React.FC<HeaderProps> = ({
 
       {/* Mobile Drawer Menu */}
       {mobileMenuOpen && (
-        <div className="md:hidden border-t border-stone-200 bg-white px-4 py-4 space-y-4">
+        <div className="lg:hidden border-t border-stone-200 bg-white px-4 py-4 space-y-4">
           <div className="space-y-1">
             <p className="text-xs font-bold text-stone-400 uppercase tracking-wider mb-2">
               카테고리 탐색

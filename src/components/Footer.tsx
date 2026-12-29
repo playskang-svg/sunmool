@@ -9,7 +9,7 @@ interface FooterProps {
 
 export const Footer: React.FC<FooterProps> = ({ onSelectCategory, onOpenSeoInspector }) => {
   return (
-    <footer className="mt-20 border-t border-stone-200 bg-white text-stone-600 text-xs">
+    <footer className="mt-20 border-t border-stone-200 bg-white pb-28 text-stone-600 text-xs">
       {/* Upper Footer Links */}
       <div className="max-w-7xl mx-auto px-4 md:px-8 py-12">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8">
@@ -109,6 +109,8 @@ export const Footer: React.FC<FooterProps> = ({ onSelectCategory, onOpenSeoInspe
               <li><a href="https://gajun.kr/" className="hover:text-amber-900 transition-colors">가전비교연구소 · 가전 선물</a></li>
               <li><a href="https://pet.tipspedia.kr/" className="hover:text-amber-900 transition-colors">펫피디아 · 반려동물 선물</a></li>
               <li><a href="https://notebook.tipspedia.kr/" className="hover:text-amber-900 transition-colors">노트북 추천 · 입학·취업 선물</a></li>
+              <li><a href="https://blog.naver.com/psa1226" target="_blank" rel="noopener noreferrer" className="hover:text-amber-900 transition-colors">네이버 블로그 psa1226</a></li>
+              <li><a href="https://site.pinda.kr/" className="hover:text-amber-900 transition-colors">사이트맵</a></li>
               <li>
                 <a href="mailto:contact@adbles.com" className="hover:text-amber-900 transition-colors">
                   협업문의: contact@adbles.com
@@ -121,12 +123,10 @@ export const Footer: React.FC<FooterProps> = ({ onSelectCategory, onOpenSeoInspe
         {/* Clean Footer Bar */}
         <div className="mt-10 pt-6 border-t border-stone-100 flex flex-col md:flex-row items-center justify-between gap-3 text-xs text-stone-500">
           <p>© 2026 선물저널 (Gift Journal) · tipspedia.kr All rights reserved.</p>
-          <p className="flex items-center gap-2">
-            <span>협업문의:</span>
-            <a href="mailto:contact@adbles.com" className="text-stone-700 hover:text-amber-900 underline underline-offset-2 transition-colors">
-              contact@adbles.com
-            </a>
-          </p>
+          <div className="space-y-1 text-center md:text-right">
+            <p>사이트 제작 <a href="https://adbles.com" className="font-semibold text-stone-700 hover:text-amber-900 underline underline-offset-2">애드블스 adbles.com</a></p>
+            <p>광고·협업·제휴 문의 <a href="mailto:contact@adbles.com" className="text-stone-700 hover:text-amber-900 underline underline-offset-2">contact@adbles.com</a></p>
+          </div>
         </div>
       </div>
     </footer>
